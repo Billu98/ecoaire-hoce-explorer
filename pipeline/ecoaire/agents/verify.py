@@ -124,6 +124,17 @@ def verify_quote(
         for block in chunk_blocks
         if block.get("derived_description")
     )
+    derived_block = next(
+        (
+            block
+            for block in chunk_blocks
+            if block.get("type") == "figure"
+            and normalized_quote
+            and normalized_quote
+            in norm(block.get("derived_description", ""))
+        ),
+        None,
+    )
     is_derived_quote = any(
         normalized_quote and normalized_quote in norm(text)
         for text in derived_texts
@@ -132,7 +143,17 @@ def verify_quote(
     found_block = None
     found_page = None
     match_type = "none"
-    if normalized_quote and not is_derived_quote:
+    if is_derived_quote and (
+        derived_block is not None or chunk.get("kind") == "figure"
+    ):
+        found_block = derived_block or next(
+            (block for block in chunk_blocks if block.get("type") == "figure"),
+            None,
+        )
+        found_page = found_block.get("page_pdf") if found_block else None
+        match_type = "derived"
+        flags.append("derived_from_figure")
+    if match_type == "none" and normalized_quote:
         cells = _table_quote_cells(quote, chunk.get("kind"))
         table_blocks = [
             block
@@ -145,7 +166,7 @@ def verify_quote(
                 found_page = block.get("page_pdf")
                 match_type = "table_cells"
                 break
-    if match_type == "none" and normalized_quote and not is_derived_quote:
+    if match_type == "none" and normalized_quote:
         for block in chunk_blocks:
             if _contains(quote, block.get("text_layer", "")):
                 found_block = block
@@ -173,7 +194,7 @@ def verify_quote(
     chunk_pages = sorted(
         set(chunk.get("pages_pdf") or [block["page_pdf"] for block in chunk_blocks])
     )
-    if match_type == "none" and normalized_quote and not is_derived_quote:
+    if match_type == "none" and normalized_quote:
         for page_pdf in chunk_pages:
             if _contains(quote, page_texts.get(page_pdf, "")):
                 found_page = page_pdf
@@ -190,7 +211,7 @@ def verify_quote(
                 match_type = "exact"
                 break
 
-    if match_type == "none" and normalized_quote and not is_derived_quote:
+    if match_type == "none" and normalized_quote:
         candidates = [
             (block, block.get("page_pdf"), block.get("text_layer", ""))
             for block in chunk_blocks

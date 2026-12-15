@@ -57,6 +57,7 @@ def _quote_verification_summary(verification: Counter) -> dict[str, int]:
         "exact": verification.get("exact", 0),
         "fuzzy": verification.get("fuzzy", 0),
         "table_cells": verification.get("table_cells", 0),
+        "derived": verification.get("derived", 0),
         "none": verification.get("none", 0),
         "total": sum(verification.values()),
     }

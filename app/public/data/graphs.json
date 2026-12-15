@@ -2862,6 +2862,27 @@
         }
       },
       {
+        "id": "block:haase2023:p17:b003",
+        "type": "block",
+        "label": "Extended Data Fig. 5",
+        "doc_id": "haase2023",
+        "detail": {
+          "page_pdf": 17,
+          "page_journal": null,
+          "page_label": "PDF p.17",
+          "section": [
+            "b, Rarefied taxon richness"
+          ],
+          "label": "Extended Data Fig. 5",
+          "bbox": [
+            45.47247314453125,
+            48.95989990234375,
+            555.4724731445312,
+            359.1598815917969
+          ]
+        }
+      },
+      {
         "id": "block:haase2023:p1:b012",
         "type": "block",
         "label": "paragraph",
@@ -2879,6 +2900,27 @@
             575.9250000000001,
             562.0500000000001,
             723.7875
+          ]
+        }
+      },
+      {
+        "id": "block:haase2023:p20:b001",
+        "type": "block",
+        "label": "Extended Data Fig. 8",
+        "doc_id": "haase2023",
+        "detail": {
+          "page_pdf": 20,
+          "page_journal": null,
+          "page_label": "PDF p.20",
+          "section": [
+            "b, Rarefied taxon richness"
+          ],
+          "label": "Extended Data Fig. 8",
+          "bbox": [
+            39.6,
+            48.975,
+            561.225,
+            405.0
           ]
         }
       },
@@ -6336,8 +6378,8 @@
         "doc_id": "haase2023",
         "detail": {
           "quote": "No numerical effect estimates are printed beside the plotted marks; numbers appear only as axis tick labels.",
-          "match": "none",
-          "page_label": null
+          "match": "derived",
+          "page_label": "PDF p.17"
         }
       },
       {
@@ -6655,8 +6697,8 @@
         "doc_id": "haase2023",
         "detail": {
           "quote": "Non-native richness trends are more positive with elevation, flow accumulation and stream order. Non-native abundance trends are negative with slope and positive with flow accumulation; estimates for elevation and stream order are near zero.",
-          "match": "none",
-          "page_label": null
+          "match": "derived",
+          "page_label": "PDF p.20"
         }
       },
       {
@@ -6853,8 +6895,8 @@
         "doc_id": "haase2023",
         "detail": {
           "quote": "Mean maximum temperature is positively associated with non-native richness.",
-          "match": "none",
-          "page_label": null
+          "match": "derived",
+          "page_label": "PDF p.17"
         }
       },
       {
@@ -6914,7 +6956,23 @@
         "sign": null
       },
       {
+        "source": "block:haase2023:p17:b003",
+        "target": "paper:haase2023",
+        "type": "in",
+        "label": "haase2023",
+        "doc_id": "haase2023",
+        "sign": null
+      },
+      {
         "source": "block:haase2023:p1:b012",
+        "target": "paper:haase2023",
+        "type": "in",
+        "label": "haase2023",
+        "doc_id": "haase2023",
+        "sign": null
+      },
+      {
+        "source": "block:haase2023:p20:b001",
         "target": "paper:haase2023",
         "type": "in",
         "label": "haase2023",
@@ -9882,6 +9940,14 @@
         "sign": null
       },
       {
+        "source": "quote:b1f2322242",
+        "target": "block:haase2023:p17:b003",
+        "type": "found_in",
+        "label": "derived",
+        "doc_id": "haase2023",
+        "sign": null
+      },
+      {
         "source": "quote:b25985b39f",
         "target": "block:johnson2008:p5:b002",
         "type": "found_in",
@@ -10098,6 +10164,14 @@
         "sign": null
       },
       {
+        "source": "quote:dd392708ea",
+        "target": "block:haase2023:p20:b001",
+        "type": "found_in",
+        "label": "derived",
+        "doc_id": "haase2023",
+        "sign": null
+      },
+      {
         "source": "quote:dda6d83be6",
         "target": "block:kang2007:p13:b002",
         "type": "found_in",
@@ -10230,6 +10304,14 @@
         "target": "block:haase2023:p5:b004",
         "type": "found_in",
         "label": "exact",
+        "doc_id": "haase2023",
+        "sign": null
+      },
+      {
+        "source": "quote:fbe15c4a42",
+        "target": "block:haase2023:p17:b003",
+        "type": "found_in",
+        "label": "derived",
         "doc_id": "haase2023",
         "sign": null
       },

@@ -220,6 +220,10 @@ def test_table_cells_are_treated_as_verified_by_router_and_summaries():
     context = {"chunks_by_id": {"sample:c1": {"pages_pdf": [1]}}}
     assert not quote_not_found(field, context)
     assert not page_mismatch(field, context)
+    assert not quote_not_found(
+        {"provenance": [{"match": "derived"}]},
+        context,
+    )
 
     record = {
         "doc_id": "sample",
@@ -234,8 +238,15 @@ def test_table_cells_are_treated_as_verified_by_router_and_summaries():
         == "Estimate=0.29"
     )
     assert _quote_verification_summary(
-        Counter({"exact": 1, "table_cells": 2, "none": 1})
-    ) == {"exact": 1, "fuzzy": 0, "table_cells": 2, "none": 1, "total": 4}
+        Counter({"exact": 1, "table_cells": 2, "derived": 1, "none": 1})
+    ) == {
+        "exact": 1,
+        "fuzzy": 0,
+        "table_cells": 2,
+        "derived": 1,
+        "none": 1,
+        "total": 5,
+    }
 
 
 def test_unchanged_context_inputs_keep_a_stable_offline_cache_key():

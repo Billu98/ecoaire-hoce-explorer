@@ -222,28 +222,66 @@ def test_verifier_exact_fuzzy_none_and_numeric_values():
     assert "number_not_in_quote" in numeric_flags
 
 
-def test_derived_figure_description_is_never_quotable():
+def test_derived_figure_description_is_classified_for_human_review():
     description = "The chart shows a rising trend in non-native abundance."
-    document = _document("", derived_description=description)
+    figure = Block(
+        block_id="sample:p17:b001",
+        doc_id="sample",
+        type="figure",
+        page_pdf=17,
+        page_journal=None,
+        page_label="PDF p.17",
+        bbox=(10, 10, 100, 40),
+        section_path=["Results"],
+        text="",
+        text_layer="",
+        label="Extended Data Fig. 5",
+        derived_description=description,
+        derived=True,
+        source={"parser": "test", "version": "1"},
+    )
+    document = Document(
+        doc_id="sample",
+        doi="",
+        title="Sample",
+        authors=[],
+        year=None,
+        venue=None,
+        abstract="",
+        sections=[],
+        n_references=0,
+        blocks=[figure],
+    )
     provenance, flags = verify_quote(
         description,
         {
             "chunk_id": "sample:c1",
-            "block_ids": ["sample:p1:b001"],
-            "pages_pdf": [1],
+            "kind": "figure",
+            "block_ids": ["sample:p17:b001"],
+            "pages_pdf": [17],
             "body": f"<derived_description>{description}</derived_description>",
         },
         document,
-        page_texts={1: ""},
+        page_texts={17: ""},
     )
-    assert provenance["match"] == "none"
-    assert "quote_not_found" in flags
+    assert provenance["match"] == "derived"
+    assert provenance["block_id"] == "sample:p17:b001"
+    assert provenance["page_pdf"] == 17
+    assert provenance["page_journal"] is None
+    assert provenance["page_label"] == "PDF p.17"
+    assert provenance["label"] == "Extended Data Fig. 5"
+    assert flags == ["derived_from_figure"]
 
 
 @pytest.mark.parametrize(
     ("rule_id", "field", "context"),
     [
         ("quote_not_found", {"provenance": [{"match": "none"}]}, {}),
+        (
+            "derived_from_figure",
+            {"provenance": [{"match": "derived"}]},
+            {},
+        ),
         (
             "page_mismatch",
             {

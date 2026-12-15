@@ -1,6 +1,7 @@
 # Human-review router: an item is flagged if any rule fires. Flags are shown in the app.
 rules:
   - {id: quote_not_found,      when: "any evidence quote not found in the PDF text layer (normalised)"}
+  - {id: derived_from_figure,  when: "quote comes from a figure analyst's derived description and needs human review of the vision-model reading"}
   - {id: page_mismatch,        when: "quote found, but not on the page of its cited chunk"}
   - {id: number_not_in_quote,  when: "a number in the value does not appear in any quote of that field"}
   - {id: not_reported,         when: "status == not_reported"}

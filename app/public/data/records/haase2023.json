@@ -1167,14 +1167,20 @@
             {
               "quote": "No numerical effect estimates are printed beside the plotted marks; numbers appear only as axis tick labels.",
               "chunk_id": "haase2023:c0100",
-              "block_id": null,
-              "page_pdf": null,
+              "block_id": "haase2023:p17:b003",
+              "page_pdf": 17,
               "page_journal": null,
-              "page_label": null,
-              "section": null,
-              "label": null,
-              "bbox": null,
-              "match": "none"
+              "page_label": "PDF p.17",
+              "section": "b, Rarefied taxon richness",
+              "label": "Extended Data Fig. 5",
+              "bbox": [
+                45.47247314453125,
+                48.95989990234375,
+                555.4724731445312,
+                359.1598815917969
+              ],
+              "match": "derived",
+              "image": "figures/haase2023_p17_b003.png"
             },
             {
               "quote": "we cannot rule out biases arising from unequal \nrepresentation of sites exposed to different impact levels from severely \nimpacted to least impacted.",
@@ -1214,7 +1220,7 @@
             ]
           },
           "flags": [
-            "quote_not_found",
+            "derived_from_figure",
             "support_not_full",
             "gold_disagreement"
           ],
@@ -1505,14 +1511,20 @@
             {
               "quote": "Mean maximum temperature is positively associated with non-native richness.",
               "chunk_id": "haase2023:c0100",
-              "block_id": null,
-              "page_pdf": null,
+              "block_id": "haase2023:p17:b003",
+              "page_pdf": 17,
               "page_journal": null,
-              "page_label": null,
-              "section": null,
-              "label": null,
-              "bbox": null,
-              "match": "none"
+              "page_label": "PDF p.17",
+              "section": "b, Rarefied taxon richness",
+              "label": "Extended Data Fig. 5",
+              "bbox": [
+                45.47247314453125,
+                48.95989990234375,
+                555.4724731445312,
+                359.1598815917969
+              ],
+              "match": "derived",
+              "image": "figures/haase2023_p17_b003.png"
             },
             {
               "quote": "Estimated effects \nof the mean (tmax mean) and trend (tmax sl. [slope]) of annual maximum \ntemperature",
@@ -1535,14 +1547,20 @@
             {
               "quote": "Non-native richness trends are more positive with elevation, flow accumulation and stream order. Non-native abundance trends are negative with slope and positive with flow accumulation; estimates for elevation and stream order are near zero.",
               "chunk_id": "haase2023:c0092",
-              "block_id": null,
-              "page_pdf": null,
+              "block_id": "haase2023:p20:b001",
+              "page_pdf": 20,
               "page_journal": null,
-              "page_label": null,
-              "section": null,
-              "label": null,
-              "bbox": null,
-              "match": "none"
+              "page_label": "PDF p.20",
+              "section": "b, Rarefied taxon richness",
+              "label": "Extended Data Fig. 8",
+              "bbox": [
+                39.6,
+                48.975,
+                561.225,
+                405.0
+              ],
+              "match": "derived",
+              "image": "figures/haase2023_p20_b001.png"
             },
             {
               "quote": "Estimated effects of slope, \nelevation, flow accumulation (accum.) and Strahler stream order (str. order) on \ntemporal trends in a, non-native species richness",
@@ -1580,7 +1598,7 @@
             "issues": []
           },
           "flags": [
-            "quote_not_found",
+            "derived_from_figure",
             "support_not_full"
           ],
           "gold": {

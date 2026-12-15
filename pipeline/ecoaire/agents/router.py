@@ -10,7 +10,7 @@ _EXPERT_DIRECTIONS = {
     "questioned": "contradicts",
     "undecided": "mixed",
 }
-_MATCHED_QUOTE_TYPES = {"exact", "fuzzy", "table_cells"}
+_MATCHED_QUOTE_TYPES = {"exact", "fuzzy", "table_cells", "derived"}
 _RULES_PATH = ROOT / "pipeline" / "specs" / "review_rules.yaml"
 
 
@@ -27,6 +27,13 @@ def _block_map(context: dict[str, Any]) -> dict[str, dict[str, Any]]:
 def quote_not_found(field: dict[str, Any], context: dict[str, Any]) -> bool:
     return any(
         item.get("match") not in _MATCHED_QUOTE_TYPES
+        for item in field.get("provenance", [])
+    )
+
+
+def derived_from_figure(field: dict[str, Any], context: dict[str, Any]) -> bool:
+    return any(
+        item.get("match") == "derived"
         for item in field.get("provenance", [])
     )
 
@@ -128,6 +135,7 @@ def causal_overclaim(field: dict[str, Any], context: dict[str, Any]) -> bool:
 
 RULE_FUNCTIONS = {
     "quote_not_found": quote_not_found,
+    "derived_from_figure": derived_from_figure,
     "page_mismatch": page_mismatch,
     "number_not_in_quote": number_not_in_quote,
     "not_reported": not_reported,

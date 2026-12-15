@@ -365,7 +365,8 @@
     "exact": 185,
     "fuzzy": 5,
     "table_cells": 3,
-    "none": 5,
+    "derived": 3,
+    "none": 2,
     "total": 198
   },
   "gold_agreement": {
@@ -554,11 +555,12 @@
       "support_not_full": 19,
       "not_reported": 6,
       "judge_fail": 10,
-      "quote_not_found": 4,
+      "quote_not_found": 2,
       "parser_disagreement": 2,
       "causal_overclaim": 2,
       "gold_disagreement": 7,
-      "number_not_in_quote": 1
+      "number_not_in_quote": 1,
+      "derived_from_figure": 2
     },
     "by_group": {
       "H": {
@@ -577,19 +579,21 @@
         "parser_disagreement": 1
       },
       "E": {
-        "quote_not_found": 2,
+        "quote_not_found": 1,
         "support_not_full": 4,
         "parser_disagreement": 1,
         "judge_fail": 5,
         "not_reported": 2,
-        "gold_disagreement": 4
+        "gold_disagreement": 4,
+        "derived_from_figure": 1
       },
       "causal": {
-        "quote_not_found": 2,
+        "quote_not_found": 1,
         "support_not_full": 3,
         "judge_fail": 1,
         "causal_overclaim": 2,
-        "number_not_in_quote": 1
+        "number_not_in_quote": 1,
+        "derived_from_figure": 1
       }
     }
   },
@@ -929,7 +933,7 @@
         },
         "quote_matches": {
           "exact": 11,
-          "none": 1
+          "derived": 1
         },
         "support_verdicts": {
           "supported": 2,
@@ -940,7 +944,7 @@
         "judge_total": 5,
         "flags": {
           "judge_fail": 2,
-          "quote_not_found": 1,
+          "derived_from_figure": 1,
           "support_not_full": 2,
           "gold_disagreement": 3,
           "not_reported": 1
@@ -954,7 +958,7 @@
         },
         "quote_matches": {
           "exact": 3,
-          "none": 2
+          "derived": 2
         },
         "support_verdicts": {
           "partial": 1
@@ -962,7 +966,7 @@
         "judge_pass": 1,
         "judge_total": 1,
         "flags": {
-          "quote_not_found": 1,
+          "derived_from_figure": 1,
           "support_not_full": 1
         }
       }
