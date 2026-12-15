@@ -1,3 +1,4 @@
+import base64
 import hashlib
 import json
 import os
@@ -41,16 +42,25 @@ def _update_counts(**increments: int) -> None:
         _atomic_json(_COUNTERS_PATH, counts)
 
 
-def call_counts() -> dict[str, int]:
-    if not _COUNTERS_PATH.exists():
-        return {
-            "context_api_calls": 0,
-            "context_cache_hits": 0,
-            "embedding_api_calls": 0,
-            "embedding_items": 0,
-            "embedding_cache_hits": 0,
-        }
-    return json.loads(_COUNTERS_PATH.read_text(encoding="utf-8"))
+def call_counts() -> dict[str, Any]:
+    counts = (
+        json.loads(_COUNTERS_PATH.read_text(encoding="utf-8"))
+        if _COUNTERS_PATH.exists()
+        else {}
+    )
+    roles = ("context", "planner", "extractor", "support_check", "figure", "comparer", "judge")
+    counts.setdefault("context_api_calls", 0)
+    counts.setdefault("context_cache_hits", 0)
+    counts.setdefault("embedding_api_calls", 0)
+    counts.setdefault("embedding_items", 0)
+    counts.setdefault("embedding_cache_hits", 0)
+    counts["api_calls_by_role"] = {
+        role: counts.get(f"{role}_api_calls", 0) for role in roles
+    }
+    counts["cache_hits_by_role"] = {
+        role: counts.get(f"{role}_cache_hits", 0) for role in roles
+    }
+    return counts
 
 
 def generate_text(
@@ -64,7 +74,7 @@ def generate_text(
     key = _key({"model": config.name, "effort": effort, "prompt": prompt})
     cache_path = path_for("work", "cache", "responses", f"{key}.json")
     if cache_path.exists():
-        _update_counts(context_cache_hits=1)
+        _update_counts(**{f"{role}_cache_hits": 1})
         return json.loads(cache_path.read_text(encoding="utf-8"))["text"]
 
     kwargs: dict[str, Any] = {"model": config.name, "input": prompt}
@@ -73,7 +83,99 @@ def generate_text(
     response = _client().responses.create(**kwargs)
     text = response.output_text.strip()
     _atomic_json(cache_path, {"text": text})
-    _update_counts(context_api_calls=1)
+    _update_counts(**{f"{role}_api_calls": 1})
+    return text
+
+
+def generate_structured(
+    prompt: str,
+    schema: dict[str, Any],
+    *,
+    role: str,
+    schema_name: str | None = None,
+    reasoning_effort: str | None = None,
+) -> dict[str, Any]:
+    config = model_config(role)
+    effort = reasoning_effort if reasoning_effort is not None else config.effort
+    format_name = schema_name or role
+    key = _key(
+        {
+            "model": config.name,
+            "effort": effort,
+            "prompt": prompt,
+            "schema": schema,
+            "schema_name": format_name,
+        }
+    )
+    cache_path = path_for("work", "cache", "responses", f"{key}.json")
+    if cache_path.exists():
+        _update_counts(**{f"{role}_cache_hits": 1})
+        return json.loads(cache_path.read_text(encoding="utf-8"))
+
+    kwargs: dict[str, Any] = {
+        "model": config.name,
+        "input": prompt,
+        "text": {
+            "format": {
+                "type": "json_schema",
+                "name": format_name,
+                "schema": schema,
+                "strict": True,
+            }
+        },
+    }
+    if effort is not None:
+        kwargs["reasoning"] = {"effort": effort}
+    response = _client().responses.create(**kwargs)
+    result = json.loads(response.output_text)
+    _atomic_json(cache_path, result)
+    _update_counts(**{f"{role}_api_calls": 1})
+    return result
+
+
+def generate_vision_text(
+    prompt: str,
+    image_path: str | Path,
+    *,
+    role: str = "figure",
+    reasoning_effort: str | None = None,
+) -> str:
+    config = model_config(role)
+    effort = reasoning_effort if reasoning_effort is not None else config.effort
+    image = Path(image_path).read_bytes()
+    image_hash = hashlib.sha256(image).hexdigest()
+    key = _key(
+        {
+            "model": config.name,
+            "effort": effort,
+            "prompt": prompt,
+            "image_sha256": image_hash,
+        }
+    )
+    cache_path = path_for("work", "cache", "responses", f"{key}.json")
+    if cache_path.exists():
+        _update_counts(**{f"{role}_cache_hits": 1})
+        return json.loads(cache_path.read_text(encoding="utf-8"))["text"]
+
+    data_url = "data:image/png;base64," + base64.b64encode(image).decode("ascii")
+    kwargs: dict[str, Any] = {
+        "model": config.name,
+        "input": [
+            {
+                "role": "user",
+                "content": [
+                    {"type": "input_text", "text": prompt},
+                    {"type": "input_image", "image_url": data_url},
+                ],
+            }
+        ],
+    }
+    if effort is not None:
+        kwargs["reasoning"] = {"effort": effort}
+    response = _client().responses.create(**kwargs)
+    text = response.output_text.strip()
+    _atomic_json(cache_path, {"text": text})
+    _update_counts(**{f"{role}_api_calls": 1})
     return text
 
 

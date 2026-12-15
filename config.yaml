@@ -2,6 +2,24 @@ models:
   context:
     name: gpt-6-luna
     effort: low
+  planner:
+    name: gpt-6.2-sol
+    effort: medium
+  extractor:
+    name: gpt-6.3-astra
+    effort: high
+  support_check:
+    name: gpt-6.2-sol
+    effort: medium
+  figure:
+    name: gpt-6.1-terra
+    effort: medium
+  comparer:
+    name: gpt-6.3-astra
+    effort: high
+  judge:
+    name: gpt-5.5-pro
+    effort: high
   embedding: text-embedding-3-large
 reranker: BAAI/bge-reranker-base
 paths:

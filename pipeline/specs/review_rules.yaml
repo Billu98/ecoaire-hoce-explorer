@@ -1,0 +1,13 @@
+# Human-review router: an item is flagged if any rule fires. Flags are shown in the app.
+rules:
+  - {id: quote_not_found,      when: "any evidence quote not found in the PDF text layer (normalised)"}
+  - {id: page_mismatch,        when: "quote found, but not on the page of its cited chunk"}
+  - {id: number_not_in_quote,  when: "a number in the value does not appear in any quote of that field"}
+  - {id: not_reported,         when: "status == not_reported"}
+  - {id: support_not_full,     when: "support_checker verdict != supported"}
+  - {id: judge_fail,           when: "judge pass == false or any criterion <= 2"}
+  - {id: low_confidence,       when: "extractor confidence < 0.6"}
+  - {id: parser_disagreement,  when: "a cited chunk comes from a block flagged parsers_disagree_on_cells"}
+  - {id: gold_disagreement,    when: "value judged different from the manually verified gold record (evaluation only)"}
+  - {id: expert_disagreement,  when: "E.direction conflicts with the Hi-K expert verdict (Supported~supports, Questioned~contradicts, Undecided~mixed)"}
+  - {id: causal_overclaim,     when: "causal_claims item has claim_type causal_interpretation while C.design is observational"}

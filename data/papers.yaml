@@ -11,7 +11,10 @@ papers:
     pdf: data/pdfs/kang2007.pdf
     doi: "10.3394/0380-1330(2007)33[198:TIOADA]2.0.CO;2"
     pdf_page_offset: 194
+    skip_pdf_pages: [1, 2, 3]
   - id: haase2023
     pdf: data/pdfs/haase2023.pdf
     doi: "10.1038/s41586-023-06400-1"
     pdf_page_offset: 581
+    skip_pdf_pages: [23, 24, 25]
+    journal_pdf_pages: [1, 7]

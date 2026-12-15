@@ -21,7 +21,8 @@ class Block(BaseModel):
         "reference",
     ]
     page_pdf: int
-    page_journal: int
+    page_journal: int | None
+    page_label: str
     bbox: tuple[float, float, float, float]
     section_path: list[str]
     text: str
@@ -30,7 +31,10 @@ class Block(BaseModel):
     table: dict | None = None
     caption_block: str | None = None
     caption_of: str | None = None
+    label: str | None = None
     image: str | None = None
+    derived_description: str | None = None
+    derived: bool = False
     source: dict
     flags: list[str] = Field(default_factory=list)
     alternatives: dict = Field(default_factory=dict)

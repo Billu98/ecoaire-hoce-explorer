@@ -122,6 +122,7 @@ def hybrid_search(
             "kind": payload_by_id[chunk_id].get("kind"),
             "block_ids": payload_by_id[chunk_id].get("block_ids", []),
             "pages_journal": payload_by_id[chunk_id].get("pages_journal", []),
+            "pages_pdf": payload_by_id[chunk_id].get("pages_pdf", []),
             "section_path": payload_by_id[chunk_id].get("section_path", []),
             "body": payload_by_id[chunk_id].get("body", ""),
             "rrf_score": rrf_scores[chunk_id],

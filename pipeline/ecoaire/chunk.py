@@ -2,7 +2,6 @@ import json
 import re
 
 from .config import load_papers, path_for
-from .config import load_papers, path_for
 from .ingest import _first_sentence, table_row_text
 from .llm import generate_text
 from .schemas import Chunk, Document
@@ -78,7 +77,13 @@ def _figure_key(label: str) -> tuple[str, str] | None:
 
 def _page_values(blocks: list[dict]) -> tuple[list[int], list[int]]:
     return (
-        sorted({block["page_journal"] for block in blocks}),
+        sorted(
+            {
+                block["page_journal"]
+                for block in blocks
+                if block["page_journal"] is not None
+            }
+        ),
         sorted({block["page_pdf"] for block in blocks}),
     )
 
@@ -129,7 +134,11 @@ def _draft_chunks(document: Document) -> list[dict]:
                             "kind": "text",
                             "block_ids": [block["block_id"]],
                             "section_path": section_path,
-                            "pages_journal": [block["page_journal"]],
+                            "pages_journal": (
+                                [block["page_journal"]]
+                                if block["page_journal"] is not None
+                                else []
+                            ),
                             "pages_pdf": [block["page_pdf"]],
                             "body": part,
                         }
@@ -177,12 +186,13 @@ def _draft_chunks(document: Document) -> list[dict]:
             caption = _caption_text(block, block_by_id) or block["text"]
             match = FIGURE_LABEL.search(caption)
             matched_label = match.group(0) if match else None
+            label = block.get("label") or matched_label or ""
             related_sentences = []
             related_blocks = []
-            if matched_label:
-                label_key = _figure_key(matched_label)
+            if label:
+                label_key = _figure_key(label)
                 if label_key is None:
-                    label_key = ("main", matched_label)
+                    label_key = ("main", label)
                 for candidate in body_blocks:
                     if candidate["type"] not in TEXT_TYPES:
                         continue
@@ -196,7 +206,11 @@ def _draft_chunks(document: Document) -> list[dict]:
                                 break
                     if len(related_sentences) == 3:
                         break
-            body = "\n\n".join([caption, *related_sentences])
+            derived_description = block.get("derived_description")
+            parts = [part for part in (label, caption) if part]
+            if derived_description:
+                parts.append(f"<derived_description>{derived_description}</derived_description>")
+            body = "\n\n".join([*parts, *related_sentences])
             used_blocks = [block]
             if block.get("caption_block") in block_by_id:
                 used_blocks.append(block_by_id[block["caption_block"]])

@@ -1,0 +1,168 @@
+# Field specifications for the generic H-O-C-E extractor.
+# The extractor is paper-agnostic: everything paper-specific comes from retrieval.
+# {hypothesis} is filled from data/papers.yaml.
+version: 1
+groups:
+  H:
+    label: Hypothesis
+    intent: The claim about {hypothesis_label} that this paper itself states, tests or evaluates.
+    fields:
+      stated:
+        type: string
+        description: >
+          The paper's own formulation of the hypothesis or prediction it tests that corresponds to
+          "{hypothesis}". Prefer an explicit test statement ("we test whether", "we predicted that",
+          "if X then Y supports H") over background descriptions of the hypothesis.
+        include: [explicit hypotheses, predictions, aims or questions that relate disturbance/human pressure to non-native species]
+        exclude: [hypotheses attributed to other papers in background text, findings, speculation in the discussion]
+        sections: [Abstract, Introduction, Methods]
+        subqueries:
+          - which hypothesis or prediction does the study test about disturbance and non-native species
+          - aims of the study and what result would support the hypothesis
+          - here we test whether
+      normalized:
+        type: string
+        description: >
+          One sentence restating the paper's hypothesis in the form "<disturbance concept> increases
+          <invasion-success concept> in <system>, because <mechanism if stated>", using the paper's own concepts.
+        derived_from: [stated]
+      relation_note:
+        type: string
+        description: >
+          How the paper's hypothesis differs in meaning from the canonical statement: does it narrow
+          disturbance to a specific type, change what "invasion success" means, add a mechanism, or test
+          it against a rival hypothesis? State only differences that the evidence shows.
+        derived_from: [stated]
+        subqueries:
+          - alternative or competing hypotheses tested alongside the disturbance hypothesis
+          - mechanism proposed linking disturbance to invasion
+  O:
+    label: Operationalization
+    intent: How the abstract concepts "disturbance" and "invasion success" were turned into measured variables and analyses.
+    fields:
+      disturbance_variable:
+        type: string
+        description: >
+          The measured variable(s) that represent disturbance or human pressure: categories (e.g. habitat
+          types), gradients or indices, their units, spatial extent and data sources.
+        include: [predictor definitions, site classification rules, land-cover or stressor variables, data sources]
+        exclude: [disturbance mentioned only in background or discussion]
+        sections: [Methods, Study area, Data]
+        subqueries:
+          - which predictor variables represent human disturbance or anthropogenic stress
+          - how sites or water bodies were classified as disturbed or undisturbed
+          - data sources and units of the disturbance or land-use variables
+          - which variables entered the statistical model as drivers
+      invasion_success_variable:
+        type: string
+        description: >
+          The measured response that represents invasion success: presence/absence, abundance, richness,
+          proportion or temporal trend of non-native species, and which taxa it covers.
+        sections: [Methods, Results]
+        subqueries:
+          - response variable describing non-native or invasive species
+          - how presence, abundance or richness of non-native species was recorded
+          - which invasive taxa were analysed
+      covariates:
+        type: list[string]
+        description: Other explanatory variables or controls used alongside disturbance (e.g. propagule pressure, habitat suitability, river size, co-occurring species).
+        sections: [Methods, Results]
+        subqueries:
+          - other explanatory variables or covariates in the models
+          - propagule pressure, connectivity or habitat suitability variables
+      methods:
+        type: list[string]
+        description: Statistical or analytical methods used to test the disturbance–invasion relationship (model type, tests, corrections, scales of analysis).
+        sections: [Methods, Statistical analysis]
+        subqueries:
+          - statistical models used to relate disturbance to invasion
+          - tests, corrections and analysis scales
+  C:
+    label: Context
+    intent: Where, when, in which system and on which organisms the hypothesis was tested, and with what design.
+    fields:
+      ecosystem:
+        type: string
+        description: Freshwater ecosystem type(s) studied (lakes, reservoirs, rivers, coastal wetlands, ...).
+        sections: [Methods, Study area]
+        subqueries: [type of freshwater ecosystem or habitat sampled]
+      taxa:
+        type: list[string]
+        description: Non-native taxa studied, plus native or interacting taxa central to the test. Use scientific names when given.
+        sections: [Abstract, Methods, Study organisms]
+        subqueries: [study organisms and invasive species analysed, native or interacting species used in the analysis]
+      region:
+        type: string
+        description: Geographic region of the study.
+        sections: [Methods, Study area]
+        subqueries: [geographic location and region of the study sites]
+      time:
+        type: string
+        description: Sampling period or time span of the data. Use "not_reported" if absent.
+        sections: [Methods]
+        subqueries: [years or period when data were collected]
+      scale:
+        type: string
+        description: Sample size and spatial scale (number of sites, water bodies, samples, time series; grain and extent).
+        sections: [Methods, Results]
+        subqueries: [number of sites, water bodies, samples or time series analysed, spatial scale of analysis]
+      design:
+        type: string
+        description: Study design (observational comparison, gradient survey, time-series analysis, experiment) and sampling scheme.
+        sections: [Methods]
+        subqueries: [study design and sampling scheme]
+  E:
+    label: Evidence
+    intent: What the paper found about the disturbance–invasion relationship and how the authors judge the hypothesis.
+    fields:
+      direction:
+        type: enum[supports, contradicts, mixed, not_tested]
+        description: >
+          Direction of the paper's evidence with respect to "{hypothesis}", based on the paper's own results
+          and the authors' stated verdict. "mixed" = supports for some variables/taxa/scales but not others.
+        sections: [Results, Discussion, Abstract]
+        subqueries:
+          - do the results support or contradict the disturbance hypothesis
+          - authors' conclusion about disturbance and invasion
+      strength:
+        type: enum[strong, moderate, weak]
+        description: How strong the evidence is, judged from effect sizes, significance, consistency and sample size as reported.
+        derived_from: [effect_sizes, uncertainty]
+      summary:
+        type: string
+        description: Two sentences summarising the key result(s) relevant to the hypothesis.
+        derived_from: [direction, effect_sizes]
+      effect_sizes:
+        type: list[object{label: string, value: number|string, unit_or_statistic: string, source: string}]
+        description: >
+          Quantitative results relating disturbance to invasion success: odds ratios, coefficients,
+          test statistics, percentages, fold differences. Source = table/figure/section where the number appears.
+          Copy numbers exactly; never compute new ones.
+        include: [results tables, figure captions, results text]
+        sections: [Results, Tables, Figures]
+        subqueries:
+          - statistical results relating disturbance variables to invasion
+          - odds ratios, coefficients or test statistics for the disturbance effect
+          - table or figure reporting the effect of disturbance on non-native species
+      uncertainty:
+        type: string
+        description: Limitations, confounders, power issues or caveats that the authors state about this evidence.
+        sections: [Discussion, Results]
+        subqueries:
+          - limitations, confounding factors or caveats stated by the authors
+          - alternative explanations for the observed pattern
+  causal:
+    label: Causal claims
+    intent: Cause → effect statements the paper makes or tests about invasion, including null findings.
+    fields:
+      causal_claims:
+        type: list[object{cause: string, effect: string, sign: enum["+", "-", "0"], claim_type: enum[tested_association, causal_interpretation, mechanism_proposed]}]
+        description: >
+          Directed relationships the paper reports or proposes among disturbance, mediators, confounders
+          and invasion outcomes. sign "0" = tested and no relationship found. claim_type says whether the
+          link was statistically tested, interpreted causally by the authors, or only proposed as a mechanism.
+        sections: [Results, Discussion]
+        subqueries:
+          - variables that explain or predict invasion
+          - mechanism by which disturbance facilitates invaders
+          - factors found unrelated to invasion

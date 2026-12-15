@@ -25,6 +25,10 @@ BLOCK_TYPES = {
     "Reference": "reference",
     "Table": "table",
 }
+CAPTION_PATTERN = re.compile(
+    r"^\s*(?:(Extended\s+Data)\s+)?(Fig\.?|Figure|Table)\s*(\d+)(?=[|.:]|\s)",
+    re.IGNORECASE,
+)
 
 
 def parse_html_table(table_html: str | None) -> list[list[str]]:
@@ -104,8 +108,29 @@ def make_block_id(doc_id: str, page_pdf: int, order: int) -> str:
     return f"{doc_id}:p{page_pdf}:b{order:03d}"
 
 
-def journal_page(page_pdf: int, pdf_page_offset: int) -> int:
+def journal_page(
+    page_pdf: int,
+    pdf_page_offset: int,
+    journal_pdf_pages: list[int] | None = None,
+) -> int | None:
+    if journal_pdf_pages and not journal_pdf_pages[0] <= page_pdf <= journal_pdf_pages[1]:
+        return None
     return page_pdf + pdf_page_offset
+
+
+def page_label(page_pdf: int, page_journal: int | None) -> str:
+    return str(page_journal) if page_journal is not None else f"PDF p.{page_pdf}"
+
+
+def parse_caption_label(text: str) -> tuple[str, str] | None:
+    match = CAPTION_PATTERN.match(text)
+    if not match:
+        return None
+    extended, kind, number = match.groups()
+    if kind.casefold().startswith("table"):
+        return "table", f"Table {number}"
+    prefix = "Extended Data " if extended else ""
+    return "figure", f"{prefix}Fig. {number}"
 
 
 def _text(value: str | None) -> str:
@@ -318,6 +343,203 @@ def _iou(a: tuple[float, float, float, float], b: tuple[float, float, float, flo
     return intersection / union if union else 0.0
 
 
+def _vertical_gap(
+    caption: tuple[float, float, float, float],
+    item: tuple[float, float, float, float],
+) -> float:
+    return max(caption[1] - item[3], item[1] - caption[3], 0.0)
+
+
+def _link_captions(raw_blocks: list[dict[str, Any]]) -> None:
+    for caption in raw_blocks:
+        if caption["kind"] != "caption" or not caption.get("label"):
+            continue
+        parsed = parse_caption_label(caption["text"])
+        if not parsed:
+            continue
+        caption_kind, label = parsed
+        caption["label"] = label
+        objects = [
+            item
+            for item in raw_blocks
+            if item["page_pdf"] == caption["page_pdf"]
+            and item["kind"] in {"table", "figure"}
+            and item is not caption
+        ]
+        if not objects:
+            continue
+        expected_kind = "table" if caption_kind == "table" else "figure"
+        preferred_type = [item for item in objects if item["kind"] == expected_kind]
+        if caption_kind == "figure":
+            preferred_direction = [
+                item for item in objects if item["bbox"][3] <= caption["bbox"][1]
+            ]
+        else:
+            preferred_direction = [
+                item for item in objects if item["bbox"][1] >= caption["bbox"][3]
+            ]
+        preferred_both = [
+            item for item in preferred_direction if item["kind"] == expected_kind
+        ]
+        candidates = preferred_both or preferred_direction or preferred_type or objects
+        target = min(candidates, key=lambda item: _vertical_gap(caption["bbox"], item["bbox"]))
+        caption["caption_of_ref"] = target
+        target["caption_ref"] = caption
+        target["label"] = label
+        if caption_kind == "figure" and target["kind"] == "table":
+            target["kind"] = "figure"
+            target["html"] = None
+            target["grid"] = None
+
+
+def _add_pdf_caption_fallbacks(
+    raw_blocks: list[dict[str, Any]],
+    page: pymupdf.Page,
+    page_pdf: int,
+) -> None:
+    existing_labels = {
+        parsed[1]
+        for item in raw_blocks
+        if item["page_pdf"] == page_pdf and item["kind"] == "caption"
+        if (parsed := parse_caption_label(item["text"]))
+    }
+    additions = []
+    for block in page.get_text("blocks"):
+        if len(block) > 6 and block[6] != 0:
+            continue
+        text = " ".join(str(block[4]).split())
+        parsed = parse_caption_label(text)
+        if not parsed or parsed[1] in existing_labels:
+            continue
+        existing_labels.add(parsed[1])
+        additions.append(
+            {
+                "node": None,
+                "kind": "caption",
+                "label": parsed[1],
+                "text": text,
+                "html": None,
+                "grid": None,
+                "bbox": tuple(float(value) for value in block[:4]),
+                "page_pdf": page_pdf,
+                "section_path": [],
+                "source": {
+                    "parser": "pymupdf",
+                    "version": pymupdf.VersionBind,
+                    "text_layer_fallback": True,
+                },
+            }
+        )
+
+    for addition in additions:
+        insertion_index = next(
+            (
+                index
+                for index, item in enumerate(raw_blocks)
+                if item["page_pdf"] == page_pdf
+                and item["bbox"][1] > addition["bbox"][1]
+            ),
+            len(raw_blocks),
+        )
+        raw_blocks.insert(insertion_index, addition)
+
+
+def _overlap_ratio(candidate: pymupdf.Rect, excluded: pymupdf.Rect) -> float:
+    intersection = candidate & excluded
+    if intersection.is_empty or candidate.is_empty:
+        return 0.0
+    return (intersection.width * intersection.height) / (
+        candidate.width * candidate.height
+    )
+
+
+def _synthetic_figure_bbox(
+    page: pymupdf.Page,
+    caption: dict[str, Any],
+    page_blocks: list[dict[str, Any]],
+) -> tuple[float, float, float, float]:
+    exclusions = [
+        pymupdf.Rect(item["bbox"])
+        for item in page_blocks
+        if item is caption or item["kind"] in {"page_header", "page_footer"}
+    ]
+    candidates = []
+    for drawing in page.get_drawings():
+        if drawing.get("rect"):
+            candidates.append(pymupdf.Rect(drawing["rect"]))
+    for image in page.get_image_info():
+        if image.get("bbox"):
+            candidates.append(pymupdf.Rect(image["bbox"]))
+
+    regions = []
+    for candidate in candidates:
+        candidate &= page.rect
+        area = candidate.width * candidate.height
+        if candidate.is_empty or area <= 0:
+            continue
+        if any(_overlap_ratio(candidate, excluded) >= 0.5 for excluded in exclusions):
+            continue
+        regions.append(candidate)
+    if regions:
+        union = regions[0]
+        for region in regions[1:]:
+            union |= region
+        return tuple(float(value) for value in union)
+
+    margin = 36.0
+    left = min(page.rect.x0 + margin, page.rect.x1 - 1)
+    right = max(page.rect.x1 - margin, left + 1)
+    top = min(page.rect.y0 + margin, page.rect.y1 - 1)
+    bottom = min(max(caption["bbox"][1], top + 1), page.rect.y1)
+    return (left, top, right, bottom)
+
+
+def _add_synthetic_figures(
+    raw_blocks: list[dict[str, Any]],
+    pdf: pymupdf.Document,
+    doc_id: str,
+) -> None:
+    page_counts: dict[int, int] = {}
+    for item in raw_blocks:
+        page_counts[item["page_pdf"]] = page_counts.get(item["page_pdf"], 0) + 1
+
+    for caption in list(raw_blocks):
+        if caption["kind"] != "caption" or not caption.get("label"):
+            continue
+        parsed = parse_caption_label(caption["text"])
+        if not parsed or parsed[0] != "figure" or caption.get("caption_of_ref"):
+            continue
+        page_pdf = caption["page_pdf"]
+        page = pdf[page_pdf - 1]
+        bbox = _synthetic_figure_bbox(
+            page,
+            caption,
+            [item for item in raw_blocks if item["page_pdf"] == page_pdf],
+        )
+        page_counts[page_pdf] += 1
+        figure = {
+            "node": None,
+            "kind": "figure",
+            "label": caption["label"],
+            "text": "",
+            "html": None,
+            "grid": None,
+            "bbox": bbox,
+            "page_pdf": page_pdf,
+            "section_path": caption["section_path"],
+            "block_id": make_block_id(doc_id, page_pdf, page_counts[page_pdf]),
+            "flags": ["figure_region_heuristic"],
+            "source": {
+                "parser": "pymupdf",
+                "version": pymupdf.VersionBind,
+                "synthetic": True,
+            },
+        }
+        figure["caption_ref"] = caption
+        caption["caption_of_ref"] = figure
+        raw_blocks.append(figure)
+
+
 def _numbers(value: str) -> list[str]:
     return re.findall(r"\d+(?:\.\d+)?", value.replace("\u2212", "-").replace("\u2013", "-"))
 
@@ -430,6 +652,8 @@ def ingest_document(doc_id: str) -> Document:
     geometry_checks = []
     for page_index, page_node in enumerate(pages):
         page_pdf = page_index + 1
+        if page_pdf in paper.get("skip_pdf_pages", []):
+            continue
         page = pdf[page_index]
         marker_bbox = page_node.get("bbox") or [0.0, 0.0, page.rect.width, page.rect.height]
         marker_width = max(float(marker_bbox[2]) - float(marker_bbox[0]), 1.0)
@@ -459,6 +683,12 @@ def ingest_document(doc_id: str) -> Document:
                 if marker_type == "SectionHeader" and text and not section_path:
                     section_path = [text]
                 kind = _block_kind(item, section_path)
+                caption_info = parse_caption_label(text)
+                label = None
+                if caption_info:
+                    _, label = caption_info
+                    if kind == "paragraph":
+                        kind = "caption"
                 if kind is None or not text:
                     continue
                 raw_bbox = item.get("bbox") or marker_bbox
@@ -472,6 +702,7 @@ def ingest_document(doc_id: str) -> Document:
                     {
                         "node": item,
                         "kind": kind,
+                        "label": label,
                         "text": text,
                         "html": item.get("html") if kind in {"table", "equation"} else None,
                         "grid": table_grid(item.get("html")) if kind == "table" else None,
@@ -480,6 +711,7 @@ def ingest_document(doc_id: str) -> Document:
                         "section_path": section_path,
                     }
                 )
+        _add_pdf_caption_fallbacks(raw_blocks, page, page_pdf)
 
     paper_title = next((title for title in metadata["titles"] if _credible_title(title)), "")
     if not paper_title:
@@ -511,26 +743,14 @@ def ingest_document(doc_id: str) -> Document:
         if not item["section_path"]:
             item["section_path"] = current_section.copy()
 
-    id_to_raw = {item["node"].get("id"): item for item in raw_blocks if item["node"].get("id")}
-    group_links = []
-    for page_node in pages:
-        for node in _walk(page_node):
-            if node.get("block_type") not in {"TableGroup", "FigureGroup"}:
-                continue
-            refs = re.findall(r"<content-ref\s+src=['\"]([^'\"]+)", node.get("html") or "")
-            linked = [id_to_raw[ref] for ref in refs if ref in id_to_raw]
-            captions = [item for item in linked if item["kind"] == "caption"]
-            targets = [item for item in linked if item["kind"] in {"table", "figure"}]
-            for caption in captions:
-                for target in targets:
-                    caption["caption_of_ref"] = target
-                    target["caption_ref"] = caption
     page_block_counts: dict[int, int] = {}
     for item in raw_blocks:
         page_block_counts[item["page_pdf"]] = page_block_counts.get(item["page_pdf"], 0) + 1
         item["block_id"] = make_block_id(
             doc_id, item["page_pdf"], page_block_counts[item["page_pdf"]]
         )
+    _link_captions(raw_blocks)
+    _add_synthetic_figures(raw_blocks, pdf, doc_id)
 
     marker_tables = [item for item in raw_blocks if item["kind"] == "table" and item["grid"]]
     mineru_tables, mineru_checks = _mineru_tables(doc_id)
@@ -568,7 +788,17 @@ def ingest_document(doc_id: str) -> Document:
                 type=item["kind"],
                 page_pdf=page_pdf,
                 page_journal=journal_page(
-                    page_pdf, int(paper.get("pdf_page_offset", 0))
+                    page_pdf,
+                    int(paper.get("pdf_page_offset", 0)),
+                    paper.get("journal_pdf_pages"),
+                ),
+                page_label=page_label(
+                    page_pdf,
+                    journal_page(
+                        page_pdf,
+                        int(paper.get("pdf_page_offset", 0)),
+                        paper.get("journal_pdf_pages"),
+                    ),
                 ),
                 bbox=item["bbox"],
                 section_path=item["section_path"],
@@ -586,8 +816,11 @@ def ingest_document(doc_id: str) -> Document:
                 caption_of=(
                     item["caption_of_ref"]["block_id"] if item.get("caption_of_ref") else None
                 ),
+                label=item.get("label"),
                 image=image,
-                source={"parser": "marker", "version": marker_version},
+                source=item.get(
+                    "source", {"parser": "marker", "version": marker_version}
+                ),
                 flags=item.get("flags", []),
                 alternatives=item.get("alternatives", {}),
             )
