@@ -3,23 +3,29 @@ models:
     name: gpt-6-luna
     effort: low
   planner:
-    name: gpt-6.2-sol
-    effort: medium
+    name: gpt-6-luna
+    effort: low
   extractor:
     name: gpt-6.3-astra
-    effort: high
+    effort: medium
   support_check:
     name: gpt-6.2-sol
-    effort: medium
+    effort: low
   figure:
     name: gpt-6.1-terra
     effort: medium
   comparer:
     name: gpt-6.3-astra
-    effort: high
+    effort: medium
   judge:
-    name: gpt-5.5-pro
-    effort: high
+    name: gpt-6.2-sol
+    effort: medium
+  gold_compare:
+    name: gpt-6-luna
+    effort: low
+  concept_mapper:
+    name: gpt-6-luna
+    effort: low
   embedding: text-embedding-3-large
 reranker: BAAI/bge-reranker-base
 paths:

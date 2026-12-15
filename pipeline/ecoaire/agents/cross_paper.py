@@ -132,7 +132,7 @@ def map_concepts(doc_ids: list[str] | None = None) -> dict[str, Any]:
     result = generate_structured(
         prompt,
         load_prompt("concept_mapper").output_schema,
-        role="planner",
+        role="concept_mapper",
         schema_name="concept_mapper",
     )
     output = {"terms": result["terms"], "source_terms": terms}

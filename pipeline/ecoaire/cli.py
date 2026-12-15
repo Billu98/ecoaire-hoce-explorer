@@ -12,7 +12,7 @@ from .export import export_data
 from .graphs import build_graphs
 from .index import index_chunks
 from .ingest import ingest_document
-from .llm import call_counts
+from .llm import call_counts, usage_summary
 from .retrieve import hybrid_search
 from .schemas import Document
 
@@ -34,6 +34,7 @@ def _parser() -> argparse.ArgumentParser:
     extract.add_argument("--group", choices=GROUPS)
 
     subparsers.add_parser("figures")
+    subparsers.add_parser("usage")
 
     for name in ("compare", "graphs", "evaluate", "export", "run"):
         subparsers.add_parser(name)
@@ -203,6 +204,8 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(evaluate_records(), indent=2, ensure_ascii=False))
     elif args.command == "export":
         print(json.dumps(export_data(), indent=2, ensure_ascii=False))
+    elif args.command == "usage":
+        print(json.dumps(usage_summary(), indent=2, ensure_ascii=False))
     elif args.command == "run":
         print(json.dumps(_run_pipeline(), indent=2, ensure_ascii=False))
     elif args.command == "search":

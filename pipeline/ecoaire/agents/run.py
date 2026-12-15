@@ -324,7 +324,7 @@ def _gold_comparison(
     return generate_structured(
         prompt,
         load_prompt("gold_compare").output_schema,
-        role="support_check",
+        role="gold_compare",
         schema_name="gold_comparer",
     )
 

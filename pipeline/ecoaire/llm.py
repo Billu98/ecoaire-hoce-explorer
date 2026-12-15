@@ -13,11 +13,12 @@ from .config import ROOT, model_config, path_for
 
 _COUNTER_LOCK = threading.Lock()
 _COUNTERS_PATH = path_for("work", "cache", "call_counts.json")
+_USAGE_PATH = path_for("work", "cache", "usage.jsonl")
 
 
 @lru_cache(maxsize=1)
 def _client() -> OpenAI:
-    return OpenAI()
+    return OpenAI(max_retries=0)
 
 
 def _key(payload: dict[str, Any]) -> str:
@@ -42,13 +43,101 @@ def _update_counts(**increments: int) -> None:
         _atomic_json(_COUNTERS_PATH, counts)
 
 
+def _usage_value(usage: Any, name: str) -> Any:
+    if isinstance(usage, dict):
+        return usage.get(name)
+    return getattr(usage, name, None)
+
+
+def _record_usage(role: str, model: str, effort: str | None, usage: Any) -> None:
+    input_tokens = _usage_value(usage, "input_tokens")
+    if input_tokens is None:
+        input_tokens = _usage_value(usage, "prompt_tokens")
+    input_details = _usage_value(usage, "input_tokens_details")
+    output_details = _usage_value(usage, "output_tokens_details")
+    cached_input_tokens = _usage_value(usage, "cached_input_tokens")
+    if cached_input_tokens is None:
+        cached_input_tokens = _usage_value(input_details, "cached_tokens")
+    reasoning_tokens = _usage_value(usage, "reasoning_tokens")
+    if reasoning_tokens is None:
+        reasoning_tokens = _usage_value(output_details, "reasoning_tokens")
+    entry = {
+        "role": role,
+        "model": model,
+        "effort": effort,
+        "input_tokens": int(input_tokens or 0),
+        "cached_input_tokens": int(cached_input_tokens or 0),
+        "output_tokens": int(_usage_value(usage, "output_tokens") or 0),
+        "reasoning_tokens": int(reasoning_tokens or 0),
+    }
+    with _COUNTER_LOCK:
+        _USAGE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        with _USAGE_PATH.open("a", encoding="utf-8") as stream:
+            stream.write(json.dumps(entry, ensure_ascii=False) + "\n")
+
+
+def usage_summary() -> dict[str, Any]:
+    by_role_model: dict[tuple[str, str], dict[str, Any]] = {}
+    if _USAGE_PATH.exists():
+        for line in _USAGE_PATH.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            entry = json.loads(line)
+            key = (entry["role"], entry["model"])
+            totals = by_role_model.setdefault(
+                key,
+                {
+                    "role": entry["role"],
+                    "model": entry["model"],
+                    "calls": 0,
+                    "efforts": set(),
+                    "input_tokens": 0,
+                    "cached_input_tokens": 0,
+                    "output_tokens": 0,
+                    "reasoning_tokens": 0,
+                },
+            )
+            totals["calls"] += 1
+            if entry.get("effort") is not None:
+                totals["efforts"].add(entry["effort"])
+            for name in (
+                "input_tokens",
+                "cached_input_tokens",
+                "output_tokens",
+                "reasoning_tokens",
+            ):
+                totals[name] += int(entry.get(name, 0))
+
+    rows = []
+    for totals in sorted(
+        by_role_model.values(), key=lambda row: (row["role"], row["model"])
+    ):
+        rows.append(
+            {
+                **totals,
+                "efforts": sorted(totals["efforts"]),
+            }
+        )
+    return {"api_calls": sum(row["calls"] for row in rows), "by_role_model": rows}
+
+
 def call_counts() -> dict[str, Any]:
     counts = (
         json.loads(_COUNTERS_PATH.read_text(encoding="utf-8"))
         if _COUNTERS_PATH.exists()
         else {}
     )
-    roles = ("context", "planner", "extractor", "support_check", "figure", "comparer", "judge")
+    roles = (
+        "context",
+        "planner",
+        "extractor",
+        "support_check",
+        "figure",
+        "comparer",
+        "judge",
+        "gold_compare",
+        "concept_mapper",
+    )
     counts.setdefault("context_api_calls", 0)
     counts.setdefault("context_cache_hits", 0)
     counts.setdefault("embedding_api_calls", 0)
@@ -81,6 +170,7 @@ def generate_text(
     if effort is not None:
         kwargs["reasoning"] = {"effort": effort}
     response = _client().responses.create(**kwargs)
+    _record_usage(role, config.name, effort, response.usage)
     text = response.output_text.strip()
     _atomic_json(cache_path, {"text": text})
     _update_counts(**{f"{role}_api_calls": 1})
@@ -127,6 +217,7 @@ def generate_structured(
     if effort is not None:
         kwargs["reasoning"] = {"effort": effort}
     response = _client().responses.create(**kwargs)
+    _record_usage(role, config.name, effort, response.usage)
     result = json.loads(response.output_text)
     _atomic_json(cache_path, result)
     _update_counts(**{f"{role}_api_calls": 1})
@@ -173,6 +264,7 @@ def generate_vision_text(
     if effort is not None:
         kwargs["reasoning"] = {"effort": effort}
     response = _client().responses.create(**kwargs)
+    _record_usage(role, config.name, effort, response.usage)
     text = response.output_text.strip()
     _atomic_json(cache_path, {"text": text})
     _update_counts(**{f"{role}_api_calls": 1})
@@ -204,6 +296,7 @@ def embed_texts(texts: list[str], *, batch_size: int = 100) -> list[list[float]]
             model=model,
             input=[text for _, text in batch],
         )
+        _record_usage("embedding", model, None, response.usage)
         for item in response.data:
             key, _ = batch[item.index]
             embedding = item.embedding
