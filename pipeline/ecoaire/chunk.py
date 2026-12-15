@@ -20,6 +20,14 @@ FIGURE_LABEL = re.compile(
     r"\b(?:extended\s+data\s+)?(?:fig(?:ure)?\.?)\s+\d+[a-z]?\b",
     re.IGNORECASE,
 )
+_ABBREVIATION_PERIOD = re.compile(
+    r"\b(?:figs?|eqs?|et\s+al|e\.g|i\.e|ca|approx|vs|no|refs?|suppl)\.",
+    re.IGNORECASE,
+)
+_INITIAL_NAME = re.compile(
+    r"(?<![A-Za-z])(?:[A-Z]\.\s+){2,}(?:[A-Z][a-z]+|[A-Z]{2,})\b"
+)
+_PROTECTED_PERIOD = "\ue000"
 
 
 def serialize_table_row(
@@ -42,9 +50,20 @@ def _token_estimate(text: str) -> int:
 
 
 def _sentences(text: str) -> list[str]:
+    text = _ABBREVIATION_PERIOD.sub(
+        lambda match: f"{match.group(0)[:-1]}{_PROTECTED_PERIOD}", text.strip()
+    )
+    text = _INITIAL_NAME.sub(
+        lambda match: re.sub(
+            r"([A-Z])\.",
+            lambda initial: f"{initial.group(1)}{_PROTECTED_PERIOD}",
+            match.group(0),
+        ),
+        text,
+    )
     return [
-        sentence.strip()
-        for sentence in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'“‘])", text.strip())
+        sentence.strip().replace(_PROTECTED_PERIOD, ".")
+        for sentence in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'“‘])", text)
         if sentence.strip()
     ]
 

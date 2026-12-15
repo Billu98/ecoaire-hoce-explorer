@@ -3,7 +3,12 @@ from collections import Counter
 from ecoaire.agents.cross_paper import _verified_record
 from ecoaire.agents.router import page_mismatch, quote_not_found
 from ecoaire.agents.verify import verify_quote
-from ecoaire.chunk import _block_body_text, _context_prompt, build_chunks
+from ecoaire.chunk import (
+    _block_body_text,
+    _context_prompt,
+    _sentences,
+    build_chunks,
+)
 from ecoaire.config import model_config
 from ecoaire.evaluate import _field_summary, _quote_verification_summary
 from ecoaire.llm import _key
@@ -133,8 +138,8 @@ def test_text_and_figure_chunk_bodies_prefer_cleaned_text_layer():
     paragraph = _block(
         "sample:p1:b004",
         "paragraph",
-        text="Marker says Figure 2 result.",
-        text_layer="PDF says Figure 2 result.",
+        text="Marker says Fig. 2 result.",
+        text_layer="PDF says Fig. 2 result.",
     )
     fallback = _block(
         "sample:p1:b005",
@@ -149,13 +154,55 @@ def test_text_and_figure_chunk_bodies_prefer_cleaned_text_layer():
     figure_body = next(chunk.body for chunk in chunks if chunk.kind == "figure")
     text_body = next(chunk.body for chunk in chunks if chunk.kind == "text")
     assert "PDF caption text." in figure_body
-    assert "PDF says Figure 2 result." in figure_body
+    assert "PDF says Fig. 2 result." in figure_body
     assert "Marker caption" not in figure_body
     assert "**" not in figure_body and "#" not in figure_body and "$" not in figure_body
-    assert "PDF says Figure 2 result." in text_body
+    assert "PDF says Fig. 2 result." in text_body
     assert "PDF heading text" in text_body
     assert "Marker fallback." in text_body
     assert "Marker says" not in text_body
+
+
+def test_sentence_splitter_protects_abbreviations_initials_and_decimals():
+    text = (
+        "Fig. 2, Figs. 3, Eq. 1, Eqs. 2, et al., e.g., i.e., ca., approx., "
+        "vs., No., Ref., Refs., Suppl., P. T. J. Johnson, and 0.29 are cited. "
+        "Next sentence."
+    )
+    assert _sentences(text) == [
+        "Fig. 2, Figs. 3, Eq. 1, Eqs. 2, et al., e.g., i.e., ca., approx., "
+        "vs., No., Ref., Refs., Suppl., P. T. J. Johnson, and 0.29 are cited.",
+        "Next sentence.",
+    ]
+
+
+def test_figure_reference_captures_only_sentence_with_extended_data_label():
+    figure = _block(
+        "sample:p1:b001",
+        "figure",
+        label="Extended Data Fig. 5",
+        caption_block="sample:p1:b002",
+    )
+    caption = _block(
+        "sample:p1:b002",
+        "caption",
+        text="Marker caption",
+        text_layer="PDF caption.",
+    )
+    paragraph = _block(
+        "sample:p1:b003",
+        "paragraph",
+        text="Extended Data Fig. 5a shows X. Next sentence.",
+        text_layer="Extended Data Fig. 5a shows X. Next sentence.",
+    )
+    chunks = build_chunks(
+        _document([figure, caption, paragraph]), with_context=False
+    )
+
+    figure_body = next(chunk.body for chunk in chunks if chunk.kind == "figure")
+    assert figure_body == (
+        "Extended Data Fig. 5\n\nPDF caption.\n\nExtended Data Fig. 5a shows X."
+    )
 
 
 def test_table_cells_are_treated_as_verified_by_router_and_summaries():
