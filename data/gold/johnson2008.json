@@ -1,0 +1,165 @@
+{
+  "id": "johnson2008",
+  "citation": "Johnson PTJ, Olden JD, Vander Zanden MJ (2008). Dam invaders: impoundments facilitate biological invasions into freshwaters. Frontiers in Ecology and the Environment 6(7): 357-363.",
+  "doi": "10.1890/070156",
+  "pdf_page_offset": 356,
+  "expert_annotation": {
+    "source": "Hi-K_Disturbance.xlsx",
+    "verdict": "Supported",
+    "measure_of_disturbance": "comparison of impoundments and natural lakes",
+    "type_of_disturbance": "Others",
+    "direct_anthropogenic": "Yes",
+    "measure_of_invasion_success": "Establishment success"
+  },
+  "H": {
+    "stated": "we quantitatively test the hypothesis that impoundments facilitate the introduction and establishment of aquatic invasive species in lake ecosystems",
+    "normalized": "Human-created, more disturbed water bodies (impoundments) are more invasible than natural lakes.",
+    "relation_to_canonical": "narrower",
+    "relation_note": "Disturbance is bundled into a habitat type: impoundments are younger, more accessible, more connected and 'more disturbed' than lakes. Propagule pressure is modeled alongside.",
+    "provenance": [
+      {
+        "quote": "Here, we quantitatively test the hypothesis that impoundments facilitate the introduction and establishment of aquatic invasive species in lake ecosystems.",
+        "page": 357,
+        "section": "Abstract"
+      },
+      {
+        "quote": "they are built on riverine systems with hydrologic connections to neighboring lakes, and are younger in age and experience greater disturbance than do natural systems",
+        "page": 357,
+        "section": "Introduction"
+      }
+    ]
+  },
+  "O": {
+    "disturbance_variable": "Binary water-body type: impoundment vs natural lake",
+    "invasion_success_variable": "Presence/absence (establishment) of 5 nuisance invaders; number of invaders per water body",
+    "covariates": [
+      "surface area",
+      "watershed area",
+      "max depth",
+      "Secchi depth",
+      "conductivity",
+      "hydrologic connectivity",
+      "human accessibility",
+      "distance to nearest Great Lake",
+      "number of boat landings (propagule-pressure proxy)"
+    ],
+    "methods": [
+      "two-tailed chi-squared tests + odds ratios",
+      "species-specific logistic regression, AIC model selection",
+      "present vs historical (no-impoundment) landscape distance scenario"
+    ],
+    "provenance": [
+      {
+        "quote": "We used two-tailed chi-squared tests of independence to compare the invasion likelihood of natural lakes and impoundments for each invader, and assessed the effect size of significant relationships using the odds ratio.",
+        "page": 359,
+        "section": "Methods"
+      },
+      {
+        "quote": "we followed Leung et al. (2006) in using the number of boat landings per water body as a proxy for invader propagule pressure",
+        "page": 359,
+        "section": "Methods"
+      },
+      {
+        "ref": "Table 1",
+        "page": 361
+      }
+    ]
+  },
+  "C": {
+    "ecosystem": "Lentic freshwater: natural lakes and reservoirs/impoundments",
+    "taxa": [
+      "Myriophyllum spicatum",
+      "Dreissena polymorpha",
+      "Bythotrephes longimanus",
+      "Osmerus mordax",
+      "Orconectes rusticus"
+    ],
+    "region": "Wisconsin and Upper Peninsula Michigan, USA (Laurentian Great Lakes region)",
+    "scale": "Regional; 5281 water bodies compiled, 1080 surveyed",
+    "design": "Observational, cross-sectional landscape comparison",
+    "provenance": [
+      {
+        "quote": "we compiled physicochemical data for 5281 water bodies (4200 lakes and 1081 impoundments)",
+        "page": 358,
+        "section": "Methods"
+      },
+      {
+        "ref": "Figure 1",
+        "page": 358
+      }
+    ]
+  },
+  "E": {
+    "direction": "supports",
+    "summary": "All 5 invaders more frequent in impoundments (OR 2.4-7.8); impoundment status stays significant for 4 of 5 in multivariate models (OR 2.1-300); zebra mussel effect absorbed by conductivity/watershed area.",
+    "effect_sizes": [
+      {
+        "label": "Eurasian watermilfoil OR",
+        "value": 2.4
+      },
+      {
+        "label": "rusty crayfish OR",
+        "value": 2.5
+      },
+      {
+        "label": "zebra mussel OR",
+        "value": 2.7
+      },
+      {
+        "label": "rainbow smelt OR",
+        "value": 3.0
+      },
+      {
+        "label": "spiny water flea OR",
+        "value": 7.8
+      }
+    ],
+    "uncertainty": "Sampling weighted to accessible water bodies; authors cannot exclude residual propagule-pressure differences.",
+    "provenance": [
+      {
+        "quote": "For each of the five invaders, impoundments were significantly more likely than natural lakes to be invaded",
+        "page": 359,
+        "section": "Results",
+        "ref": "Figure 2a"
+      },
+      {
+        "quote": "impoundment status remained a significant explanatory variable for predicting the occurrence of four out of five invaders (odds ratio ranging from 2.1 to 300)",
+        "page": 359,
+        "section": "Results",
+        "ref": "Table 1"
+      },
+      {
+        "quote": "For zebra mussels alone, inclusion of either conductivity or watershed area as predictor variables eliminated impoundment status from the best-fit model (Table 1).",
+        "page": 360,
+        "section": "Results"
+      },
+      {
+        "quote": "However, we cannot exclude the possibility that lakes and impoundments differ in invader propagule pressure beyond what we showed in our analysis.",
+        "page": 362,
+        "section": "Discussion"
+      }
+    ]
+  },
+  "causal_claims": [
+    {
+      "cause": "impoundment (young age, disturbance, niche availability)",
+      "effect": "lower biotic resistance",
+      "sign": "+"
+    },
+    {
+      "cause": "lower biotic resistance",
+      "effect": "invader establishment",
+      "sign": "+"
+    },
+    {
+      "cause": "boat landings (propagule pressure)",
+      "effect": "invader occurrence",
+      "sign": "+"
+    },
+    {
+      "cause": "impoundments",
+      "effect": "distance to nearest invaded water body",
+      "sign": "-"
+    }
+  ]
+}

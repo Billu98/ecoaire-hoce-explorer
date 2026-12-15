@@ -1,0 +1,9 @@
+.env
+data/pdfs/
+data/parsed/
+data/work/
+node_modules/
+app/dist/
+__pycache__/
+*.egg-info
+.venv/

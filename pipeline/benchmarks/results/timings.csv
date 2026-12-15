@@ -1,0 +1,13 @@
+tool,version,paper,seconds,status,notes
+docling,2.159.0,johnson2008,410.203,success,table_structure=accurate; OCR=off; formula_enrichment=True; picture_classification=True; picture_description=True; docling_embedded_images=0; bbox_image_extraction=0.297s; images_saved=3
+docling,2.159.0,kang2007,296.971,success,table_structure=accurate; OCR=off; formula_enrichment=True; picture_classification=True; picture_description=True; docling_embedded_images=0; bbox_image_extraction=0.085s; images_saved=2
+docling,2.159.0,haase2023,71.518,success,table_structure=accurate; OCR=off; formula_enrichment=True; picture_classification=True; picture_description=False; rerun after stopping picture_description=True pass; docling_embedded_images=16; bbox_image_extraction=1.587s; images_saved=16; table/formula settings retained
+marker,2.2.1,johnson2008,22.993,success,"default settings; output_format=markdown,json; --use_llm omitted; images_saved=0"
+marker,2.2.1,kang2007,25.018,success,"default settings; output_format=markdown,json; --use_llm omitted; images_saved=0"
+marker,2.2.1,haase2023,48.393,success,"default settings; output_format=markdown,json; --use_llm omitted; images_saved=0"
+grobid,0.8.2.1-crf,johnson2008,25.843,success,"teiCoordinates=figure,table,formula; no separate image files emitted by processFulltextDocument"
+grobid,0.8.2.1-crf,kang2007,3.027,success,"teiCoordinates=figure,table,formula; no separate image files emitted by processFulltextDocument"
+grobid,0.8.2.1-crf,haase2023,3.949,success,"teiCoordinates=figure,table,formula; no separate image files emitted by processFulltextDocument"
+mineru,2.7.6,johnson2008,503.389,success,backend=pipeline; device=cpu; method=auto; formulas/tables enabled
+mineru,2.7.6,kang2007,634.369,success,backend=pipeline; device=cpu; method=auto; formulas/tables enabled
+mineru,2.7.6,haase2023,302.011,success,backend=pipeline; device=cpu; method=auto; formulas/tables enabled

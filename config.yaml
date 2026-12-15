@@ -1,0 +1,10 @@
+models:
+  context:
+    name: gpt-6-luna
+    effort: low
+  embedding: text-embedding-3-large
+reranker: BAAI/bge-reranker-base
+paths:
+  pdfs: data/pdfs
+  parsed: data/parsed
+  work: data/work

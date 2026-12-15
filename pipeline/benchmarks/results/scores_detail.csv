@@ -1,0 +1,221 @@
+tool,paper,test,item,exact,fuzzy
+pdftotext,johnson2008,quote,"Here, we quantitatively test the hypothesis that impoundments facilitate the int",True,True
+pdftotext,johnson2008,quote,they are built on riverine systems with hydrologic connections to neighboring la,True,True
+pdftotext,johnson2008,quote,We used two-tailed chi-squared tests of independence to compare the invasion lik,True,True
+pdftotext,johnson2008,quote,we followed Leung et al. (2006) in using the number of boat landings per water b,True,True
+pdftotext,johnson2008,quote,we compiled physicochemical data for 5281 water bodies (4200 lakes and 1081 impo,True,True
+pdftotext,johnson2008,quote,"For each of the five invaders, impoundments were significantly more likely than ",True,True
+pdftotext,johnson2008,quote,impoundment status remained a significant explanatory variable for predicting th,True,True
+pdftotext,johnson2008,quote,"For zebra mussels alone, inclusion of either conductivity or watershed area as p",True,True
+pdftotext,johnson2008,quote,"However, we cannot exclude the possibility that lakes and impoundments differ in",False,True
+pdftotext,johnson2008,caption,"Best-fit logistic regression models for each freshwater invasive species, as det",True,True
+pdftotext,johnson2008,table,Impoundment status,False,False
+pdftotext,johnson2008,table,Number of boat landings,False,False
+pdftotext,johnson2008,table,Secchi depth,False,False
+pdftotext,johnson2008,table,Conductance,False,False
+pdftotext,kang2007,quote,Biotic resistance to nonindigenous species establishment is thought to be greate,True,True
+pdftotext,kang2007,quote,"Evidence that E. ischnus is limited to relatively disturbed locations, character",True,True
+pdftotext,kang2007,quote,Our study used the five specific stressor variables that summarized most of the ,True,True
+pdftotext,kang2007,quote,habitat potentially suitable for E. ischnus was defined as those sites occupied ,True,True
+pdftotext,kang2007,quote,"E. ischnus presence/absence (coded 1/0, respectively) site values were regressed",True,True
+pdftotext,kang2007,quote,Amphipods were sampled at a total of 149 sites distributed across the U.S. coast,True,True
+pdftotext,kang2007,quote,This study uses data from 97 of these locations,True,True
+pdftotext,kang2007,quote,"Overall, the presence or absence of E. ischnus at G. fasciatus sites was indepen",True,True
+pdftotext,kang2007,quote,E. ischnus and Dreissena spp. co-occurrence was highly significant across many s,True,True
+pdftotext,kang2007,quote,it imparts weak support at best for the disturbance hypothesis,True,True
+pdftotext,kang2007,quote,Results from this study do not support the disturbance hypothesis,True,True
+pdftotext,kang2007,caption,"Ranges of overall nutrient input, N and P load, agricultural land area, human po",True,True
+pdftotext,kang2007,caption,"Number of sites with presence (D only or E only), co-occurrence (E and D)",True,True
+pdftotext,kang2007,table,Basin,False,False
+pdftotext,kang2007,table,Michigan,False,False
+pdftotext,kang2007,table,Huron,False,False
+pdftotext,kang2007,table,Erie,False,False
+pdftotext,haase2023,quote,We therefore examined whether changes in abundance and richness were driven by t,True,True
+pdftotext,haase2023,quote,"Non-native species were defined as introduced species (that is, those present du",True,True
+pdftotext,haase2023,quote,The areas of cropland and urban land were calculated as the percentage of the up,True,True
+pdftotext,haase2023,quote,Estimates of trends in non-native species richness and abundance were restricted,True,True
+pdftotext,haase2023,quote,We used hierarchical Bayesian models to estimate trends and identify drivers of ,True,True
+pdftotext,haase2023,quote,"using a comprehensive dataset of 1,816 time series collected in riverine systems",True,True
+pdftotext,haase2023,quote,"In total, we identified 61 non-native species.",True,True
+pdftotext,haase2023,quote,"non-native species richness (+3.97% per year, 0.99 probability) and abundance (+",True,True
+pdftotext,haase2023,quote,A greater percentage of upstream urban areas had negative effects on taxon richn,True,True
+pdftotext,haase2023,quote,are hubs of non-native species invasions (Extended Data Fig. 5a),True,True
+pdftotext,haase2023,quote,Larger rivers became relatively more prone to invasion by non-native species,True,True
+pdftotext,haase2023,quote,the percentage of the upstream catchment covered by urban areas and cropland on ,True,True
+pdftotext,haase2023,caption,Estimated effects of environmental drivers on biodiversity metrics representing ,True,True
+docling,johnson2008,quote,"Here, we quantitatively test the hypothesis that impoundments facilitate the int",True,True
+docling,johnson2008,quote,they are built on riverine systems with hydrologic connections to neighboring la,True,True
+docling,johnson2008,quote,We used two-tailed chi-squared tests of independence to compare the invasion lik,True,True
+docling,johnson2008,quote,we followed Leung et al. (2006) in using the number of boat landings per water b,True,True
+docling,johnson2008,quote,we compiled physicochemical data for 5281 water bodies (4200 lakes and 1081 impo,True,True
+docling,johnson2008,quote,"For each of the five invaders, impoundments were significantly more likely than ",True,True
+docling,johnson2008,quote,impoundment status remained a significant explanatory variable for predicting th,True,True
+docling,johnson2008,quote,"For zebra mussels alone, inclusion of either conductivity or watershed area as p",True,True
+docling,johnson2008,quote,"However, we cannot exclude the possibility that lakes and impoundments differ in",True,True
+docling,johnson2008,caption,"Best-fit logistic regression models for each freshwater invasive species, as det",True,True
+docling,johnson2008,table,Impoundment status,False,True
+docling,johnson2008,table,Number of boat landings,False,True
+docling,johnson2008,table,Secchi depth,False,True
+docling,johnson2008,table,Conductance,False,True
+docling,kang2007,quote,Biotic resistance to nonindigenous species establishment is thought to be greate,True,True
+docling,kang2007,quote,"Evidence that E. ischnus is limited to relatively disturbed locations, character",True,True
+docling,kang2007,quote,Our study used the five specific stressor variables that summarized most of the ,True,True
+docling,kang2007,quote,habitat potentially suitable for E. ischnus was defined as those sites occupied ,True,True
+docling,kang2007,quote,"E. ischnus presence/absence (coded 1/0, respectively) site values were regressed",True,True
+docling,kang2007,quote,Amphipods were sampled at a total of 149 sites distributed across the U.S. coast,True,True
+docling,kang2007,quote,This study uses data from 97 of these locations,False,True
+docling,kang2007,quote,"Overall, the presence or absence of E. ischnus at G. fasciatus sites was indepen",True,True
+docling,kang2007,quote,E. ischnus and Dreissena spp. co-occurrence was highly significant across many s,True,True
+docling,kang2007,quote,it imparts weak support at best for the disturbance hypothesis,True,True
+docling,kang2007,quote,Results from this study do not support the disturbance hypothesis,True,True
+docling,kang2007,caption,"Ranges of overall nutrient input, N and P load, agricultural land area, human po",True,True
+docling,kang2007,caption,"Number of sites with presence (D only or E only), co-occurrence (E and D)",True,True
+docling,kang2007,table,Basin,False,True
+docling,kang2007,table,Michigan,False,True
+docling,kang2007,table,Huron,False,True
+docling,kang2007,table,Erie,False,True
+docling,haase2023,quote,We therefore examined whether changes in abundance and richness were driven by t,True,True
+docling,haase2023,quote,"Non-native species were defined as introduced species (that is, those present du",True,True
+docling,haase2023,quote,The areas of cropland and urban land were calculated as the percentage of the up,True,True
+docling,haase2023,quote,Estimates of trends in non-native species richness and abundance were restricted,True,True
+docling,haase2023,quote,We used hierarchical Bayesian models to estimate trends and identify drivers of ,True,True
+docling,haase2023,quote,"using a comprehensive dataset of 1,816 time series collected in riverine systems",True,True
+docling,haase2023,quote,"In total, we identified 61 non-native species.",True,True
+docling,haase2023,quote,"non-native species richness (+3.97% per year, 0.99 probability) and abundance (+",True,True
+docling,haase2023,quote,A greater percentage of upstream urban areas had negative effects on taxon richn,True,True
+docling,haase2023,quote,are hubs of non-native species invasions (Extended Data Fig. 5a),True,True
+docling,haase2023,quote,Larger rivers became relatively more prone to invasion by non-native species,True,True
+docling,haase2023,quote,the percentage of the upstream catchment covered by urban areas and cropland on ,True,True
+docling,haase2023,caption,Estimated effects of environmental drivers on biodiversity metrics representing ,True,True
+mineru,johnson2008,quote,"Here, we quantitatively test the hypothesis that impoundments facilitate the int",True,True
+mineru,johnson2008,quote,they are built on riverine systems with hydrologic connections to neighboring la,True,True
+mineru,johnson2008,quote,We used two-tailed chi-squared tests of independence to compare the invasion lik,True,True
+mineru,johnson2008,quote,we followed Leung et al. (2006) in using the number of boat landings per water b,True,True
+mineru,johnson2008,quote,we compiled physicochemical data for 5281 water bodies (4200 lakes and 1081 impo,True,True
+mineru,johnson2008,quote,"For each of the five invaders, impoundments were significantly more likely than ",True,True
+mineru,johnson2008,quote,impoundment status remained a significant explanatory variable for predicting th,True,True
+mineru,johnson2008,quote,"For zebra mussels alone, inclusion of either conductivity or watershed area as p",True,True
+mineru,johnson2008,quote,"However, we cannot exclude the possibility that lakes and impoundments differ in",True,True
+mineru,johnson2008,caption,"Best-fit logistic regression models for each freshwater invasive species, as det",True,True
+mineru,johnson2008,table,Impoundment status,True,True
+mineru,johnson2008,table,Number of boat landings,True,True
+mineru,johnson2008,table,Secchi depth,False,False
+mineru,johnson2008,table,Conductance,True,True
+mineru,kang2007,quote,Biotic resistance to nonindigenous species establishment is thought to be greate,True,True
+mineru,kang2007,quote,"Evidence that E. ischnus is limited to relatively disturbed locations, character",False,True
+mineru,kang2007,quote,Our study used the five specific stressor variables that summarized most of the ,True,True
+mineru,kang2007,quote,habitat potentially suitable for E. ischnus was defined as those sites occupied ,False,True
+mineru,kang2007,quote,"E. ischnus presence/absence (coded 1/0, respectively) site values were regressed",False,True
+mineru,kang2007,quote,Amphipods were sampled at a total of 149 sites distributed across the U.S. coast,True,True
+mineru,kang2007,quote,This study uses data from 97 of these locations,True,True
+mineru,kang2007,quote,"Overall, the presence or absence of E. ischnus at G. fasciatus sites was indepen",False,True
+mineru,kang2007,quote,E. ischnus and Dreissena spp. co-occurrence was highly significant across many s,False,True
+mineru,kang2007,quote,it imparts weak support at best for the disturbance hypothesis,True,True
+mineru,kang2007,quote,Results from this study do not support the disturbance hypothesis,True,True
+mineru,kang2007,caption,"Ranges of overall nutrient input, N and P load, agricultural land area, human po",True,True
+mineru,kang2007,caption,"Number of sites with presence (D only or E only), co-occurrence (E and D)",False,False
+mineru,kang2007,table,Basin,True,True
+mineru,kang2007,table,Michigan,True,True
+mineru,kang2007,table,Huron,True,True
+mineru,kang2007,table,Erie,True,True
+mineru,haase2023,quote,We therefore examined whether changes in abundance and richness were driven by t,True,True
+mineru,haase2023,quote,"Non-native species were defined as introduced species (that is, those present du",True,True
+mineru,haase2023,quote,The areas of cropland and urban land were calculated as the percentage of the up,True,True
+mineru,haase2023,quote,Estimates of trends in non-native species richness and abundance were restricted,True,True
+mineru,haase2023,quote,We used hierarchical Bayesian models to estimate trends and identify drivers of ,True,True
+mineru,haase2023,quote,"using a comprehensive dataset of 1,816 time series collected in riverine systems",True,True
+mineru,haase2023,quote,"In total, we identified 61 non-native species.",True,True
+mineru,haase2023,quote,"non-native species richness (+3.97% per year, 0.99 probability) and abundance (+",False,False
+mineru,haase2023,quote,A greater percentage of upstream urban areas had negative effects on taxon richn,True,True
+mineru,haase2023,quote,are hubs of non-native species invasions (Extended Data Fig. 5a),True,True
+mineru,haase2023,quote,Larger rivers became relatively more prone to invasion by non-native species,True,True
+mineru,haase2023,quote,the percentage of the upstream catchment covered by urban areas and cropland on ,True,True
+mineru,haase2023,caption,Estimated effects of environmental drivers on biodiversity metrics representing ,True,True
+marker,johnson2008,quote,"Here, we quantitatively test the hypothesis that impoundments facilitate the int",True,True
+marker,johnson2008,quote,they are built on riverine systems with hydrologic connections to neighboring la,True,True
+marker,johnson2008,quote,We used two-tailed chi-squared tests of independence to compare the invasion lik,True,True
+marker,johnson2008,quote,we followed Leung et al. (2006) in using the number of boat landings per water b,True,True
+marker,johnson2008,quote,we compiled physicochemical data for 5281 water bodies (4200 lakes and 1081 impo,True,True
+marker,johnson2008,quote,"For each of the five invaders, impoundments were significantly more likely than ",True,True
+marker,johnson2008,quote,impoundment status remained a significant explanatory variable for predicting th,True,True
+marker,johnson2008,quote,"For zebra mussels alone, inclusion of either conductivity or watershed area as p",True,True
+marker,johnson2008,quote,"However, we cannot exclude the possibility that lakes and impoundments differ in",True,True
+marker,johnson2008,caption,"Best-fit logistic regression models for each freshwater invasive species, as det",True,True
+marker,johnson2008,table,Impoundment status,True,True
+marker,johnson2008,table,Number of boat landings,True,True
+marker,johnson2008,table,Secchi depth,True,True
+marker,johnson2008,table,Conductance,True,True
+marker,kang2007,quote,Biotic resistance to nonindigenous species establishment is thought to be greate,True,True
+marker,kang2007,quote,"Evidence that E. ischnus is limited to relatively disturbed locations, character",True,True
+marker,kang2007,quote,Our study used the five specific stressor variables that summarized most of the ,True,True
+marker,kang2007,quote,habitat potentially suitable for E. ischnus was defined as those sites occupied ,True,True
+marker,kang2007,quote,"E. ischnus presence/absence (coded 1/0, respectively) site values were regressed",True,True
+marker,kang2007,quote,Amphipods were sampled at a total of 149 sites distributed across the U.S. coast,True,True
+marker,kang2007,quote,This study uses data from 97 of these locations,True,True
+marker,kang2007,quote,"Overall, the presence or absence of E. ischnus at G. fasciatus sites was indepen",True,True
+marker,kang2007,quote,E. ischnus and Dreissena spp. co-occurrence was highly significant across many s,True,True
+marker,kang2007,quote,it imparts weak support at best for the disturbance hypothesis,True,True
+marker,kang2007,quote,Results from this study do not support the disturbance hypothesis,True,True
+marker,kang2007,caption,"Ranges of overall nutrient input, N and P load, agricultural land area, human po",True,True
+marker,kang2007,caption,"Number of sites with presence (D only or E only), co-occurrence (E and D)",True,True
+marker,kang2007,table,Basin,False,False
+marker,kang2007,table,Michigan,True,True
+marker,kang2007,table,Huron,True,True
+marker,kang2007,table,Erie,True,True
+marker,haase2023,quote,We therefore examined whether changes in abundance and richness were driven by t,True,True
+marker,haase2023,quote,"Non-native species were defined as introduced species (that is, those present du",True,True
+marker,haase2023,quote,The areas of cropland and urban land were calculated as the percentage of the up,True,True
+marker,haase2023,quote,Estimates of trends in non-native species richness and abundance were restricted,True,True
+marker,haase2023,quote,We used hierarchical Bayesian models to estimate trends and identify drivers of ,True,True
+marker,haase2023,quote,"using a comprehensive dataset of 1,816 time series collected in riverine systems",True,True
+marker,haase2023,quote,"In total, we identified 61 non-native species.",True,True
+marker,haase2023,quote,"non-native species richness (+3.97% per year, 0.99 probability) and abundance (+",True,True
+marker,haase2023,quote,A greater percentage of upstream urban areas had negative effects on taxon richn,True,True
+marker,haase2023,quote,are hubs of non-native species invasions (Extended Data Fig. 5a),True,True
+marker,haase2023,quote,Larger rivers became relatively more prone to invasion by non-native species,True,True
+marker,haase2023,quote,the percentage of the upstream catchment covered by urban areas and cropland on ,True,True
+marker,haase2023,caption,Estimated effects of environmental drivers on biodiversity metrics representing ,True,True
+grobid,johnson2008,quote,"Here, we quantitatively test the hypothesis that impoundments facilitate the int",True,True
+grobid,johnson2008,quote,they are built on riverine systems with hydrologic connections to neighboring la,True,True
+grobid,johnson2008,quote,We used two-tailed chi-squared tests of independence to compare the invasion lik,True,True
+grobid,johnson2008,quote,we followed Leung et al. (2006) in using the number of boat landings per water b,True,True
+grobid,johnson2008,quote,we compiled physicochemical data for 5281 water bodies (4200 lakes and 1081 impo,True,True
+grobid,johnson2008,quote,"For each of the five invaders, impoundments were significantly more likely than ",True,True
+grobid,johnson2008,quote,impoundment status remained a significant explanatory variable for predicting th,True,True
+grobid,johnson2008,quote,"For zebra mussels alone, inclusion of either conductivity or watershed area as p",False,True
+grobid,johnson2008,quote,"However, we cannot exclude the possibility that lakes and impoundments differ in",True,True
+grobid,johnson2008,caption,"Best-fit logistic regression models for each freshwater invasive species, as det",True,True
+grobid,johnson2008,table,Impoundment status,False,False
+grobid,johnson2008,table,Number of boat landings,False,False
+grobid,johnson2008,table,Secchi depth,False,False
+grobid,johnson2008,table,Conductance,False,False
+grobid,kang2007,quote,Biotic resistance to nonindigenous species establishment is thought to be greate,False,False
+grobid,kang2007,quote,"Evidence that E. ischnus is limited to relatively disturbed locations, character",True,True
+grobid,kang2007,quote,Our study used the five specific stressor variables that summarized most of the ,True,True
+grobid,kang2007,quote,habitat potentially suitable for E. ischnus was defined as those sites occupied ,True,True
+grobid,kang2007,quote,"E. ischnus presence/absence (coded 1/0, respectively) site values were regressed",True,True
+grobid,kang2007,quote,Amphipods were sampled at a total of 149 sites distributed across the U.S. coast,True,True
+grobid,kang2007,quote,This study uses data from 97 of these locations,True,True
+grobid,kang2007,quote,"Overall, the presence or absence of E. ischnus at G. fasciatus sites was indepen",True,True
+grobid,kang2007,quote,E. ischnus and Dreissena spp. co-occurrence was highly significant across many s,True,True
+grobid,kang2007,quote,it imparts weak support at best for the disturbance hypothesis,True,True
+grobid,kang2007,quote,Results from this study do not support the disturbance hypothesis,True,True
+grobid,kang2007,caption,"Ranges of overall nutrient input, N and P load, agricultural land area, human po",True,True
+grobid,kang2007,caption,"Number of sites with presence (D only or E only), co-occurrence (E and D)",True,True
+grobid,kang2007,table,Basin,False,False
+grobid,kang2007,table,Michigan,False,False
+grobid,kang2007,table,Huron,False,False
+grobid,kang2007,table,Erie,False,False
+grobid,haase2023,quote,We therefore examined whether changes in abundance and richness were driven by t,True,True
+grobid,haase2023,quote,"Non-native species were defined as introduced species (that is, those present du",True,True
+grobid,haase2023,quote,The areas of cropland and urban land were calculated as the percentage of the up,True,True
+grobid,haase2023,quote,Estimates of trends in non-native species richness and abundance were restricted,True,True
+grobid,haase2023,quote,We used hierarchical Bayesian models to estimate trends and identify drivers of ,True,True
+grobid,haase2023,quote,"using a comprehensive dataset of 1,816 time series collected in riverine systems",True,True
+grobid,haase2023,quote,"In total, we identified 61 non-native species.",True,True
+grobid,haase2023,quote,"non-native species richness (+3.97% per year, 0.99 probability) and abundance (+",True,True
+grobid,haase2023,quote,A greater percentage of upstream urban areas had negative effects on taxon richn,False,True
+grobid,haase2023,quote,are hubs of non-native species invasions (Extended Data Fig. 5a),False,True
+grobid,haase2023,quote,Larger rivers became relatively more prone to invasion by non-native species,True,True
+grobid,haase2023,quote,the percentage of the upstream catchment covered by urban areas and cropland on ,True,True
+grobid,haase2023,caption,Estimated effects of environmental drivers on biodiversity metrics representing ,True,True

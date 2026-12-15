@@ -1,0 +1,16 @@
+tool,paper,status,quotes_exact,quotes_fuzzy,captions,table_rows_order,table_rows_column,n_table_rows,chars
+pdftotext,johnson2008,ok,8/9,9/9,1/1,0/4,0/4,0,31777
+pdftotext,kang2007,ok,11/11,11/11,2/2,0/4,0/4,0,59943
+pdftotext,haase2023,ok,12/12,12/12,1/1,-,-,0,99428
+docling,johnson2008,ok,9/9,9/9,1/1,4/4,0/4,10,34251
+docling,kang2007,ok,10/11,11/11,2/2,4/4,0/4,53,67905
+docling,haase2023,ok,12/12,12/12,1/1,-,-,0,97040
+mineru,johnson2008,ok,9/9,9/9,1/1,3/4,3/4,12,31737
+mineru,kang2007,ok,6/11,11/11,1/2,4/4,4/4,53,64873
+mineru,haase2023,ok,11/12,11/12,1/1,-,-,19,92445
+marker,johnson2008,ok,9/9,9/9,1/1,4/4,4/4,25,33507
+marker,kang2007,ok,11/11,11/11,2/2,3/4,3/4,55,62285
+marker,haase2023,ok,12/12,12/12,1/1,-,-,92,136231
+grobid,johnson2008,ok,8/9,9/9,1/1,0/4,0/4,0,32634
+grobid,kang2007,ok,10/11,10/11,2/2,0/4,0/4,0,58147
+grobid,haase2023,ok,10/12,12/12,1/1,-,-,0,97663

@@ -1,0 +1,64 @@
+{
+  "id": "haase2023",
+  "citation": "Haase P, Bowler DE, Baker NJ, et al. (2023). The recovery of European freshwater biodiversity has come to a halt. Nature 620: 582-588.",
+  "doi": "10.1038/s41586-023-06400-1",
+  "source_note": "Main text PDF pages 1-7 = journal pages 582-588; Methods and Extended Data are cited by PDF page (pdf_page).",
+  "pdf_page_offset": 581,
+  "expert_annotation": null,
+  "expert_annotation_note": "Published after the Hi Knowledge sheet (2018), so it has no expert annotation.",
+  "H": {
+    "stated": "We therefore examined whether changes in abundance and richness were driven by these taxa.",
+    "normalized": "Long-term trends in non-native invertebrate richness are higher downstream of more human-modified catchments (urban cover, cropland, dams).",
+    "relation_to_canonical": "shifted",
+    "relation_note": "The disturbance hypothesis is never named. Invasion is a sub-question inside a biodiversity-recovery study; disturbance becomes continuous catchment pressures and invasion success becomes a temporal trend.",
+    "provenance": [
+      {"quote": "We therefore examined whether changes in abundance and richness were driven by these taxa.", "page": 583, "section": "Results"}
+    ]
+  },
+  "O": {
+    "disturbance_variable": "Percentage of upstream catchment under urban land and cropland; dam impact score; climate trends",
+    "invasion_success_variable": "Site-level temporal trend (% per year) in non-native species richness and abundance",
+    "covariates": ["mean and trend of max temperature", "mean and trend of precipitation", "elevation", "stream size"],
+    "methods": ["site-level trend estimation with Bayesian models (brms)", "hierarchical Bayesian driver models across sites", "country-level native status from DAISIE and GAFRD"],
+    "provenance": [
+      {"quote": "Non-native species were defined as introduced species (that is, those present due to human activities, not natural range expansion) at the country level", "pdf_page": 8, "section": "Methods"},
+      {"quote": "The areas of cropland and urban land were calculated as the percentage of the upstream area averaged across the sampled years at each site.", "pdf_page": 9, "section": "Methods"},
+      {"quote": "Estimates of trends in non-native species richness and abundance were restricted to the 898 (of 1,299) sites at which non-native species were recorded.", "pdf_page": 9, "section": "Methods"},
+      {"quote": "We used hierarchical Bayesian models to estimate trends and identify drivers of change", "page": 583, "section": "Results"}
+    ]
+  },
+  "C": {
+    "ecosystem": "Lotic freshwater: rivers and streams",
+    "taxa": ["freshwater macroinvertebrates (61 non-native species; mainly Potamopyrgus antipodarum and Physella acuta)"],
+    "region": "22 European countries",
+    "time": "1968-2020",
+    "scale": "Continental; 1,816 time series, 898 sites with non-native species",
+    "design": "Observational, long-term time series; trends estimated per site, then related to drivers",
+    "provenance": [
+      {"quote": "using a comprehensive dataset of 1,816 time series collected in riverine systems in 22 European countries between 1968 and 2020", "page": 582, "section": "Introduction"},
+      {"quote": "In total, we identified 61 non-native species.", "pdf_page": 9, "section": "Methods"}
+    ]
+  },
+  "E": {
+    "direction": "supports",
+    "strength": "partial",
+    "summary": "Non-native richness rose sharply where present (+3.97%/yr). More upstream urban cover had positive effects on non-native richness trends; disturbance is one driver among several, and the paper reports no test against a rival hypothesis.",
+    "effect_sizes": [
+      {"label": "non-native richness trend (% per year)", "value": 3.97, "probability": 0.99},
+      {"label": "non-native abundance trend (% per year)", "value": 3.9, "probability": 0.95}
+    ],
+    "uncertainty": "Correlational driver analysis; native status assigned at country level; family-level sites (517) excluded.",
+    "provenance": [
+      {"quote": "non-native species richness (+3.97% per year, 0.99 probability) and abundance (+3.9% per year, 0.95 probability) increased sharply", "page": 583, "section": "Results", "ref": "Extended Data Fig. 1"},
+      {"quote": "A greater percentage of upstream urban areas had negative effects on taxon richness long-term trends (Fig. 4), but positive effects on non-native richness long-term trends (Extended Data Fig. 5a)", "page": 584, "section": "Results"},
+      {"quote": "are hubs of non-native species invasions (Extended Data Fig. 5a)", "page": 585, "section": "Discussion"},
+      {"quote": "Larger rivers became relatively more prone to invasion by non-native species", "page": 585, "section": "Results", "ref": "Extended Data Figs. 6-8"},
+      {"quote": "the percentage of the upstream catchment covered by urban areas and cropland on temporal trends in a, non-native species richness", "pdf_page": 17, "section": "Extended Data Fig. 5 caption"}
+    ]
+  },
+  "causal_claims": [
+    {"cause": "upstream urban cover", "effect": "non-native richness trend", "sign": "+"},
+    {"cause": "upstream urban cover", "effect": "taxon richness trend", "sign": "-"},
+    {"cause": "river size", "effect": "invasion proneness", "sign": "+"}
+  ]
+}

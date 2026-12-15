@@ -1,0 +1,17 @@
+hypothesis:
+  id: disturbance
+  label: Disturbance hypothesis
+  statement: "The invasion success of non-native species is higher in highly disturbed than in relatively undisturbed ecosystems."
+papers:
+  - id: johnson2008
+    pdf: data/pdfs/johnson2008.pdf
+    doi: "10.1890/070156"
+    pdf_page_offset: 356
+  - id: kang2007
+    pdf: data/pdfs/kang2007.pdf
+    doi: "10.3394/0380-1330(2007)33[198:TIOADA]2.0.CO;2"
+    pdf_page_offset: 194
+  - id: haase2023
+    pdf: data/pdfs/haase2023.pdf
+    doi: "10.1038/s41586-023-06400-1"
+    pdf_page_offset: 581
