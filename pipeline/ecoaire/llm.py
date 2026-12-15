@@ -3,10 +3,12 @@ import hashlib
 import json
 import os
 import threading
+import time
 from functools import lru_cache
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable, TypeVar
 
+import openai
 from openai import OpenAI
 
 from .config import ROOT, model_config, path_for
@@ -14,11 +16,33 @@ from .config import ROOT, model_config, path_for
 _COUNTER_LOCK = threading.Lock()
 _COUNTERS_PATH = path_for("work", "cache", "call_counts.json")
 _USAGE_PATH = path_for("work", "cache", "usage.jsonl")
+_RETRY_DELAYS = (15, 45, 120, 240)
+T = TypeVar("T")
 
 
 @lru_cache(maxsize=1)
 def _client() -> OpenAI:
     return OpenAI(max_retries=0)
+
+
+def _retryable_error(error: Exception) -> bool:
+    if isinstance(error, openai.APIStatusError):
+        return 500 <= error.status_code < 600
+    return isinstance(
+        error,
+        (openai.APIConnectionError, openai.APITimeoutError),
+    )
+
+
+def _call_with_retries(operation: Callable[[], T]) -> T:
+    for attempt in range(len(_RETRY_DELAYS) + 1):
+        try:
+            return operation()
+        except Exception as error:
+            if not _retryable_error(error) or attempt == len(_RETRY_DELAYS):
+                raise
+            time.sleep(_RETRY_DELAYS[attempt])
+    raise RuntimeError("Unreachable retry state")
 
 
 def _key(payload: dict[str, Any]) -> str:
@@ -169,7 +193,7 @@ def generate_text(
     kwargs: dict[str, Any] = {"model": config.name, "input": prompt}
     if effort is not None:
         kwargs["reasoning"] = {"effort": effort}
-    response = _client().responses.create(**kwargs)
+    response = _call_with_retries(lambda: _client().responses.create(**kwargs))
     _record_usage(role, config.name, effort, response.usage)
     text = response.output_text.strip()
     _atomic_json(cache_path, {"text": text})
@@ -216,7 +240,7 @@ def generate_structured(
     }
     if effort is not None:
         kwargs["reasoning"] = {"effort": effort}
-    response = _client().responses.create(**kwargs)
+    response = _call_with_retries(lambda: _client().responses.create(**kwargs))
     _record_usage(role, config.name, effort, response.usage)
     result = json.loads(response.output_text)
     _atomic_json(cache_path, result)
@@ -263,7 +287,7 @@ def generate_vision_text(
     }
     if effort is not None:
         kwargs["reasoning"] = {"effort": effort}
-    response = _client().responses.create(**kwargs)
+    response = _call_with_retries(lambda: _client().responses.create(**kwargs))
     _record_usage(role, config.name, effort, response.usage)
     text = response.output_text.strip()
     _atomic_json(cache_path, {"text": text})
@@ -292,9 +316,11 @@ def embed_texts(texts: list[str], *, batch_size: int = 100) -> list[list[float]]
     missing_items = list(missing.items())
     for start in range(0, len(missing_items), batch_size):
         batch = missing_items[start : start + batch_size]
-        response = _client().embeddings.create(
-            model=model,
-            input=[text for _, text in batch],
+        response = _call_with_retries(
+            lambda: _client().embeddings.create(
+                model=model,
+                input=[text for _, text in batch],
+            )
         )
         _record_usage("embedding", model, None, response.usage)
         for item in response.data:

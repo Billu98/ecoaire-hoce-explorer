@@ -1,12 +1,16 @@
 import json
+import re
 import shutil
 from pathlib import Path
 from typing import Any
+
+from bs4 import BeautifulSoup
 
 from .config import ROOT, load_papers, path_for
 from .schemas import Document
 
 MAX_EXPORT_BYTES = 15 * 1024 * 1024
+_TABLE_MARKUP = re.compile(r"</?(?:table|tr|td|th)\b", re.IGNORECASE)
 
 
 def _read_json(path: Path) -> dict[str, Any]:
@@ -36,6 +40,17 @@ def _paper_metadata(paper: dict[str, Any]) -> dict[str, Any]:
         else "© publisher, not redistributed",
         "expert_annotation": gold.get("expert_annotation"),
     }
+
+
+def _plain_table_quote(doc_id: str, quote: str) -> str:
+    if doc_id not in {"johnson2008", "kang2007"} or not _TABLE_MARKUP.search(quote):
+        return quote
+    table = BeautifulSoup(quote, "html.parser")
+    cells = [
+        cell.get_text(" ", strip=True)
+        for cell in table.find_all(["td", "th"])
+    ]
+    return " | ".join(cells) if cells else table.get_text(" ", strip=True)
 
 
 def export_data(doc_ids: list[str] | None = None) -> dict[str, Any]:
@@ -89,6 +104,10 @@ def export_data(doc_ids: list[str] | None = None) -> dict[str, Any]:
                 provenance = []
                 for source in field.get("provenance", []):
                     item = dict(source)
+                    if isinstance(item.get("quote"), str):
+                        item["quote"] = _plain_table_quote(
+                            doc_id, item["quote"]
+                        )
                     if doc_id == "haase2023":
                         block = block_map.get(item.get("block_id"))
                         figure_id = None

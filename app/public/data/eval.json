@@ -1,0 +1,971 @@
+{
+  "retrieval_recall": {
+    "per_paper_group": {
+      "johnson2008": {
+        "H": {
+          "found": 2,
+          "total": 2,
+          "recall": 1.0,
+          "recall_at_k": {
+            "6": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            "15": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            "30": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            }
+          }
+        },
+        "O": {
+          "found": 2,
+          "total": 2,
+          "recall": 1.0,
+          "recall_at_k": {
+            "6": {
+              "found": 0,
+              "total": 2,
+              "recall": 0.0
+            },
+            "15": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            "30": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            }
+          }
+        },
+        "C": {
+          "found": 1,
+          "total": 1,
+          "recall": 1.0,
+          "recall_at_k": {
+            "6": {
+              "found": 0,
+              "total": 1,
+              "recall": 0.0
+            },
+            "15": {
+              "found": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            "30": {
+              "found": 1,
+              "total": 1,
+              "recall": 1.0
+            }
+          }
+        },
+        "E": {
+          "found": 4,
+          "total": 4,
+          "recall": 1.0,
+          "recall_at_k": {
+            "6": {
+              "found": 1,
+              "total": 4,
+              "recall": 0.25
+            },
+            "15": {
+              "found": 3,
+              "total": 4,
+              "recall": 0.75
+            },
+            "30": {
+              "found": 4,
+              "total": 4,
+              "recall": 1.0
+            }
+          }
+        },
+        "causal": {
+          "found": 0,
+          "total": 0,
+          "recall": null,
+          "recall_at_k": {
+            "6": {
+              "found": 0,
+              "total": 0,
+              "recall": null
+            },
+            "15": {
+              "found": 0,
+              "total": 0,
+              "recall": null
+            },
+            "30": {
+              "found": 0,
+              "total": 0,
+              "recall": null
+            }
+          }
+        }
+      },
+      "kang2007": {
+        "H": {
+          "found": 2,
+          "total": 2,
+          "recall": 1.0,
+          "recall_at_k": {
+            "6": {
+              "found": 1,
+              "total": 2,
+              "recall": 0.5
+            },
+            "15": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            "30": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            }
+          }
+        },
+        "O": {
+          "found": 3,
+          "total": 3,
+          "recall": 1.0,
+          "recall_at_k": {
+            "6": {
+              "found": 0,
+              "total": 3,
+              "recall": 0.0
+            },
+            "15": {
+              "found": 2,
+              "total": 3,
+              "recall": 0.6667
+            },
+            "30": {
+              "found": 3,
+              "total": 3,
+              "recall": 1.0
+            }
+          }
+        },
+        "C": {
+          "found": 2,
+          "total": 2,
+          "recall": 1.0,
+          "recall_at_k": {
+            "6": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            "15": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            "30": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            }
+          }
+        },
+        "E": {
+          "found": 3,
+          "total": 4,
+          "recall": 0.75,
+          "recall_at_k": {
+            "6": {
+              "found": 1,
+              "total": 4,
+              "recall": 0.25
+            },
+            "15": {
+              "found": 1,
+              "total": 4,
+              "recall": 0.25
+            },
+            "30": {
+              "found": 3,
+              "total": 4,
+              "recall": 0.75
+            }
+          }
+        },
+        "causal": {
+          "found": 0,
+          "total": 0,
+          "recall": null,
+          "recall_at_k": {
+            "6": {
+              "found": 0,
+              "total": 0,
+              "recall": null
+            },
+            "15": {
+              "found": 0,
+              "total": 0,
+              "recall": null
+            },
+            "30": {
+              "found": 0,
+              "total": 0,
+              "recall": null
+            }
+          }
+        }
+      },
+      "haase2023": {
+        "H": {
+          "found": 1,
+          "total": 1,
+          "recall": 1.0,
+          "recall_at_k": {
+            "6": {
+              "found": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            "15": {
+              "found": 1,
+              "total": 1,
+              "recall": 1.0
+            },
+            "30": {
+              "found": 1,
+              "total": 1,
+              "recall": 1.0
+            }
+          }
+        },
+        "O": {
+          "found": 1,
+          "total": 4,
+          "recall": 0.25,
+          "recall_at_k": {
+            "6": {
+              "found": 0,
+              "total": 4,
+              "recall": 0.0
+            },
+            "15": {
+              "found": 0,
+              "total": 4,
+              "recall": 0.0
+            },
+            "30": {
+              "found": 1,
+              "total": 4,
+              "recall": 0.25
+            }
+          }
+        },
+        "C": {
+          "found": 2,
+          "total": 2,
+          "recall": 1.0,
+          "recall_at_k": {
+            "6": {
+              "found": 1,
+              "total": 2,
+              "recall": 0.5
+            },
+            "15": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            },
+            "30": {
+              "found": 2,
+              "total": 2,
+              "recall": 1.0
+            }
+          }
+        },
+        "E": {
+          "found": 5,
+          "total": 5,
+          "recall": 1.0,
+          "recall_at_k": {
+            "6": {
+              "found": 5,
+              "total": 5,
+              "recall": 1.0
+            },
+            "15": {
+              "found": 5,
+              "total": 5,
+              "recall": 1.0
+            },
+            "30": {
+              "found": 5,
+              "total": 5,
+              "recall": 1.0
+            }
+          }
+        },
+        "causal": {
+          "found": 0,
+          "total": 0,
+          "recall": null,
+          "recall_at_k": {
+            "6": {
+              "found": 0,
+              "total": 0,
+              "recall": null
+            },
+            "15": {
+              "found": 0,
+              "total": 0,
+              "recall": null
+            },
+            "30": {
+              "found": 0,
+              "total": 0,
+              "recall": null
+            }
+          }
+        }
+      }
+    },
+    "overall": {
+      "found": 28,
+      "total": 32,
+      "recall": 0.875,
+      "recall_at_k": {
+        "6": {
+          "found": 14,
+          "total": 32,
+          "recall": 0.4375
+        },
+        "15": {
+          "found": 23,
+          "total": 32,
+          "recall": 0.7188
+        },
+        "30": {
+          "found": 28,
+          "total": 32,
+          "recall": 0.875
+        }
+      }
+    }
+  },
+  "quote_verification": {
+    "exact": 185,
+    "fuzzy": 5,
+    "table_cells": 3,
+    "none": 5,
+    "total": 198
+  },
+  "gold_agreement": {
+    "per_group": {
+      "H": {
+        "partial": 4,
+        "equivalent": 2,
+        "different": 3
+      },
+      "O": {
+        "equivalent": 8,
+        "partial": 4
+      },
+      "C": {
+        "equivalent": 14,
+        "partial": 3
+      },
+      "E": {
+        "equivalent": 4,
+        "partial": 5,
+        "different": 4
+      },
+      "causal": {
+        "partial": 3
+      }
+    },
+    "overall": {
+      "partial": 19,
+      "equivalent": 28,
+      "different": 7
+    }
+  },
+  "E_direction_exact_match": {
+    "per_paper": [
+      {
+        "doc_id": "johnson2008",
+        "candidate": "supports",
+        "gold": "supports",
+        "gold_exact": true,
+        "expert_verdict": "Supported",
+        "expert_direction": "supports",
+        "expert_exact": true
+      },
+      {
+        "doc_id": "kang2007",
+        "candidate": "contradicts",
+        "gold": "contradicts",
+        "gold_exact": true,
+        "expert_verdict": "Questioned",
+        "expert_direction": "contradicts",
+        "expert_exact": true
+      },
+      {
+        "doc_id": "haase2023",
+        "candidate": "supports",
+        "gold": "supports",
+        "gold_exact": true,
+        "expert_verdict": null,
+        "expert_direction": null,
+        "expert_exact": null
+      }
+    ],
+    "vs_gold": {
+      "matched": 3,
+      "total": 3
+    },
+    "vs_expert": {
+      "matched": 2,
+      "total": 2
+    }
+  },
+  "support_verdicts": {
+    "per_group": {
+      "H": {
+        "counts": {
+          "supported": 4,
+          "partial": 2
+        },
+        "total": 6,
+        "rates": {
+          "supported": 0.6667,
+          "partial": 0.3333
+        }
+      },
+      "O": {
+        "counts": {
+          "supported": 8,
+          "partial": 4
+        },
+        "total": 12,
+        "rates": {
+          "supported": 0.6667,
+          "partial": 0.3333
+        }
+      },
+      "C": {
+        "counts": {
+          "partial": 6,
+          "supported": 11
+        },
+        "total": 17,
+        "rates": {
+          "partial": 0.3529,
+          "supported": 0.6471
+        }
+      },
+      "E": {
+        "counts": {
+          "supported": 9,
+          "partial": 2,
+          "unsupported": 2
+        },
+        "total": 13,
+        "rates": {
+          "supported": 0.6923,
+          "partial": 0.1538,
+          "unsupported": 0.1538
+        }
+      },
+      "causal": {
+        "counts": {
+          "partial": 3
+        },
+        "total": 3,
+        "rates": {
+          "partial": 1.0
+        }
+      }
+    },
+    "overall": {
+      "counts": {
+        "supported": 32,
+        "partial": 17,
+        "unsupported": 2
+      },
+      "total": 51,
+      "rates": {
+        "supported": 0.6275,
+        "partial": 0.3333,
+        "unsupported": 0.0392
+      }
+    }
+  },
+  "judge": {
+    "per_group": {
+      "H": {
+        "pass": 6,
+        "total": 9,
+        "pass_rate": 0.6667,
+        "mean_score": 3.8444
+      },
+      "O": {
+        "pass": 12,
+        "total": 12,
+        "pass_rate": 1.0,
+        "mean_score": 4.7667
+      },
+      "C": {
+        "pass": 17,
+        "total": 18,
+        "pass_rate": 0.9444,
+        "mean_score": 4.7
+      },
+      "E": {
+        "pass": 10,
+        "total": 15,
+        "pass_rate": 0.6667,
+        "mean_score": 4.0533
+      },
+      "causal": {
+        "pass": 2,
+        "total": 3,
+        "pass_rate": 0.6667,
+        "mean_score": 4.5333
+      }
+    },
+    "overall": {
+      "pass": 47,
+      "total": 57,
+      "pass_rate": 0.8246,
+      "mean_score": 4.4
+    }
+  },
+  "flags_by_rule": {
+    "overall": {
+      "support_not_full": 19,
+      "not_reported": 6,
+      "judge_fail": 10,
+      "quote_not_found": 4,
+      "parser_disagreement": 2,
+      "causal_overclaim": 2,
+      "gold_disagreement": 7,
+      "number_not_in_quote": 1
+    },
+    "by_group": {
+      "H": {
+        "support_not_full": 2,
+        "not_reported": 3,
+        "judge_fail": 3,
+        "gold_disagreement": 3
+      },
+      "O": {
+        "support_not_full": 4
+      },
+      "C": {
+        "support_not_full": 6,
+        "not_reported": 1,
+        "judge_fail": 1,
+        "parser_disagreement": 1
+      },
+      "E": {
+        "quote_not_found": 2,
+        "support_not_full": 4,
+        "parser_disagreement": 1,
+        "judge_fail": 5,
+        "not_reported": 2,
+        "gold_disagreement": 4
+      },
+      "causal": {
+        "quote_not_found": 2,
+        "support_not_full": 3,
+        "judge_fail": 1,
+        "causal_overclaim": 2,
+        "number_not_in_quote": 1
+      }
+    }
+  },
+  "field_summary": {
+    "johnson2008": {
+      "H": {
+        "field_statuses": {
+          "reported": [
+            "stated"
+          ],
+          "inferred": [
+            "normalized",
+            "relation_note"
+          ]
+        },
+        "quote_matches": {
+          "exact": 7
+        },
+        "support_verdicts": {
+          "supported": 2,
+          "partial": 1
+        },
+        "judge_pass": 3,
+        "judge_total": 3,
+        "flags": {
+          "support_not_full": 1
+        }
+      },
+      "O": {
+        "field_statuses": {
+          "reported": [
+            "disturbance_variable",
+            "invasion_success_variable",
+            "covariates",
+            "methods"
+          ]
+        },
+        "quote_matches": {
+          "fuzzy": 2,
+          "exact": 20
+        },
+        "support_verdicts": {
+          "supported": 4
+        },
+        "judge_pass": 4,
+        "judge_total": 4,
+        "flags": {}
+      },
+      "C": {
+        "field_statuses": {
+          "reported": [
+            "ecosystem",
+            "taxa",
+            "region",
+            "scale"
+          ],
+          "not_reported": [
+            "time"
+          ],
+          "inferred": [
+            "design"
+          ]
+        },
+        "quote_matches": {
+          "exact": 11,
+          "fuzzy": 3
+        },
+        "support_verdicts": {
+          "partial": 2,
+          "supported": 3
+        },
+        "judge_pass": 5,
+        "judge_total": 6,
+        "flags": {
+          "support_not_full": 2,
+          "not_reported": 1,
+          "judge_fail": 1
+        }
+      },
+      "E": {
+        "field_statuses": {
+          "reported": [
+            "direction",
+            "effect_sizes",
+            "uncertainty"
+          ],
+          "inferred": [
+            "strength",
+            "summary"
+          ]
+        },
+        "quote_matches": {
+          "exact": 21,
+          "none": 1,
+          "table_cells": 2
+        },
+        "support_verdicts": {
+          "supported": 4,
+          "partial": 1
+        },
+        "judge_pass": 5,
+        "judge_total": 5,
+        "flags": {
+          "quote_not_found": 1,
+          "support_not_full": 1,
+          "parser_disagreement": 1
+        }
+      },
+      "causal": {
+        "field_statuses": {
+          "reported": [
+            "causal_claims"
+          ]
+        },
+        "quote_matches": {
+          "exact": 13,
+          "none": 1
+        },
+        "support_verdicts": {
+          "partial": 1
+        },
+        "judge_pass": 0,
+        "judge_total": 1,
+        "flags": {
+          "quote_not_found": 1,
+          "support_not_full": 1,
+          "judge_fail": 1,
+          "causal_overclaim": 1
+        }
+      }
+    },
+    "kang2007": {
+      "H": {
+        "field_statuses": {
+          "reported": [
+            "stated"
+          ],
+          "inferred": [
+            "normalized",
+            "relation_note"
+          ]
+        },
+        "quote_matches": {
+          "exact": 8
+        },
+        "support_verdicts": {
+          "supported": 2,
+          "partial": 1
+        },
+        "judge_pass": 3,
+        "judge_total": 3,
+        "flags": {
+          "support_not_full": 1
+        }
+      },
+      "O": {
+        "field_statuses": {
+          "reported": [
+            "disturbance_variable",
+            "invasion_success_variable",
+            "covariates",
+            "methods"
+          ]
+        },
+        "quote_matches": {
+          "exact": 19
+        },
+        "support_verdicts": {
+          "supported": 3,
+          "partial": 1
+        },
+        "judge_pass": 4,
+        "judge_total": 4,
+        "flags": {
+          "support_not_full": 1
+        }
+      },
+      "C": {
+        "field_statuses": {
+          "reported": [
+            "ecosystem",
+            "taxa",
+            "region",
+            "time",
+            "scale"
+          ],
+          "inferred": [
+            "design"
+          ]
+        },
+        "quote_matches": {
+          "exact": 18,
+          "table_cells": 1
+        },
+        "support_verdicts": {
+          "partial": 3,
+          "supported": 3
+        },
+        "judge_pass": 6,
+        "judge_total": 6,
+        "flags": {
+          "support_not_full": 3,
+          "parser_disagreement": 1
+        }
+      },
+      "E": {
+        "field_statuses": {
+          "reported": [
+            "direction",
+            "uncertainty"
+          ],
+          "inferred": [
+            "strength",
+            "summary"
+          ],
+          "not_reported": [
+            "effect_sizes"
+          ]
+        },
+        "quote_matches": {
+          "exact": 12
+        },
+        "support_verdicts": {
+          "supported": 3,
+          "unsupported": 1
+        },
+        "judge_pass": 2,
+        "judge_total": 5,
+        "flags": {
+          "judge_fail": 3,
+          "support_not_full": 1,
+          "not_reported": 1,
+          "gold_disagreement": 1
+        }
+      },
+      "causal": {
+        "field_statuses": {
+          "reported": [
+            "causal_claims"
+          ]
+        },
+        "quote_matches": {
+          "exact": 6
+        },
+        "support_verdicts": {
+          "partial": 1
+        },
+        "judge_pass": 1,
+        "judge_total": 1,
+        "flags": {
+          "number_not_in_quote": 1,
+          "support_not_full": 1,
+          "causal_overclaim": 1
+        }
+      }
+    },
+    "haase2023": {
+      "H": {
+        "field_statuses": {
+          "not_reported": [
+            "stated",
+            "normalized",
+            "relation_note"
+          ]
+        },
+        "quote_matches": {},
+        "support_verdicts": {},
+        "judge_pass": 0,
+        "judge_total": 3,
+        "flags": {
+          "not_reported": 3,
+          "judge_fail": 3,
+          "gold_disagreement": 3
+        }
+      },
+      "O": {
+        "field_statuses": {
+          "reported": [
+            "disturbance_variable",
+            "invasion_success_variable",
+            "covariates",
+            "methods"
+          ]
+        },
+        "quote_matches": {
+          "exact": 20
+        },
+        "support_verdicts": {
+          "supported": 1,
+          "partial": 3
+        },
+        "judge_pass": 4,
+        "judge_total": 4,
+        "flags": {
+          "support_not_full": 3
+        }
+      },
+      "C": {
+        "field_statuses": {
+          "reported": [
+            "ecosystem",
+            "taxa",
+            "region",
+            "time",
+            "scale"
+          ],
+          "inferred": [
+            "design"
+          ]
+        },
+        "quote_matches": {
+          "exact": 16
+        },
+        "support_verdicts": {
+          "supported": 5,
+          "partial": 1
+        },
+        "judge_pass": 6,
+        "judge_total": 6,
+        "flags": {
+          "support_not_full": 1
+        }
+      },
+      "E": {
+        "field_statuses": {
+          "reported": [
+            "direction",
+            "uncertainty"
+          ],
+          "inferred": [
+            "strength",
+            "summary"
+          ],
+          "not_reported": [
+            "effect_sizes"
+          ]
+        },
+        "quote_matches": {
+          "exact": 11,
+          "none": 1
+        },
+        "support_verdicts": {
+          "supported": 2,
+          "unsupported": 1,
+          "partial": 1
+        },
+        "judge_pass": 3,
+        "judge_total": 5,
+        "flags": {
+          "judge_fail": 2,
+          "quote_not_found": 1,
+          "support_not_full": 2,
+          "gold_disagreement": 3,
+          "not_reported": 1
+        }
+      },
+      "causal": {
+        "field_statuses": {
+          "reported": [
+            "causal_claims"
+          ]
+        },
+        "quote_matches": {
+          "exact": 3,
+          "none": 2
+        },
+        "support_verdicts": {
+          "partial": 1
+        },
+        "judge_pass": 1,
+        "judge_total": 1,
+        "flags": {
+          "quote_not_found": 1,
+          "support_not_full": 1
+        }
+      }
+    }
+  }
+}

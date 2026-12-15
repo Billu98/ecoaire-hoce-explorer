@@ -1,0 +1,63 @@
+{
+  "id": "kang2007",
+  "citation": "Kang M, Ciborowski JJH, Johnson LB (2007). The influence of anthropogenic disturbance and environmental suitability on the distribution of the nonindigenous amphipod Echinogammarus ischnus at Laurentian Great Lakes coastal margins. Journal of Great Lakes Research 33(Special Issue 3): 198-210.",
+  "doi": "10.3394/0380-1330(2007)33[198:TIOADA]2.0.CO;2",
+  "source_note": "Author page proofs from the University of Windsor repository; journal page = PDF page + 194.",
+  "pdf_page_offset": 194,
+  "expert_annotation": {"source": "Hi-K_Disturbance.xlsx", "verdict": "Questioned", "measure_of_disturbance": "nutrient input, N and P load, agricultural land area, human population density, overall pollution loading", "type_of_disturbance": "Others", "direct_anthropogenic": "Yes", "measure_of_invasion_success": "Abundance/density of exotic species"},
+  "H": {
+    "stated": "Evidence that E. ischnus is limited to relatively disturbed locations, characterized by association with anthropogenic stressors, will support the disturbance hypothesis.",
+    "normalized": "A non-native amphipod occurs preferentially at coastal sites with higher land-based anthropogenic stress, because stress weakens biotic resistance.",
+    "relation_to_canonical": "same",
+    "relation_note": "Framed explicitly as Elton's biotic-resistance version of the disturbance hypothesis and tested against a rival: the environmental suitability hypothesis.",
+    "provenance": [
+      {"quote": "Biotic resistance to nonindigenous species establishment is thought to be greater in communities that have not been disturbed by human activities.", "page": 198, "section": "Abstract"},
+      {"quote": "Evidence that E. ischnus is limited to relatively disturbed locations, characterized by association with anthropogenic stressors, will support the disturbance hypothesis.", "page": 200, "section": "Introduction"}
+    ]
+  },
+  "O": {
+    "disturbance_variable": "Principal-component scores of 5 land-based stressors (overall nutrient input, N and P load, agricultural land area, human population density, overall pollution loading) plus site-specific dominant stress (Relmax)",
+    "invasion_success_variable": "Presence/absence of E. ischnus at sites with suitable habitat (sites occupied by native G. fasciatus)",
+    "covariates": ["co-occurrence with G. fasciatus (habitat suitability proxy)", "co-occurrence with Dreissena spp. (facilitation)", "hydrogeomorphic type"],
+    "methods": ["simple and multiple logistic regression on stressor PC scores", "Yates-corrected chi-square co-occurrence tests", "hierarchical scales: basin, lake, hydrogeomorphic type, microhabitat", "Holm-Bonferroni correction"],
+    "provenance": [
+      {"quote": "Our study used the five specific stressor variables that summarized most of the variability of each principal component", "page": 201, "section": "Methods"},
+      {"quote": "habitat potentially suitable for E. ischnus was defined as those sites occupied by G. fasciatus to test the disturbance and environmental suitability hypotheses", "page": 200, "section": "Study organisms"},
+      {"quote": "E. ischnus presence/absence (coded 1/0, respectively) site values were regressed against the principal component scores for each of the six stressor variables using simple logistic regression.", "page": 202, "section": "Methods"}
+    ]
+  },
+  "C": {
+    "ecosystem": "Great Lakes coastal margins: high-energy shorelines, embayments, coastal and river-influenced wetlands",
+    "taxa": ["Echinogammarus ischnus (non-native)", "Gammarus fasciatus (native)", "Dreissena polymorpha and D. bugensis (non-native)"],
+    "region": "U.S. coastline of the Laurentian Great Lakes (Michigan, Huron, Erie, Ontario)",
+    "time": "2002-2004",
+    "scale": "97 GLEI sites (basin), 925 samples (microhabitat), plus 96 ECCS Lake Erie sites",
+    "design": "Observational, stratified-random sampling along stressor gradients",
+    "provenance": [
+      {"quote": "Amphipods were sampled at a total of 149 sites distributed across the U.S. coastline of the Great Lakes between June and September, 2002 through 2004", "page": 201, "section": "Methods"},
+      {"quote": "This study uses data from 97 of these locations", "page": 201, "section": "Methods"},
+      {"ref": "Figure 1", "page": 204}
+    ]
+  },
+  "E": {
+    "direction": "contradicts",
+    "summary": "E. ischnus occurrence was independent of all stressor gradients at basin, lake and hydrogeomorphic scales; it was strongly tied to Dreissena mussels instead (facilitation + habitat suitability).",
+    "effect_sizes": [
+      {"label": "E. ischnus vs Dreissena co-occurrence, basin chi2", "value": 37.35},
+      {"label": "Lake Erie human population density chi2 (n = 7, nominal p < 0.05 only)", "value": 12.10}
+    ],
+    "uncertainty": "Low power at smaller scales (e.g. Lake Erie n = 14); only one marginal stressor effect, not corroborated by the larger ECCS data.",
+    "provenance": [
+      {"quote": "Overall, the presence or absence of E. ischnus at G. fasciatus sites was independent of the degree of anthropogenic stress.", "page": 206, "section": "Discussion"},
+      {"quote": "E. ischnus and Dreissena spp. co-occurrence was highly significant across many scales", "page": 205, "section": "Results", "ref": "Table 3"},
+      {"quote": "it imparts weak support at best for the disturbance hypothesis", "page": 207, "section": "Discussion"},
+      {"quote": "Results from this study do not support the disturbance hypothesis", "page": 207, "section": "Discussion"},
+      {"ref": "Figure 2", "page": 205}
+    ]
+  },
+  "causal_claims": [
+    {"cause": "land-based anthropogenic stress", "effect": "E. ischnus occurrence", "sign": "0"},
+    {"cause": "Dreissena spp. presence", "effect": "E. ischnus occurrence", "sign": "+"},
+    {"cause": "habitat suitability (G. fasciatus sites)", "effect": "E. ischnus occurrence", "sign": "+"}
+  ]
+}

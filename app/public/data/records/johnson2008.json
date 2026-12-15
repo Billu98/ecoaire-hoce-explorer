@@ -1,0 +1,2997 @@
+{
+  "doc_id": "johnson2008",
+  "groups": {
+    "H": {
+      "fields": {
+        "stated": {
+          "value": "Impoundments facilitate biological invasions into freshwaters. Are impoundments more frequently invaded compared to natural lakes?",
+          "status": "reported",
+          "confidence": 1.0,
+          "note": "The authors explicitly state their hypothesis and the corresponding comparative research question.",
+          "provenance": [
+            {
+              "quote": "we\nquantitatively evaluated the hypothesis that impound-\nments facilitate biological invasions into freshwaters.",
+              "chunk_id": "johnson2008:c0003",
+              "block_id": "johnson2008:p1:b007",
+              "page_pdf": 1,
+              "page_journal": 357,
+              "page_label": "357",
+              "section": "Dam invaders: impoundments facilitate biological invasions into freshwaters",
+              "label": null,
+              "bbox": [
+                293.32500000000005,
+                349.2375,
+                537.5625000000001,
+                587.4375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Are impoundments more frequently invaded\ncompared to natural lakes?",
+              "chunk_id": "johnson2008:c0003",
+              "block_id": "johnson2008:p1:b008",
+              "page_pdf": 1,
+              "page_journal": 357,
+              "page_label": "357",
+              "section": "Dam invaders: impoundments facilitate biological invasions into freshwaters",
+              "label": null,
+              "bbox": [
+                302.8875000000001,
+                600.975,
+                529.575,
+                717.3000000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The first quote explicitly states that the paper evaluated the hypothesis that impoundments facilitate biological invasions into freshwaters. The second states the test question verbatim."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "we quantitatively test the hypothesis that impoundments facilitate the introduction and establishment of aquatic invasive species in lake ecosystems",
+            "agreement": "partial",
+            "reason": "The candidate expresses the same general idea that impoundments facilitate invasions, but frames it as a question about whether impoundments are more frequently invaded than natural lakes. The reference specifically states a test of whether impoundments facilitate the introduction and establishment of aquatic invasive species in lake ecosystems."
+          }
+        },
+        "normalized": {
+          "value": "Impoundment increases the likelihood of invasion by aquatic non-indigenous species in lake ecosystems compared with natural lakes by facilitating their introduction and establishment.",
+          "status": "inferred",
+          "confidence": 0.98,
+          "note": "Combines the explicit hypothesis about introduction and establishment with the directional comparison between impoundments and natural lakes.",
+          "provenance": [
+            {
+              "quote": "Here, we quantitatively test the hypothesis that impoundments\nfacilitate the introduction and establishment of aquatic invasive species in lake ecosystems.",
+              "chunk_id": "johnson2008:c0001",
+              "block_id": "johnson2008:p1:b003",
+              "page_pdf": 1,
+              "page_journal": 357,
+              "page_label": "357",
+              "section": "Dam invaders: impoundments facilitate biological invasions into freshwaters",
+              "label": null,
+              "bbox": [
+                58.76250000000001,
+                163.91250000000002,
+                537.45,
+                316.1625
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Are impoundments more frequently invaded\ncompared to natural lakes?",
+              "chunk_id": "johnson2008:c0003",
+              "block_id": "johnson2008:p1:b008",
+              "page_pdf": 1,
+              "page_journal": 357,
+              "page_label": "357",
+              "section": "Dam invaders: impoundments facilitate biological invasions into freshwaters",
+              "label": null,
+              "bbox": [
+                302.8875000000001,
+                600.975,
+                529.575,
+                717.3000000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The first quote states the hypothesis that impoundments facilitate the introduction and establishment of aquatic invasive species in lake ecosystems, and the second identifies natural lakes as the comparison. The value restates the hypothesis rather than presenting it as a confirmed result."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The mechanism clause restates the two stages of invasion rather than naming the more specific mechanisms the paper proposes: increased propagule pressure and greater suitability for establishment."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": "Human-created, more disturbed water bodies (impoundments) are more invasible than natural lakes.",
+            "agreement": "partial",
+            "reason": "The candidate captures that impoundments are more invasible than natural lakes, but adds a specific mechanism—facilitating introduction and establishment—that is not stated in the reference."
+          }
+        },
+        "relation_note": {
+          "value": "The paper narrows disturbance to impoundment versus natural lake status and invasion success to the frequency of invader occurrence. It considers disturbance alongside other influences and examines colonization potential (propagule pressure) and establishment suitability (ecological niche) as explanations for differences in occurrence.",
+          "status": "inferred",
+          "confidence": 0.97,
+          "note": "The comparison uses water body type rather than disturbance intensity alone. The authors explicitly investigate multiple potential explanations for differences in invasion frequency.",
+          "provenance": [
+            {
+              "quote": "and are younger in age and experience greater dis-\nturbance than do natural systems (Thornton et al. 1990;\nHavel et al. 2005). All of these influences are hypothesized\nto enhance species colonization and establishment.",
+              "chunk_id": "johnson2008:c0003",
+              "block_id": "johnson2008:p1:b007",
+              "page_pdf": 1,
+              "page_journal": 357,
+              "page_label": "357",
+              "section": "Dam invaders: impoundments facilitate biological invasions into freshwaters",
+              "label": null,
+              "bbox": [
+                293.32500000000005,
+                349.2375,
+                537.5625000000001,
+                587.4375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Are impoundments more frequently invaded\ncompared to natural lakes?",
+              "chunk_id": "johnson2008:c0003",
+              "block_id": "johnson2008:p1:b008",
+              "page_pdf": 1,
+              "page_journal": 357,
+              "page_label": "357",
+              "section": "Dam invaders: impoundments facilitate biological invasions into freshwaters",
+              "label": null,
+              "bbox": [
+                302.8875000000001,
+                600.975,
+                529.575,
+                717.3000000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "What combination of factors related to colonization\npotential (ie propagule pressure) and establishment\nsuitability (ie species’ ecological niche) account for\nobserved differences in invader occurrences\nbetween natural and impounded water bodies?",
+              "chunk_id": "johnson2008:c0003",
+              "block_id": "johnson2008:p1:b008",
+              "page_pdf": 1,
+              "page_journal": 357,
+              "page_label": "357",
+              "section": "Dam invaders: impoundments facilitate biological invasions into freshwaters",
+              "label": null,
+              "bbox": [
+                302.8875000000001,
+                600.975,
+                529.575,
+                717.3000000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The claim that the paper narrows disturbance itself to impoundment versus natural lake status."
+            ],
+            "reason": "The quotes compare impoundments with natural lakes but treat greater disturbance as one of several ways the systems differ, not as equivalent to impoundment status. They support the focus on how often invaders occur and the examination of propagule pressure and ecological niche as possible explanations."
+          },
+          "judge": {
+            "faithfulness": 4,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The paper compares impoundments with natural lakes, but treats greater disturbance as one of several ways they differ. Saying it 'narrows disturbance to' impoundment status slightly blurs that distinction."
+            ]
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": "Disturbance is bundled into a habitat type: impoundments are younger, more accessible, more connected and 'more disturbed' than lakes. Propagule pressure is modeled alongside.",
+            "agreement": "partial",
+            "reason": "The candidate captures disturbance as impoundment versus lake status and mentions propagule pressure, but adds claims about invasion success being occurrence frequency and ecological niche as an explanation that are not in the reference. It also omits the reference’s specific bundled traits: impoundments are younger, more accessible, and more connected."
+          }
+        }
+      }
+    },
+    "O": {
+      "fields": {
+        "disturbance_variable": {
+          "value": "Impoundment status (natural lake versus impoundment), a categorical predictor for water bodies across Wisconsin and the upper peninsula of Michigan. The physicochemical database comprised 5281 water bodies (4200 lakes and 1081 impoundments).",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "The predictor was water body type rather than a continuous disturbance index. Detailed impoundment classification rules and database sources are not provided in the supplied chunks.",
+          "provenance": [
+            {
+              "quote": "we compiled physicochemical data for\n5281 water bodies (4200 lakes and 1081 impoundments)\ndistributed across Wisconsin and the upper peninsula of\n\nMichigan.",
+              "chunk_id": "johnson2008:c0007",
+              "block_id": "johnson2008:p2:b010",
+              "page_pdf": 2,
+              "page_journal": 358,
+              "page_label": "358",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                348.8625,
+                697.2750000000001,
+                593.0250000000001,
+                755.4375000000001
+              ],
+              "match": "fuzzy"
+            },
+            {
+              "quote": "The\nodds ratio estimates the increase in odds of being in one\noutcome category (eg invaded) when the value of a pre-\ndictor changes (eg from natural lake to impoundment).",
+              "chunk_id": "johnson2008:c0009",
+              "block_id": "johnson2008:p3:b003",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                528.9375,
+                280.6500000000001,
+                683.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "including impoundment status and the physicochemical\nvariables described above (see WebPanel 1).",
+              "chunk_id": "johnson2008:c0009",
+              "block_id": "johnson2008:p3:b003",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                528.9375,
+                280.6500000000001,
+                683.2125000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The Methods identify impoundment status as a predictor and contrast natural lakes with impoundments. They also give the stated geographic extent and exact database counts: 5,281 water bodies, comprising 4,200 lakes and 1,081 impoundments."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The value identifies both categories and the study region, but it does not name the underlying data source used to classify water bodies. Physical units do not apply to this categorical variable."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": "Binary water-body type: impoundment vs natural lake",
+            "agreement": "equivalent",
+            "reason": "Both identify the disturbance variable as a binary water-body type distinguishing natural lakes from impoundments. The candidate adds geographic and sample-size context without changing that fact."
+          }
+        },
+        "invasion_success_variable": {
+          "value": "Species-specific presence/absence and percentage of surveyed water bodies invaded by Eurasian watermilfoil, zebra mussels, rusty crayfish, spiny water fleas and rainbow smelt across 1080 surveyed water bodies. Number of invaders per water body was also compared among 189 water bodies surveyed for zebra mussels, Eurasian watermilfoil and rusty crayfish.",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Species-specific sample sizes differed. Occurrence records required standardized, validated sampling protocols and trained biologists or vouchered specimens.",
+          "provenance": [
+            {
+              "quote": "distributional data for Eurasian watermilfoil (n = 682 sam-\npled water bodies), zebra mussels (n = 353), rusty crayfish\n(n = 567), spiny water fleas (n = 341), and rainbow smelt\n(n = 83; Figure 1).",
+              "chunk_id": "johnson2008:c0008",
+              "block_id": "johnson2008:p3:b002",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                324.93750000000006,
+                280.6500000000001,
+                527.325
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "contained\npresence and absence documentation; (3) were collected\nusing standardized, validated sampling protocols; and (4)\nwere recorded by trained biologists or from vouchered\nspecimens, when they pertained to invader occurrences.",
+              "chunk_id": "johnson2008:c0008",
+              "block_id": "johnson2008:p3:b002",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                324.93750000000006,
+                280.6500000000001,
+                527.325
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Surveyed water bodies (n = 1080) were broadly distrib-\nuted across the study region (Figure 1) and were similar to\naccessible water bodies in the comprehensive database.",
+              "chunk_id": "johnson2008:c0008",
+              "block_id": "johnson2008:p3:b002",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                324.93750000000006,
+                280.6500000000001,
+                527.325
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Percentage of surveyed lakes and impoundments that supported spiny water fleas (n = 341 sampled water bodies),\nzebra mussels (n = 353), rainbow smelt (n = 83), rusty crayfish (n = 567), and Eurasian watermilfoil (n = 682).",
+              "chunk_id": "johnson2008:c0013",
+              "block_id": "johnson2008:p4:b007",
+              "page_pdf": 4,
+              "page_journal": 360,
+              "page_label": "360",
+              "section": "- Results",
+              "label": "Fig. 2",
+              "bbox": [
+                93.60000000000002,
+                313.425,
+                592.9875000000001,
+                382.80000000000007
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Comparison of the number of invaders in lakes and impoundments for the 189 water bodies sampled for the three most\ncommon invaders",
+              "chunk_id": "johnson2008:c0013",
+              "block_id": "johnson2008:p4:b007",
+              "page_pdf": 4,
+              "page_journal": 360,
+              "page_label": "360",
+              "section": "- Results",
+              "label": "Fig. 2",
+              "bbox": [
+                93.60000000000002,
+                313.425,
+                592.9875000000001,
+                382.80000000000007
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Among the 189 water bodies sur-\nveyed for the three most common non-indigenous species\n(zebra mussels, Eurasian watermilfoil, and rusty crayfish),\nimpoundments were also significantly more likely than\nnatural lakes to support multiple invaders (Figure 2b).",
+              "chunk_id": "johnson2008:c0011",
+              "block_id": "johnson2008:p3:b007",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                291.8625,
+                397.20000000000005,
+                537.4875000000001,
+                563.2125000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes document presence/absence and percentages invaded for all five taxa, using species-specific subsets of the 1,080 surveyed water bodies. They also confirm that the number of invaders per water body was compared between lakes and impoundments among the 189 water bodies surveyed for zebra mussels, Eurasian watermilfoil, and rusty crayfish."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The phrase 'across 1080 surveyed water bodies' could imply that all five species were assessed at every site. The 1,080 water bodies were the overall sample; percentages were calculated from species-specific subsets."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": "Presence/absence (establishment) of 5 nuisance invaders; number of invaders per water body",
+            "agreement": "equivalent",
+            "reason": "The candidate describes presence/absence of the same five nuisance invaders and the number of invaders per water body. The additional survey counts and species subset provide compatible detail."
+          }
+        },
+        "covariates": {
+          "value": [
+            "Number of boat landings per water body (proxy for invader propagule pressure)",
+            "Surface area (km2)",
+            "Upstream watershed area (km2)",
+            "Maximum depth (m)",
+            "Mean summer water clarity (Secchi depth in m)",
+            "Specific conductance",
+            "Hydrologic connectivity (seepage versus drainage)",
+            "Human accessibility (presence of a boat landing or navigable waterway)",
+            "Straight-line distance to the nearest Great Lake (invader source population)"
+          ],
+          "status": "reported",
+          "confidence": 0.98,
+          "note": "These were candidate explanatory variables; the best-fit models retained different subsets for each invader. Human accessibility was measured but does not appear separately in the supplied best-fit model table. The conductance unit is corrupted in the supplied text.",
+          "provenance": [
+            {
+              "quote": "including surface area (km2),\nupstream watershed area (km2), maximum depth (m),\nmean summer water clarity (Secchi depth in m), specific\nconductance (\u0002mhos cm–1), hydrologic connectivity\n(seepage versus drainage), human accessibility (defined\nby the presence of a boat landing or navigable waterway),",
+              "chunk_id": "johnson2008:c0007",
+              "block_id": "johnson2008:p3:b001",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                73.12500000000001,
+                280.6500000000001,
+                322.80000000000007
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "and straight-line distance to the nearest Great Lake (as a\nsource population of non-indigenous species, particularly\nfor spiny water fleas, zebra mussels, and rainbow smelt).",
+              "chunk_id": "johnson2008:c0007",
+              "block_id": "johnson2008:p3:b001",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                73.12500000000001,
+                280.6500000000001,
+                322.80000000000007
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "using the number of boat landings per water\nbody as a proxy for invader propagule pressure.",
+              "chunk_id": "johnson2008:c0007",
+              "block_id": "johnson2008:p3:b001",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                73.12500000000001,
+                280.6500000000001,
+                322.80000000000007
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "species-specific models that predicted the probability of\ninvader occurrence as a multivariate function of variables\nrelated to invader colonization and establishment,\nincluding impoundment status and the physicochemical\nvariables described above (see WebPanel 1).",
+              "chunk_id": "johnson2008:c0009",
+              "block_id": "johnson2008:p3:b003",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                528.9375,
+                280.6500000000001,
+                683.2125000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The Methods quotes list all nine variables and explicitly identify boat-landing count as a proxy for invader propagule pressure and the nearest Great Lake as an invader source."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "All nine covariates are listed, but the extraction omits the reported unit for specific conductance (µmhos cm⁻¹)."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": [
+              "surface area",
+              "watershed area",
+              "max depth",
+              "Secchi depth",
+              "conductivity",
+              "hydrologic connectivity",
+              "human accessibility",
+              "distance to nearest Great Lake",
+              "number of boat landings (propagule-pressure proxy)"
+            ],
+            "agreement": "equivalent",
+            "reason": "The candidate includes all reference covariates, with equivalent wording and additional measurement or proxy details."
+          }
+        },
+        "methods": {
+          "value": [
+            "Two-tailed Pearson chi-squared tests of independence comparing invasion likelihood between natural lakes and impoundments for each invader; odds ratios for effect sizes.",
+            "Comparison of invader counts between water body types for the 189 water bodies sampled for the three most common invaders using a two-tailed Pearson chi-squared test.",
+            "Species-specific multivariate logistic regression predicting invader occurrence from impoundment status and colonization and establishment variables.",
+            "Log10 transformation of continuous variables; maximum likelihood parameter estimates, odds ratios and Wald chi-squared tests.",
+            "Best-fit model selection using Akaike’s information criterion (AIC) and associated diagnostics; n-fold cross validation of classification performance.",
+            "Landscape-scale comparison of straight-line distances from each uninvaded natural lake to its nearest invaded neighbor under scenarios with and without impoundments."
+          ],
+          "status": "reported",
+          "confidence": 0.98,
+          "note": "The nearest-neighbor scenario analysis assessed potential invasion risk to natural lakes, separately from the observed occurrence comparisons and regression models.",
+          "provenance": [
+            {
+              "quote": "We used two-tailed chi-squared tests of independence\nto compare the invasion likelihood of natural lakes and\nimpoundments for each invader, and assessed the effect\nsize of significant relationships using the odds ratio.",
+              "chunk_id": "johnson2008:c0009",
+              "block_id": "johnson2008:p3:b003",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                528.9375,
+                280.6500000000001,
+                683.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "According to two-tailed Pearson chi-squared tests of independence,\nimpoundments were significantly over-invaded relative to natural lakes for each invader",
+              "chunk_id": "johnson2008:c0013",
+              "block_id": "johnson2008:p4:b007",
+              "page_pdf": 4,
+              "page_journal": 360,
+              "page_label": "360",
+              "section": "- Results",
+              "label": "Fig. 2",
+              "bbox": [
+                93.60000000000002,
+                313.425,
+                592.9875000000001,
+                382.80000000000007
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Comparison of the number of invaders in lakes and impoundments for the 189 water bodies sampled for the three most\ncommon invaders (two-tailed Pearson \u00042[3] = 15.219, P = 0.002).",
+              "chunk_id": "johnson2008:c0013",
+              "block_id": "johnson2008:p4:b007",
+              "page_pdf": 4,
+              "page_journal": 360,
+              "page_label": "360",
+              "section": "- Results",
+              "label": "Fig. 2",
+              "bbox": [
+                93.60000000000002,
+                313.425,
+                592.9875000000001,
+                382.80000000000007
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "We subsequently used logistic regression to develop\nspecies-specific models that predicted the probability of\ninvader occurrence as a multivariate function of variables\nrelated to invader colonization and establishment,\nincluding impoundment status and the physicochemical\nvariables described above (see WebPanel 1).",
+              "chunk_id": "johnson2008:c0009",
+              "block_id": "johnson2008:p3:b003",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                528.9375,
+                280.6500000000001,
+                683.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "all continuous variables were log10-transformed. Provided in each subsequent column are the maximum likelihood parameter estimates\n± 1 SE and the odds ratio (in parentheses) for each independent variable in the final model.",
+              "chunk_id": "johnson2008:c0032",
+              "block_id": "johnson2008:p5:b004",
+              "page_pdf": 5,
+              "page_journal": 361,
+              "page_label": "361",
+              "section": "- Discussion",
+              "label": null,
+              "bbox": [
+                41.737500000000004,
+                531.0375,
+                530.7000000000002,
+                546.9375000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "= Wald chi-squared P < 0.05; = Wald chi-squared P < 0.005.",
+              "chunk_id": "johnson2008:c0032",
+              "block_id": "johnson2008:p5:b005",
+              "page_pdf": 5,
+              "page_journal": 361,
+              "page_label": "361",
+              "section": "- Discussion",
+              "label": null,
+              "bbox": [
+                44.88750000000001,
+                548.6625,
+                216.75000000000003,
+                555.8625000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "among the best-sup-\nported logistic regression models (based on Akaike’s\ninformation criterion [AIC] values and associated diag-\nnostics), impoundment status remained a significant\nexplanatory variable",
+              "chunk_id": "johnson2008:c0012",
+              "block_id": "johnson2008:p3:b008",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                293.3625,
+                565.2,
+                537.5250000000002,
+                755.4000000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Overall rates of cor-\nrect classification based on n-fold cross validation were\n94% for spiny water fleas",
+              "chunk_id": "johnson2008:c0015",
+              "block_id": "johnson2008:p4:b008",
+              "page_pdf": 4,
+              "page_journal": 360,
+              "page_label": "360",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                93.60000000000002,
+                397.23750000000007,
+                337.68750000000006,
+                646.9500000000002
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Finally, we estimated the potential for impoundments\nto increase the risk of invasion into natural lakes by com-\nparing the straight-line distances between each unin-\nvaded natural lake and that lake’s nearest invaded neigh-\nbor under two scenarios: a landscape with impoundments\n(present-day environment) and one without impound-",
+              "chunk_id": "johnson2008:c0009",
+              "block_id": "johnson2008:p3:b004",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                685.1250000000001,
+                280.6500000000001,
+                755.5875000000001
+              ],
+              "match": "fuzzy"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes support all six method descriptions, including the sample size of 189, the regression and model evaluation procedures, and the nearest-neighbor comparison with and without impoundments."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "Omits the reported use of Cohen’s kappa to assess cross-validated classification agreement.",
+              "The first item should specify that odds ratios were used to quantify effect sizes for significant relationships."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": [
+              "two-tailed chi-squared tests + odds ratios",
+              "species-specific logistic regression, AIC model selection",
+              "present vs historical (no-impoundment) landscape distance scenario"
+            ],
+            "agreement": "equivalent",
+            "reason": "The candidate includes the reference’s two-tailed chi-squared tests and odds ratios, species-specific logistic regression with AIC model selection, and the landscape-distance comparison between present and no-impoundment scenarios. It adds methodological details without contradicting the reference."
+          }
+        }
+      }
+    },
+    "C": {
+      "fields": {
+        "ecosystem": {
+          "value": "Natural freshwater lakes and impoundments",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "The study compares natural lakes with impounded water bodies.",
+          "provenance": [
+            {
+              "quote": "To determine how natural lakes and impoundments differ\nin attributes likely to affect invader introduction and\nestablishment, we compiled physicochemical data for\n5281 water bodies (4200 lakes and 1081 impoundments)",
+              "chunk_id": "johnson2008:c0007",
+              "block_id": "johnson2008:p2:b010",
+              "page_pdf": 2,
+              "page_journal": 358,
+              "page_label": "358",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                348.8625,
+                697.2750000000001,
+                593.0250000000001,
+                755.4375000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "freshwater"
+            ],
+            "reason": "The quote identifies natural lakes and impoundments as the water bodies studied but does not specify their salinity."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": "Lentic freshwater: natural lakes and reservoirs/impoundments",
+            "agreement": "equivalent",
+            "reason": "Both identify lentic freshwater systems, including natural lakes and impoundments; “impoundments” conveys reservoirs."
+          }
+        },
+        "taxa": {
+          "value": [
+            "Myriophyllum spicatum",
+            "Dreissena polymorpha",
+            "Bythotrephes longimanus",
+            "Osmerus mordax",
+            "Orconectes rusticus"
+          ],
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "All five focal taxa are invasive species. No native taxa were identified as central to the analysis.",
+          "provenance": [
+            {
+              "quote": "Eurasian watermilfoil (Myriophyllum spicatum),\nzebra mussels (Dreissena polymorpha), spiny water fleas\n(Bythotrephes longimanus), rainbow smelt (Osmerus mor-\ndax), and rusty crayfish (Orconectes rusticus; Figure 1).",
+              "chunk_id": "johnson2008:c0006",
+              "block_id": "johnson2008:p2:b007",
+              "page_pdf": 2,
+              "page_journal": 358,
+              "page_label": "358",
+              "section": "Dam invaders: impoundments facilitate biological invasions into freshwaters",
+              "label": null,
+              "bbox": [
+                92.06250000000001,
+                589.3125,
+                336.1125,
+                755.4375000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Spiny water flea\nBythotrephes longimanus\n\n44˚N\n\nP Johnson\nRainbow smelt\nOsmerus mordax",
+              "chunk_id": "johnson2008:c0004",
+              "block_id": "johnson2008:p2:b002",
+              "page_pdf": 2,
+              "page_journal": 358,
+              "page_label": "358",
+              "section": "Dam invaders: impoundments facilitate biological invasions into freshwaters",
+              "label": null,
+              "bbox": [
+                97.35000000000002,
+                358.68750000000006,
+                121.46250000000002,
+                365.06250000000006
+              ],
+              "match": "fuzzy"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The first quote explicitly lists all five scientific names as freshwater invaders."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": [
+              "Myriophyllum spicatum",
+              "Dreissena polymorpha",
+              "Bythotrephes longimanus",
+              "Osmerus mordax",
+              "Orconectes rusticus"
+            ],
+            "agreement": "equivalent",
+            "reason": "The candidate lists the same five taxa as the reference."
+          }
+        },
+        "region": {
+          "value": "Wisconsin and the Upper Peninsula of Michigan, Laurentian Great Lakes region",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "The Methods specify the geographic extent within the broader Laurentian Great Lakes region.",
+          "provenance": [
+            {
+              "quote": "5281 water bodies (4200 lakes and 1081 impoundments)\ndistributed across Wisconsin and the upper peninsula of\n\nMichigan.",
+              "chunk_id": "johnson2008:c0007",
+              "block_id": "johnson2008:p2:b010",
+              "page_pdf": 2,
+              "page_journal": 358,
+              "page_label": "358",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                348.8625,
+                697.2750000000001,
+                593.0250000000001,
+                755.4375000000001
+              ],
+              "match": "fuzzy"
+            },
+            {
+              "quote": "The\nLaurentian Great Lakes region offers an ideal testing\nground to evaluate interactions between biological inva-\nsions and hydrologic impoundments.",
+              "chunk_id": "johnson2008:c0006",
+              "block_id": "johnson2008:p2:b007",
+              "page_pdf": 2,
+              "page_journal": 358,
+              "page_label": "358",
+              "section": "Dam invaders: impoundments facilitate biological invasions into freshwaters",
+              "label": null,
+              "bbox": [
+                92.06250000000001,
+                589.3125,
+                336.1125,
+                755.4375000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The methods locate the sampled water bodies across Wisconsin and Michigan’s Upper Peninsula, and the second quote identifies the Laurentian Great Lakes region as the broader study setting."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "Wisconsin and Upper Peninsula Michigan, USA (Laurentian Great Lakes region)",
+            "agreement": "equivalent",
+            "reason": "Both identify Wisconsin and Michigan’s Upper Peninsula in the Laurentian Great Lakes region; the candidate omits only the explicit country label, USA."
+          }
+        },
+        "time": {
+          "value": null,
+          "status": "not_reported",
+          "confidence": 0.99,
+          "note": "The sampling years or data collection period are not specified in the supplied evidence.",
+          "provenance": [],
+          "support": null,
+          "judge": {
+            "faithfulness": 2,
+            "relevance": 1,
+            "completeness": 1,
+            "precision": 5,
+            "calibration": 2,
+            "pass": false,
+            "issues": [
+              "No evidence passages were supplied, so it is not possible to verify that the paper omits the sampling period or data time span."
+            ]
+          },
+          "flags": [
+            "not_reported",
+            "judge_fail"
+          ],
+          "gold": {
+            "value": null,
+            "agreement": null,
+            "reason": null
+          }
+        },
+        "scale": {
+          "value": "5281 water bodies (4200 lakes and 1081 impoundments) in the physicochemical database; 1080 surveyed for invaders. Species-specific samples: Eurasian watermilfoil 682, zebra mussels 353, rusty crayfish 567, spiny water fleas 341, rainbow smelt 83. Multiple-invader comparison: 189 water bodies.",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Individual water bodies were the spatial sampling units. The comprehensive physicochemical database and the invasion survey had different sample sizes.",
+          "provenance": [
+            {
+              "quote": "we compiled physicochemical data for\n5281 water bodies (4200 lakes and 1081 impoundments)\ndistributed across Wisconsin and the upper peninsula of\n\nMichigan.",
+              "chunk_id": "johnson2008:c0007",
+              "block_id": "johnson2008:p2:b010",
+              "page_pdf": 2,
+              "page_journal": 358,
+              "page_label": "358",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                348.8625,
+                697.2750000000001,
+                593.0250000000001,
+                755.4375000000001
+              ],
+              "match": "fuzzy"
+            },
+            {
+              "quote": "Surveyed water bodies (n = 1080) were broadly distrib-\nuted across the study region (Figure 1) and were similar to\naccessible water bodies in the comprehensive database.",
+              "chunk_id": "johnson2008:c0008",
+              "block_id": "johnson2008:p3:b002",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                324.93750000000006,
+                280.6500000000001,
+                527.325
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "We combined information on water body physico-\nchemistry and boating behavior with the most recent dis-\ntributional data for Eurasian watermilfoil (n = 682 sam-\npled water bodies), zebra mussels (n = 353), rusty crayfish\n(n = 567), spiny water fleas (n = 341), and rainbow smelt\n(n = 83; Figure 1).",
+              "chunk_id": "johnson2008:c0008",
+              "block_id": "johnson2008:p3:b002",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                324.93750000000006,
+                280.6500000000001,
+                527.325
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Among the 189 water bodies sur-\nveyed for the three most common non-indigenous species\n(zebra mussels, Eurasian watermilfoil, and rusty crayfish),\nimpoundments were also significantly more likely than\nnatural lakes to support multiple invaders (Figure 2b).",
+              "chunk_id": "johnson2008:c0011",
+              "block_id": "johnson2008:p3:b007",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                291.8625,
+                397.20000000000005,
+                537.4875000000001,
+                563.2125000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes give the database total and breakdown, the survey total, all five species-specific sample sizes, and the 189 water bodies used in the multiple-invader comparison."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The value identifies individual water bodies as the sampling unit but omits the geographic extent: Wisconsin and the Upper Peninsula of Michigan."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": "Regional; 5281 water bodies compiled, 1080 surveyed",
+            "agreement": "equivalent",
+            "reason": "The candidate includes the same regional-scale counts: 5,281 water bodies compiled and 1,080 surveyed. Its additional breakdowns and species-specific sample counts are consistent elaborations."
+          }
+        },
+        "design": {
+          "value": "Regional observational comparison of natural lakes and impoundments using standardized invader presence–absence data, water body physicochemistry and boating behavior; chi-squared tests, species-specific logistic regression and landscape scenarios with and without impoundments.",
+          "status": "inferred",
+          "confidence": 0.89,
+          "note": "The observational design is inferred from the compilation and comparison of existing survey data rather than experimental manipulation. The historical landscape comparison was a scenario analysis, not a reported longitudinal sampling series.",
+          "provenance": [
+            {
+              "quote": "We combined information on water body physico-\nchemistry and boating behavior with the most recent dis-\ntributional data for Eurasian watermilfoil (n = 682 sam-\npled water bodies), zebra mussels (n = 353), rusty crayfish\n(n = 567), spiny water fleas (n = 341), and rainbow smelt\n(n = 83; Figure 1).",
+              "chunk_id": "johnson2008:c0008",
+              "block_id": "johnson2008:p3:b002",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                324.93750000000006,
+                280.6500000000001,
+                527.325
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "(2) contained\npresence and absence documentation; (3) were collected\nusing standardized, validated sampling protocols; and (4)\nwere recorded by trained biologists or from vouchered\nspecimens, when they pertained to invader occurrences.",
+              "chunk_id": "johnson2008:c0008",
+              "block_id": "johnson2008:p3:b002",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                324.93750000000006,
+                280.6500000000001,
+                527.325
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "We used two-tailed chi-squared tests of independence\nto compare the invasion likelihood of natural lakes and\nimpoundments for each invader, and assessed the effect\nsize of significant relationships using the odds ratio.",
+              "chunk_id": "johnson2008:c0009",
+              "block_id": "johnson2008:p3:b003",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                528.9375,
+                280.6500000000001,
+                683.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "We subsequently used logistic regression to develop\nspecies-specific models that predicted the probability of\ninvader occurrence as a multivariate function of variables\nrelated to invader colonization and establishment,\nincluding impoundment status and the physicochemical\nvariables described above (see WebPanel 1).",
+              "chunk_id": "johnson2008:c0009",
+              "block_id": "johnson2008:p3:b003",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Methods",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                528.9375,
+                280.6500000000001,
+                683.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "under\ntwo scenarios: present-day landscape with lakes and impoundments (top stacked bars)\nand historical landscape with lakes and no impoundments (bottom stacked bars).",
+              "chunk_id": "johnson2008:c0035",
+              "block_id": "johnson2008:p6:b005",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": "Fig. 3",
+              "bbox": [
+                93.6375,
+                493.3875000000001,
+                592.9500000000002,
+                575.175
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "Regional scope: the quotes do not specify the study's geographic extent."
+            ],
+            "reason": "The quotes support an observational comparison of natural lakes and impoundments using standardized invader presence–absence data, physicochemistry, and boating behavior. They also document chi-squared tests, species-specific logistic regression, and landscape scenarios with and without impoundments."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The sampling description omits the 1,080 surveyed water bodies, their broad distribution across the region, and the species-specific sample sizes.",
+              "The list of statistical tests adds analysis detail without clarifying the sampling scheme."
+            ]
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": "Observational, cross-sectional landscape comparison",
+            "agreement": "partial",
+            "reason": "The candidate describes an observational comparison but does not state that it is cross-sectional or clearly identify the landscape-comparison design. Its added details about measurements and analyses do not substitute for those design elements."
+          }
+        }
+      }
+    },
+    "E": {
+      "fields": {
+        "direction": {
+          "value": "supports",
+          "status": "reported",
+          "confidence": 0.97,
+          "note": "The authors explicitly support the impoundment hypothesis. Impoundments represent more disturbed ecosystems than natural lakes, although disturbance was not isolated from other differences between them.",
+          "provenance": [
+            {
+              "quote": "Consistent with the hypothesis that impoundments\nfacilitate freshwater invasions, impoundment status was a\nstrong predictor of non-indigenous species’ occurrences.",
+              "chunk_id": "johnson2008:c0032",
+              "block_id": "johnson2008:p5:b007",
+              "page_pdf": 5,
+              "page_journal": 361,
+              "page_label": "361",
+              "section": "- Discussion",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                613.2375,
+                280.6500000000001,
+                755.5875000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "For each of the five invaders, impoundments were signifi-\ncantly more likely than natural lakes to be invaded (two-\ntailed Pearson chi-squared analysis, df = 1, P < 0.05;\nFigure 2a).",
+              "chunk_id": "johnson2008:c0011",
+              "block_id": "johnson2008:p3:b007",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                291.8625,
+                397.20000000000005,
+                537.4875000000001,
+                563.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Impoundments\nare also more disturbed than natural lakes,\noften exhibiting marked fluctuations in\nwater levels, temperature, fish stocking,\nand nutrient content",
+              "chunk_id": "johnson2008:c0038",
+              "block_id": "johnson2008:p6:b007",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                418.65000000000015,
+                73.35000000000001,
+                594.6000000000001,
+                538.5375
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes identify impoundments as more disturbed than natural lakes and report that all five invaders were significantly more likely to occur in impoundments. The authors interpret this result as consistent with the hypothesis that impoundments facilitate invasions."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The evidence supports the predicted direction: all five invaders were more likely to be established in impoundments, which the authors describe as more disturbed than natural lakes. This comparison does not isolate disturbance as the cause."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": "supports",
+            "agreement": "equivalent",
+            "reason": "Both the reference and candidate state that the paper’s evidence supports the claim."
+          }
+        },
+        "strength": {
+          "value": "strong",
+          "status": "inferred",
+          "confidence": 0.86,
+          "note": "The large overall sample, consistent significant associations across all five invaders, substantial odds ratios and persistence after adjustment for four invaders support a strong observational association. Residual confounding limits causal attribution to disturbance itself.",
+          "provenance": [
+            {
+              "quote": "Among the 1080 sampled water bodies, the invasion like-\nlihood of impoundments exceeded that of natural lakes.\nFor each of the five invaders, impoundments were signifi-\ncantly more likely than natural lakes to be invaded (two-\ntailed Pearson chi-squared analysis, df = 1, P < 0.05;\nFigure 2a).",
+              "chunk_id": "johnson2008:c0011",
+              "block_id": "johnson2008:p3:b007",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                291.8625,
+                397.20000000000005,
+                537.4875000000001,
+                563.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "impoundment status remained a significant\nexplanatory variable for predicting the occurrence of four\nout of five invaders (odds ratio ranging from 2.1 to 300),",
+              "chunk_id": "johnson2008:c0012",
+              "block_id": "johnson2008:p3:b008",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                293.3625,
+                565.2,
+                537.5250000000002,
+                755.4000000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "and these patterns were robust to vari-\nation in the definition of impoundment (see WebPanel 1).",
+              "chunk_id": "johnson2008:c0032",
+              "block_id": "johnson2008:p5:b007",
+              "page_pdf": 5,
+              "page_journal": 361,
+              "page_label": "361",
+              "section": "- Discussion",
+              "label": null,
+              "bbox": [
+                36.487500000000004,
+                613.2375,
+                280.6500000000001,
+                755.5875000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "However, we cannot exclude the possibil-\nity that lakes and impoundments differ in\ninvader propagule pressure beyond what\nwe showed in our analysis.",
+              "chunk_id": "johnson2008:c0038",
+              "block_id": "johnson2008:p6:b007",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                418.65000000000015,
+                73.35000000000001,
+                594.6000000000001,
+                538.5375
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The sample included 1,080 water bodies. Invasion was significantly more likely in impoundments for all five invaders, and impoundment status remained a significant predictor for four of five, with odds ratios from 2.1 to 300. The pattern was robust to changes in the definition of impoundment. Together, these findings support a strong association, although unmeasured differences in propagule pressure limit causal interpretation."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": null,
+            "agreement": null,
+            "reason": null
+          }
+        },
+        "summary": {
+          "value": "Impoundments were significantly more likely than natural lakes to be invaded by each of the five non-indigenous species, with species-specific odds ratios ranging from 2.4 to 7.8. After accounting for other environmental and anthropogenic factors, impoundment status remained a significant predictor for four of the five invaders, with zebra mussels the exception.",
+          "status": "inferred",
+          "confidence": 0.96,
+          "note": "Combines the species-specific comparisons with the adjusted logistic regression findings.",
+          "provenance": [
+            {
+              "quote": "For each of the five invaders, impoundments were signifi-\ncantly more likely than natural lakes to be invaded (two-\ntailed Pearson chi-squared analysis, df = 1, P < 0.05;\nFigure 2a).",
+              "chunk_id": "johnson2008:c0011",
+              "block_id": "johnson2008:p3:b007",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                291.8625,
+                397.20000000000005,
+                537.4875000000001,
+                563.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The association between impoundments and\ninvader occurrences varied among the species: Eurasian\nwatermilfoil (logistic regression odds ratio = 2.4), rusty\ncrayfish (2.5), zebra mussel (2.7), rainbow smelt (3.0), and\nspiny water flea (7.8).",
+              "chunk_id": "johnson2008:c0011",
+              "block_id": "johnson2008:p3:b007",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                291.8625,
+                397.20000000000005,
+                537.4875000000001,
+                563.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Despite inclusion of numerous anthropogenic and envi-\nronmental variables hypothesized to affect the probability\nof invader introduction and establishment, impound-\nment status remained a significant predictor of occur-\nrence for four of the five invaders (Table 1).",
+              "chunk_id": "johnson2008:c0033",
+              "block_id": "johnson2008:p5:b009",
+              "page_pdf": 5,
+              "page_journal": 361,
+              "page_label": "361",
+              "section": "- Discussion",
+              "label": null,
+              "bbox": [
+                293.3625,
+                649.2,
+                537.5250000000002,
+                755.2875
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "For zebra mus-\nsels alone, inclusion of either conductivity or watershed\narea as predictor variables eliminated impoundment sta-\ntus from the best-fit model (Table 1).",
+              "chunk_id": "johnson2008:c0015",
+              "block_id": "johnson2008:p4:b008",
+              "page_pdf": 4,
+              "page_journal": 360,
+              "page_label": "360",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                93.60000000000002,
+                397.23750000000007,
+                337.68750000000006,
+                646.9500000000002
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes report significantly higher invasion likelihood in impoundments for all five species, with odds ratios ranging from 2.4 to 7.8. They also state that impoundment status remained a significant predictor after accounting for other variables for four species and identify zebra mussels as the sole exception."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "All 5 invaders more frequent in impoundments (OR 2.4-7.8); impoundment status stays significant for 4 of 5 in multivariate models (OR 2.1-300); zebra mussel effect absorbed by conductivity/watershed area.",
+            "agreement": "partial",
+            "reason": "The candidate captures the higher invasion frequency in impoundments and the persistence of the effect for four of five invaders, but omits the reported multivariate odds-ratio range and the specific finding that the zebra mussel effect was absorbed by conductivity and watershed area."
+          }
+        },
+        "effect_sizes": {
+          "value": [
+            {
+              "label": "Eurasian watermilfoil: impoundments versus natural lakes",
+              "value": 2.4,
+              "unit_or_statistic": "odds ratio",
+              "source": "Results"
+            },
+            {
+              "label": "Rusty crayfish: impoundments versus natural lakes",
+              "value": 2.5,
+              "unit_or_statistic": "odds ratio",
+              "source": "Results"
+            },
+            {
+              "label": "Zebra mussel: impoundments versus natural lakes",
+              "value": 2.7,
+              "unit_or_statistic": "odds ratio",
+              "source": "Results"
+            },
+            {
+              "label": "Rainbow smelt: impoundments versus natural lakes",
+              "value": "3.0",
+              "unit_or_statistic": "odds ratio",
+              "source": "Results"
+            },
+            {
+              "label": "Spiny water flea: impoundments versus natural lakes",
+              "value": 7.8,
+              "unit_or_statistic": "odds ratio",
+              "source": "Results"
+            },
+            {
+              "label": "Individual invasion comparisons for all five invaders",
+              "value": "P < 0.05",
+              "unit_or_statistic": "two-tailed Pearson chi-squared test, df = 1",
+              "source": "Results, Figure 2a"
+            },
+            {
+              "label": "Number of invaders in natural lakes versus impoundments",
+              "value": 15.219,
+              "unit_or_statistic": "Pearson chi-squared, P = 0.002",
+              "source": "Figure 2b"
+            },
+            {
+              "label": "Eurasian watermilfoil: adjusted impoundment status",
+              "value": 2.07,
+              "unit_or_statistic": "adjusted odds ratio",
+              "source": "Table 1"
+            },
+            {
+              "label": "Spiny water flea: adjusted impoundment status",
+              "value": 298.9,
+              "unit_or_statistic": "adjusted odds ratio",
+              "source": "Table 1"
+            },
+            {
+              "label": "Rainbow smelt: adjusted impoundment status",
+              "value": 13.21,
+              "unit_or_statistic": "adjusted odds ratio",
+              "source": "Table 1"
+            },
+            {
+              "label": "Rusty crayfish: adjusted impoundment status",
+              "value": 2.1,
+              "unit_or_statistic": "adjusted odds ratio",
+              "source": "Table 1"
+            },
+            {
+              "label": "Eurasian watermilfoil: impoundment status coefficient",
+              "value": "0.73 ± 0.29",
+              "unit_or_statistic": "maximum likelihood parameter estimate ± 1 SE",
+              "source": "Table 1"
+            },
+            {
+              "label": "Spiny water flea: impoundment status coefficient",
+              "value": "5.70 ± 2.57",
+              "unit_or_statistic": "maximum likelihood parameter estimate ± 1 SE",
+              "source": "Table 1"
+            },
+            {
+              "label": "Rainbow smelt: impoundment status coefficient",
+              "value": "2.58 ± 0.96",
+              "unit_or_statistic": "maximum likelihood parameter estimate ± 1 SE",
+              "source": "Table 1"
+            },
+            {
+              "label": "Rusty crayfish: impoundment status coefficient",
+              "value": "0.74 ± 0.26",
+              "unit_or_statistic": "maximum likelihood parameter estimate ± 1 SE",
+              "source": "Table 1"
+            }
+          ],
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Species-specific unadjusted odds ratios are taken from Results and adjusted estimates from Table 1. The Discussion gives a different lower bound for the unadjusted comparison; the explicit species-specific Results values are retained. Zebra mussel impoundment status was not selected in the final model.",
+          "provenance": [
+            {
+              "quote": "The association between impoundments and\ninvader occurrences varied among the species: Eurasian\nwatermilfoil (logistic regression odds ratio = 2.4), rusty\ncrayfish (2.5), zebra mussel (2.7), rainbow smelt (3.0), and\nspiny water flea (7.8).",
+              "chunk_id": "johnson2008:c0011",
+              "block_id": "johnson2008:p3:b007",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                291.8625,
+                397.20000000000005,
+                537.4875000000001,
+                563.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "For each of the five invaders, impoundments were signifi-\ncantly more likely than natural lakes to be invaded (two-\ntailed Pearson chi-squared analysis, df = 1, P < 0.05;\nFigure 2a).",
+              "chunk_id": "johnson2008:c0011",
+              "block_id": "johnson2008:p3:b007",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                291.8625,
+                397.20000000000005,
+                537.4875000000001,
+                563.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "(b) Comparison of the number of invaders in lakes and impoundments for the 189 water bodies sampled for the three most\ncommon invaders (two-tailed Pearson \u00042[3] = 15.219, P = 0.002).",
+              "chunk_id": "johnson2008:c0013",
+              "block_id": "johnson2008:p4:b007",
+              "page_pdf": 4,
+              "page_journal": 360,
+              "page_label": "360",
+              "section": "- Results",
+              "label": "Fig. 2",
+              "bbox": [
+                93.60000000000002,
+                313.425,
+                592.9875000000001,
+                382.80000000000007
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Model variables | Eurasian watermilfoil r 2 N = 0.58 n = 578 | Zebra mussel r2 N = 0.52 n = 306 | Spiny water flea r2 N = 0.78 n = 120 | Rainbow smelt r2 N = 0.16 n = 82 | Rusty crayfish r2 N = 0.19 n = 408",
+              "chunk_id": "johnson2008:c0018",
+              "block_id": null,
+              "page_pdf": null,
+              "page_journal": null,
+              "page_label": null,
+              "section": null,
+              "label": null,
+              "bbox": null,
+              "match": "none"
+            },
+            {
+              "quote": "Impoundment status | 0.73 ± 0.29 |  | 5.70 ± 2.57 | 2.58 ± 0.96** | 0.74 ± 0.26**",
+              "chunk_id": "johnson2008:c0018",
+              "block_id": "johnson2008:p5:b002",
+              "page_pdf": 5,
+              "page_journal": 361,
+              "page_label": "361",
+              "section": "- Discussion",
+              "label": "Table 1",
+              "bbox": [
+                41.62500000000001,
+                94.53750000000001,
+                511.65000000000015,
+                507.00000000000006
+              ],
+              "match": "table_cells"
+            },
+            {
+              "quote": "(2.07) |  | (298.9) | (13.21) | (2.1)",
+              "chunk_id": "johnson2008:c0018",
+              "block_id": "johnson2008:p5:b002",
+              "page_pdf": 5,
+              "page_journal": 361,
+              "page_label": "361",
+              "section": "- Discussion",
+              "label": "Table 1",
+              "bbox": [
+                41.62500000000001,
+                94.53750000000001,
+                511.65000000000015,
+                507.00000000000006
+              ],
+              "match": "table_cells"
+            },
+            {
+              "quote": "Provided in each subsequent column are the maximum likelihood parameter estimates\n± 1 SE and the odds ratio (in parentheses) for each independent variable in the final model.",
+              "chunk_id": "johnson2008:c0032",
+              "block_id": "johnson2008:p5:b004",
+              "page_pdf": 5,
+              "page_journal": 361,
+              "page_label": "361",
+              "section": "- Discussion",
+              "label": null,
+              "bbox": [
+                41.737500000000004,
+                531.0375,
+                530.7000000000002,
+                546.9375000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The 15.219 entry omits that the comparison was limited to 189 water bodies sampled for the three most common invaders.",
+              "The source “Figure 2b” is not explicitly identified in the quote for 15.219; the excerpt is labeled only “(b).”",
+              "The source “Table 1” is not identified in the quoted excerpts for any of the four adjusted odds ratios or four coefficient estimates."
+            ],
+            "reason": "All extracted numerical values are supported, and the final-model caption supports interpreting the parenthetical values as adjusted odds ratios. The gaps concern the scope of the 15.219 comparison and the exact source labels."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The Figure 2b entry omits the reported 3 degrees of freedom and does not specify that the comparison covered 189 water bodies surveyed for the three most common invaders."
+            ]
+          },
+          "flags": [
+            "quote_not_found",
+            "support_not_full",
+            "parser_disagreement"
+          ],
+          "gold": {
+            "value": [
+              {
+                "label": "Eurasian watermilfoil OR",
+                "value": 2.4
+              },
+              {
+                "label": "rusty crayfish OR",
+                "value": 2.5
+              },
+              {
+                "label": "zebra mussel OR",
+                "value": 2.7
+              },
+              {
+                "label": "rainbow smelt OR",
+                "value": 3.0
+              },
+              {
+                "label": "spiny water flea OR",
+                "value": 7.8
+              }
+            ],
+            "agreement": "equivalent",
+            "reason": "The candidate includes all five reference odds ratios with matching values. Its additional statistics do not conflict with the reference."
+          }
+        },
+        "uncertainty": {
+          "value": "The authors could not exclude residual differences in propagule pressure related to boat landing quality, visitation rates or boater type. Young impoundment age, niche availability and lower biotic resistance may also contribute to invasion success. For zebra mussels, conductivity or watershed area eliminated impoundment status from the best-fit model. Underrepresentation of less accessible natural lakes may have underestimated the invasion bias toward impoundments.",
+          "status": "reported",
+          "confidence": 0.97,
+          "note": "The authors identify alternative mechanisms, residual confounding, a species-specific exception and potential sampling bias.",
+          "provenance": [
+            {
+              "quote": "However, we cannot exclude the possibil-\nity that lakes and impoundments differ in\ninvader propagule pressure beyond what\nwe showed in our analysis.",
+              "chunk_id": "johnson2008:c0038",
+              "block_id": "johnson2008:p6:b007",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                418.65000000000015,
+                73.35000000000001,
+                594.6000000000001,
+                538.5375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "additional differences in boat landing\nquality, visitation rates, or type of boater\ncould generate differences in invasion\nrisk.",
+              "chunk_id": "johnson2008:c0038",
+              "block_id": "johnson2008:p6:b007",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                418.65000000000015,
+                73.35000000000001,
+                594.6000000000001,
+                538.5375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "the young age, increased niche availabil-\nity, and high disturbance regime charac-\nteristic of most impoundments.",
+              "chunk_id": "johnson2008:c0038",
+              "block_id": "johnson2008:p6:b007",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                418.65000000000015,
+                73.35000000000001,
+                594.6000000000001,
+                538.5375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Newly\nassembled native communities in im-\npoundments may exhibit correspondingly\nlower biotic resistance, thereby making\nthem particularly vulnerable to species\ninvasions",
+              "chunk_id": "johnson2008:c0038",
+              "block_id": "johnson2008:p6:b007",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                418.65000000000015,
+                73.35000000000001,
+                594.6000000000001,
+                538.5375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "For zebra mus-\nsels alone, inclusion of either conductivity or watershed\narea as predictor variables eliminated impoundment sta-\ntus from the best-fit model (Table 1).",
+              "chunk_id": "johnson2008:c0015",
+              "block_id": "johnson2008:p4:b008",
+              "page_pdf": 4,
+              "page_journal": 360,
+              "page_label": "360",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                93.60000000000002,
+                397.23750000000007,
+                337.68750000000006,
+                646.9500000000002
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "were weighted toward accessible water bodies, notably\nunderrepresenting the thousands of less accessible natural\nlakes in this region, we expect that the reported invasion\nbias in favor of impoundments is a considerable underes-\ntimate; inaccessible lakes are less likely to be visited by\nhumans and, therefore, to be invaded.",
+              "chunk_id": "johnson2008:c0033",
+              "block_id": "johnson2008:p5:b008",
+              "page_pdf": 5,
+              "page_journal": 361,
+              "page_label": "361",
+              "section": "- Discussion",
+              "label": null,
+              "bbox": [
+                291.8625,
+                577.2750000000001,
+                535.9125000000001,
+                647.1
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes support each caveat: residual differences in propagule pressure could not be ruled out; young age, increased niche availability, and lower biotic resistance are discussed as possible contributors; adding either conductivity or watershed area removed impoundment status from the best-fit zebra mussel model; and underrepresentation of less accessible natural lakes likely led to an underestimate of the invasion bias toward impoundments."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 5,
+            "calibration": 4,
+            "pass": true,
+            "issues": [
+              "The value omits two additional explanations discussed in the cited passage: greater disturbance in impoundments and possible prior adaptation of invaders to impoundments elsewhere.",
+              "The sampling caveat is understated: the authors expected the reported invasion bias to be a considerable underestimate, rather than merely saying it might be underestimated."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": "Sampling weighted to accessible water bodies; authors cannot exclude residual propagule-pressure differences.",
+            "agreement": "partial",
+            "reason": "The candidate captures the caveat that residual propagule-pressure differences could not be excluded, but adds substantive caveats not present in the reference, including other possible explanations, model results for zebra mussels, and potential underestimation due to underrepresented natural lakes."
+          }
+        }
+      }
+    },
+    "causal": {
+      "fields": {
+        "causal_claims": {
+          "value": [
+            {
+              "cause": "Impoundment status versus natural lake status",
+              "effect": "Invasion likelihood for each of the five invaders",
+              "sign": "+",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Impoundment status versus natural lake status",
+              "effect": "Likelihood of supporting multiple invaders",
+              "sign": "+",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Impoundment status in multivariate models",
+              "effect": "Occurrence of four out of five invaders",
+              "sign": "+",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Number of boat landings and/or proximity to the nearest Great Lake",
+              "effect": "Occurrence of spiny water fleas, Eurasian watermilfoil, rainbow smelt, and zebra mussels",
+              "sign": "+",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Upstream lake or river connections associated with watershed area",
+              "effect": "Colonization opportunities for zebra mussels and rusty crayfish",
+              "sign": "+",
+              "claim_type": "mechanism_proposed"
+            },
+            {
+              "cause": "Young age, increased niche availability, and high disturbance regime of impoundments",
+              "effect": "Occurrence of non-indigenous species",
+              "sign": "+",
+              "claim_type": "mechanism_proposed"
+            },
+            {
+              "cause": "Newly assembled native communities in impoundments",
+              "effect": "Biotic resistance",
+              "sign": "-",
+              "claim_type": "mechanism_proposed"
+            },
+            {
+              "cause": "Lower biotic resistance",
+              "effect": "Vulnerability to species invasions",
+              "sign": "+",
+              "claim_type": "mechanism_proposed"
+            },
+            {
+              "cause": "Fluctuations in water levels, temperature, fish stocking, and nutrient content",
+              "effect": "Invasibility",
+              "sign": "+",
+              "claim_type": "mechanism_proposed"
+            },
+            {
+              "cause": "Prior adaptation of invasive species to impoundments",
+              "effect": "Invasion success in North American impoundments",
+              "sign": "+",
+              "claim_type": "mechanism_proposed"
+            },
+            {
+              "cause": "Presence of impoundments on the landscape",
+              "effect": "Mean distance between an uninvaded lake and its nearest zebra mussel-invaded neighbor",
+              "sign": "-",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Presence of impoundments on the landscape",
+              "effect": "Number of natural lakes highly vulnerable to zebra mussel and Eurasian watermilfoil invasion",
+              "sign": "+",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Impoundments decreasing inter-lake distance and increasing the number of invaded water bodies",
+              "effect": "Risk of invasion into natural lakes",
+              "sign": "+",
+              "claim_type": "causal_interpretation"
+            },
+            {
+              "cause": "Landscape saturation with invaded water bodies",
+              "effect": "Facilitative role of impoundments in invasion",
+              "sign": "-",
+              "claim_type": "mechanism_proposed"
+            }
+          ],
+          "status": "reported",
+          "confidence": 0.95,
+          "note": "Impoundment status was statistically tested, whereas disturbance itself was proposed as a mechanism rather than independently tested. Landscape comparisons estimated vulnerability rather than observed subsequent invasions. The supplied results do not explicitly identify the invader for which impoundment status was not a significant multivariate predictor or report a specific null relationship.",
+          "provenance": [
+            {
+              "quote": "For each of the five invaders, impoundments were signifi-\ncantly more likely than natural lakes to be invaded (two-\ntailed Pearson chi-squared analysis, df = 1, P < 0.05;\nFigure 2a).",
+              "chunk_id": "johnson2008:c0011",
+              "block_id": "johnson2008:p3:b007",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                291.8625,
+                397.20000000000005,
+                537.4875000000001,
+                563.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "impoundments were also significantly more likely than\nnatural lakes to support multiple invaders (Figure 2b).",
+              "chunk_id": "johnson2008:c0011",
+              "block_id": "johnson2008:p3:b007",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                291.8625,
+                397.20000000000005,
+                537.4875000000001,
+                563.2125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "impoundment status remained a significant\nexplanatory variable for predicting the occurrence of four\nout of five invaders (odds ratio ranging from 2.1 to 300),",
+              "chunk_id": "johnson2008:c0012",
+              "block_id": "johnson2008:p3:b008",
+              "page_pdf": 3,
+              "page_journal": 359,
+              "page_label": "359",
+              "section": "- Results",
+              "label": null,
+              "bbox": [
+                293.3625,
+                565.2,
+                537.5250000000002,
+                755.4000000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The number of boat landings and/or the\nproximity of a water body to the nearest Great Lake posi-\ntively predicted the occurrence of spiny water fleas,\nEurasian watermilfoil, rainbow smelt, and zebra mussels,",
+              "chunk_id": "johnson2008:c0037",
+              "block_id": "johnson2008:p6:b006",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                92.02500000000002,
+                589.35,
+                337.68750000000006,
+                755.4375000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The importance of watershed\narea for both zebra mussels and rusty crayfish probably\nreflected increased colonization opportunities through\nupstream lake or river connections",
+              "chunk_id": "johnson2008:c0037",
+              "block_id": "johnson2008:p6:b006",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                92.02500000000002,
+                589.35,
+                337.68750000000006,
+                755.4375000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "We suggest that the strong association between\nimpoundments and non-indigenous species results from",
+              "chunk_id": "johnson2008:c0037",
+              "block_id": "johnson2008:p6:b006",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                92.02500000000002,
+                589.35,
+                337.68750000000006,
+                755.4375000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "the young age, increased niche availabil-\nity, and high disturbance regime charac-\nteristic of most impoundments.",
+              "chunk_id": "johnson2008:c0038",
+              "block_id": "johnson2008:p6:b007",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                418.65000000000015,
+                73.35000000000001,
+                594.6000000000001,
+                538.5375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Newly\nassembled native communities in im-\npoundments may exhibit correspondingly\nlower biotic resistance, thereby making\nthem particularly vulnerable to species\ninvasions",
+              "chunk_id": "johnson2008:c0038",
+              "block_id": "johnson2008:p6:b007",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                418.65000000000015,
+                73.35000000000001,
+                594.6000000000001,
+                538.5375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Impoundments\nare also more disturbed than natural lakes,\noften exhibiting marked fluctuations in\nwater levels, temperature, fish stocking,\nand nutrient content (Thornton et al.\n1990) – conditions that should increase\ninvasibility",
+              "chunk_id": "johnson2008:c0038",
+              "block_id": "johnson2008:p6:b007",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                418.65000000000015,
+                73.35000000000001,
+                594.6000000000001,
+                538.5375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Broadly\ndistributed invasive species may also have\nbecome adapted to impoundments in\nother parts of their native or non-native\nranges, further facilitating their success in\nNorth \nAmerican \nimpoundments.",
+              "chunk_id": "johnson2008:c0038",
+              "block_id": "johnson2008:p6:b007",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                418.65000000000015,
+                73.35000000000001,
+                594.6000000000001,
+                538.5375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "We found that impoundments\nreduced the mean distance between an uninvaded lake and\nits nearest zebra mussel-invaded neighbor by half, increas-\ning the number of natural lakes considered highly vulnera-\nble to invasion by almost 50%.",
+              "chunk_id": "johnson2008:c0039",
+              "block_id": "johnson2008:p6:b008",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                348.9000000000001,
+                541.0125,
+                594.6000000000001,
+                755.5875000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "For the more established\nEurasian watermilfoil, impoundments increased the num-\nber of highly vulnerable lakes by about 10%.",
+              "chunk_id": "johnson2008:c0039",
+              "block_id": "johnson2008:p6:b008",
+              "page_pdf": 6,
+              "page_journal": 362,
+              "page_label": "362",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                348.9000000000001,
+                541.0125,
+                594.6000000000001,
+                755.5875000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "These results also suggest\nthat impoundments increase the risk of invasion into nat-\nural lakes by both decreasing inter-lake distance and by\nincreasing the total number of invaded water bodies on\nthe landscape.",
+              "chunk_id": "johnson2008:c0039",
+              "block_id": "johnson2008:p7:b001",
+              "page_pdf": 7,
+              "page_journal": 363,
+              "page_label": "363",
+              "section": "(a) Zebra mussel",
+              "label": null,
+              "bbox": [
+                36.5625,
+                73.3875,
+                280.6125,
+                131.13750000000002
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "This finding\nsuggests that the facilitative role of impoundments in\ninvasion may attenuate as the landscape becomes satu-\nal lakes and the\nflects the average\n\nrated with invaded water bodies.",
+              "chunk_id": "johnson2008:c0039",
+              "block_id": null,
+              "page_pdf": null,
+              "page_journal": null,
+              "page_label": null,
+              "section": null,
+              "label": null,
+              "bbox": null,
+              "match": "none"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The four-of-five result is explicitly attributed to multivariate models in the value, but the quote does not identify the model type.",
+              "The two landscape comparisons are labeled tested_association, but the quotes report changes in distance and vulnerability counts without stating that either comparison was statistically tested."
+            ],
+            "reason": "The quotes support the directions of the reported relationships and the proposed mechanisms. They do not establish the model type for the four-of-five result or the statistical testing claimed for the two landscape comparisons."
+          },
+          "judge": {
+            "faithfulness": 3,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 4,
+            "calibration": 3,
+            "pass": false,
+            "issues": [
+              "The two landscape comparisons are labeled tested_association, but the evidence presents them as estimates from scenarios with and without impoundments and reports no statistical test for either contrast.",
+              "The multiple-invader result applies to the 189 water bodies surveyed for the three most common invaders; the extraction does not state that scope.",
+              "The extraction includes the proposed upstream-colonization mechanism but omits the underlying watershed-area predictor relationship for zebra mussels and rusty crayfish."
+            ]
+          },
+          "flags": [
+            "quote_not_found",
+            "support_not_full",
+            "judge_fail",
+            "causal_overclaim"
+          ],
+          "gold": {
+            "value": [
+              {
+                "cause": "impoundment (young age, disturbance, niche availability)",
+                "effect": "lower biotic resistance",
+                "sign": "+"
+              },
+              {
+                "cause": "lower biotic resistance",
+                "effect": "invader establishment",
+                "sign": "+"
+              },
+              {
+                "cause": "boat landings (propagule pressure)",
+                "effect": "invader occurrence",
+                "sign": "+"
+              },
+              {
+                "cause": "impoundments",
+                "effect": "distance to nearest invaded water body",
+                "sign": "-"
+              }
+            ],
+            "agreement": "partial",
+            "reason": "The candidate captures the proposed link from lower biotic resistance to invasion vulnerability, the positive association between boat landings and invader occurrence, and the negative relationship between impoundments and distance to invaded waters. However, it does not state the reference’s specific positive link from impoundment-related young age, disturbance, and niche availability to lower biotic resistance; it instead links those factors directly to non-indigenous species occurrence."
+          }
+        }
+      }
+    }
+  },
+  "retrieval": {
+    "H": [
+      {
+        "chunk_id": "johnson2008:c0040",
+        "rerank_score": 1.1448097229003906,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0003",
+        "rerank_score": -2.5368294715881348,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0002",
+        "rerank_score": -3.5153920650482178,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0001",
+        "rerank_score": -3.836209297180176,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0042",
+        "rerank_score": -4.3187456130981445,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0037",
+        "rerank_score": -4.763082504272461,
+        "pages": [
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0017",
+        "rerank_score": -4.775639533996582,
+        "pages": [
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0009",
+        "rerank_score": -5.364902496337891,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0038",
+        "rerank_score": -5.904931545257568,
+        "pages": [
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0039",
+        "rerank_score": -6.960564613342285,
+        "pages": [
+          "362",
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0005",
+        "rerank_score": -6.963393211364746,
+        "pages": [
+          "358",
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0033",
+        "rerank_score": -7.124443054199219,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0035",
+        "rerank_score": -9.083383560180664,
+        "pages": [
+          "360",
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0032",
+        "rerank_score": -9.252466201782227,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0012",
+        "rerank_score": -9.768521308898926,
+        "pages": [
+          "359"
+        ]
+      }
+    ],
+    "O": [
+      {
+        "chunk_id": "johnson2008:c0002",
+        "rerank_score": -1.5369882583618164,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0014",
+        "rerank_score": -1.7637240886688232,
+        "pages": [
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0042",
+        "rerank_score": -3.1716148853302,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0038",
+        "rerank_score": -3.526925563812256,
+        "pages": [
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0003",
+        "rerank_score": -3.560175657272339,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0012",
+        "rerank_score": -3.5682308673858643,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0009",
+        "rerank_score": -3.691469669342041,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0033",
+        "rerank_score": -3.9166808128356934,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0013",
+        "rerank_score": -4.070427894592285,
+        "pages": [
+          "359",
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0032",
+        "rerank_score": -4.27418851852417,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0015",
+        "rerank_score": -4.277395725250244,
+        "pages": [
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0018",
+        "rerank_score": -4.483820915222168,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0026",
+        "rerank_score": -4.483820915222168,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0007",
+        "rerank_score": -4.5019426345825195,
+        "pages": [
+          "358",
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0019",
+        "rerank_score": -4.570685386657715,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0024",
+        "rerank_score": -4.718069076538086,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0029",
+        "rerank_score": -4.743810653686523,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0022",
+        "rerank_score": -4.77800178527832,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0030",
+        "rerank_score": -4.903219223022461,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0017",
+        "rerank_score": -4.9820380210876465,
+        "pages": [
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0040",
+        "rerank_score": -5.078129768371582,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0023",
+        "rerank_score": -5.154943943023682,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0028",
+        "rerank_score": -5.190691947937012,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0006",
+        "rerank_score": -5.59337854385376,
+        "pages": [
+          "358"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0011",
+        "rerank_score": -5.73382568359375,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0037",
+        "rerank_score": -5.86007022857666,
+        "pages": [
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0008",
+        "rerank_score": -7.674285888671875,
+        "pages": [
+          "359"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "chunk_id": "johnson2008:c0005",
+        "rerank_score": -1.4889254570007324,
+        "pages": [
+          "358",
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0032",
+        "rerank_score": -2.256091833114624,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0001",
+        "rerank_score": -2.7260568141937256,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0043",
+        "rerank_score": -2.7824158668518066,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0011",
+        "rerank_score": -2.904233455657959,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0003",
+        "rerank_score": -3.5110220909118652,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0013",
+        "rerank_score": -3.5887184143066406,
+        "pages": [
+          "359",
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0007",
+        "rerank_score": -3.9019529819488525,
+        "pages": [
+          "358",
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0040",
+        "rerank_score": -4.189107418060303,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0042",
+        "rerank_score": -4.278898239135742,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0035",
+        "rerank_score": -4.445583343505859,
+        "pages": [
+          "360",
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0002",
+        "rerank_score": -4.498757839202881,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0037",
+        "rerank_score": -4.654318809509277,
+        "pages": [
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0004",
+        "rerank_score": -4.786838531494141,
+        "pages": [
+          "357",
+          "358"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0008",
+        "rerank_score": -4.8188581466674805,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0033",
+        "rerank_score": -4.855582237243652,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0018",
+        "rerank_score": -5.154914855957031,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0030",
+        "rerank_score": -5.154914855957031,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0019",
+        "rerank_score": -5.241321086883545,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0012",
+        "rerank_score": -5.283641815185547,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0017",
+        "rerank_score": -5.72891902923584,
+        "pages": [
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0006",
+        "rerank_score": -6.108427047729492,
+        "pages": [
+          "358"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0044",
+        "rerank_score": -6.11991024017334,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0009",
+        "rerank_score": -6.236003398895264,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0038",
+        "rerank_score": -7.544295310974121,
+        "pages": [
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0015",
+        "rerank_score": -8.514446258544922,
+        "pages": [
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0041",
+        "rerank_score": -9.615205764770508,
+        "pages": [
+          "363"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "chunk_id": "johnson2008:c0040",
+        "rerank_score": 1.9248406887054443,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0042",
+        "rerank_score": -2.0056865215301514,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0009",
+        "rerank_score": -2.0760092735290527,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0011",
+        "rerank_score": -2.3073675632476807,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0014",
+        "rerank_score": -2.562462329864502,
+        "pages": [
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0002",
+        "rerank_score": -2.6686015129089355,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0038",
+        "rerank_score": -2.92838978767395,
+        "pages": [
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0003",
+        "rerank_score": -3.00697922706604,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0033",
+        "rerank_score": -3.7277350425720215,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0004",
+        "rerank_score": -4.18452262878418,
+        "pages": [
+          "357",
+          "358"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0017",
+        "rerank_score": -4.336241722106934,
+        "pages": [
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0013",
+        "rerank_score": -4.354884147644043,
+        "pages": [
+          "359",
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0012",
+        "rerank_score": -4.381649494171143,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0035",
+        "rerank_score": -4.518705368041992,
+        "pages": [
+          "360",
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0032",
+        "rerank_score": -4.528707504272461,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0005",
+        "rerank_score": -4.864468574523926,
+        "pages": [
+          "358",
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0001",
+        "rerank_score": -5.117588520050049,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0043",
+        "rerank_score": -5.196043014526367,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0037",
+        "rerank_score": -8.4588623046875,
+        "pages": [
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0015",
+        "rerank_score": -10.1842041015625,
+        "pages": [
+          "360"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0018",
+        "rerank_score": -10.19251823425293,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0029",
+        "rerank_score": -10.19251823425293,
+        "pages": [
+          "361"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0028",
+        "rerank_score": -10.19253921508789,
+        "pages": [
+          "361"
+        ]
+      }
+    ],
+    "causal": [
+      {
+        "chunk_id": "johnson2008:c0040",
+        "rerank_score": -7.796797752380371,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0003",
+        "rerank_score": -7.826907157897949,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0009",
+        "rerank_score": -7.8987274169921875,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0042",
+        "rerank_score": -8.433523178100586,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0011",
+        "rerank_score": -9.076322555541992,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0039",
+        "rerank_score": -9.451722145080566,
+        "pages": [
+          "362",
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0043",
+        "rerank_score": -9.686084747314453,
+        "pages": [
+          "363"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0038",
+        "rerank_score": -10.007915496826172,
+        "pages": [
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0012",
+        "rerank_score": -10.01600170135498,
+        "pages": [
+          "359"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0001",
+        "rerank_score": -10.020472526550293,
+        "pages": [
+          "357"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0037",
+        "rerank_score": -10.03376293182373,
+        "pages": [
+          "362"
+        ]
+      },
+      {
+        "chunk_id": "johnson2008:c0010",
+        "rerank_score": -10.156347274780273,
+        "pages": [
+          "359"
+        ]
+      }
+    ]
+  }
+}

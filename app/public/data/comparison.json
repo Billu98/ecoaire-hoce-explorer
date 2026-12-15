@@ -1,0 +1,458 @@
+{
+  "relations": [
+    {
+      "doc_id": "johnson2008",
+      "relation": "narrower",
+      "rationale": "The stated hypothesis is that 'impoundments facilitate biological invasions into freshwaters.' The comparison is specifically between impoundments and natural lakes, with invasion success represented by occurrence of five aquatic invaders. Although impoundments are described as 'more disturbed than natural lakes,' disturbance is only one of several proposed explanations, alongside young age, niche availability and propagule pressure. The result therefore bears on a particular disturbance regime and invasion context, not disturbance generally.",
+      "cited_fields": [
+        "johnson2008.H.stated",
+        "johnson2008.H.normalized",
+        "johnson2008.H.relation_note",
+        "johnson2008.O.disturbance_variable",
+        "johnson2008.O.invasion_success_variable",
+        "johnson2008.E.uncertainty",
+        "johnson2008.causal.causal_claims"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "doc_id": "kang2007",
+      "relation": "narrower",
+      "rationale": "The study explicitly tests the disturbance hypothesis but restricts disturbance to land-based anthropogenic stressors and invasion success to the local occurrence of E. ischnus in potentially suitable coastal habitats. Its stated prediction that the species is 'limited to relatively disturbed locations' is stronger than the canonical prediction of merely greater success there. Failure of this restricted prediction cannot establish that disturbance generally fails to facilitate invasions.",
+      "cited_fields": [
+        "kang2007.H.stated",
+        "kang2007.H.normalized",
+        "kang2007.H.relation_note",
+        "kang2007.O.disturbance_variable",
+        "kang2007.O.invasion_success_variable",
+        "kang2007.O.covariates"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "doc_id": "haase2023",
+      "relation": "shifted",
+      "rationale": "No hypothesis is reported in the H fields, so this classification is inferred from the operational analysis and reported result rather than an explicit author-stated hypothesis. The relevant association is between the percentage of upstream urban land and 'non-native richness long-term trends,' restricted to sites where non-native species were detected. This changes the outcome from comparative invasion likelihood or success to a temporal rate of community change and uses catchment composition as the explanatory exposure. The record explicitly notes that higher trends need not be positive trends.",
+      "cited_fields": [
+        "haase2023.H.stated",
+        "haase2023.H.normalized",
+        "haase2023.H.relation_note",
+        "haase2023.O.disturbance_variable",
+        "haase2023.O.invasion_success_variable",
+        "haase2023.E.direction",
+        "haase2023.E.uncertainty"
+      ],
+      "confidence": 0.94
+    }
+  ],
+  "differences": [
+    {
+      "dimension": "disturbance",
+      "studies": [
+        "johnson2008",
+        "kang2007"
+      ],
+      "kind": "meaning",
+      "description": "Johnson tests impoundment status, a hydrological and ecosystem-type contrast associated with fluctuations in water levels, temperature, fish stocking and nutrients. Kang tests land-based anthropogenic stress, including nutrient inputs, agriculture, population density and pollution. These are different disturbance regimes, and impoundment status additionally encompasses characteristics not attributable to disturbance alone.",
+      "test_applied": "If both studies found positive associations, one would establish greater invasion occurrence in impoundments and the other greater occurrence under terrestrial anthropogenic stress. Neither would directly confirm the other's specific exposure claim.",
+      "cited_fields": [
+        "johnson2008.H.stated",
+        "johnson2008.O.disturbance_variable",
+        "johnson2008.E.direction",
+        "johnson2008.E.uncertainty",
+        "kang2007.H.normalized",
+        "kang2007.O.disturbance_variable"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "dimension": "disturbance",
+      "studies": [
+        "johnson2008",
+        "kang2007"
+      ],
+      "kind": "measurement",
+      "description": "Separate from the difference in disturbance type, Johnson uses a binary natural-lake versus impoundment predictor, whereas Kang represents stress intensity using principal component scores derived from 207 variables, including a site-specific maximum score, Relmax.",
+      "test_applied": "Holding the disturbance concept fixed, a categorical high-versus-low contrast and a continuous stress gradient could both establish greater invasion likelihood at higher disturbance. The encoding alone does not change that directional claim.",
+      "cited_fields": [
+        "johnson2008.O.disturbance_variable",
+        "johnson2008.O.methods",
+        "kang2007.O.disturbance_variable",
+        "kang2007.O.methods"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "dimension": "disturbance",
+      "studies": [
+        "johnson2008",
+        "haase2023"
+      ],
+      "kind": "meaning",
+      "description": "Johnson's focal contrast is whether the sampled water body itself is an impoundment. Haase's supporting result concerns the average percentage of upstream land covered by urban areas. Haase also includes cropland and a dam impact score, but the reported positive non-native richness result is specifically for urban coverage. Catchment urbanization is not equivalent to impoundment or its associated disturbance regime.",
+      "test_applied": "A positive urban-cover association would not establish that impounded water bodies are more invasible, and a positive impoundment association would not establish an urban-cover effect.",
+      "cited_fields": [
+        "johnson2008.H.stated",
+        "johnson2008.O.disturbance_variable",
+        "johnson2008.E.direction",
+        "haase2023.O.disturbance_variable",
+        "haase2023.E.direction",
+        "haase2023.E.summary"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "dimension": "disturbance",
+      "studies": [
+        "johnson2008",
+        "haase2023"
+      ],
+      "kind": "meaning",
+      "description": "Even the superficially overlapping dam-related predictors describe different exposures. Johnson identifies the local water body as natural or impounded; Haase's dam score measures connection to more dams and/or proximity to dams in a river system.",
+      "test_applied": "Agreement would suggest a common association with hydrological modification, but exposure to nearby or connected dams does not imply that the sampled ecosystem is itself an impoundment. The two specific claims are therefore not interchangeable.",
+      "cited_fields": [
+        "johnson2008.O.disturbance_variable",
+        "johnson2008.C.ecosystem",
+        "haase2023.O.disturbance_variable",
+        "haase2023.C.ecosystem"
+      ],
+      "confidence": 0.91
+    },
+    {
+      "dimension": "disturbance",
+      "studies": [
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "meaning",
+      "description": "Kang explicitly treats multiple drainage-basin stressors as indicators of anthropogenic disturbance, whereas Haase's supporting association concerns upstream urban land share itself. Urban coverage may accompany anthropogenic stress, but it is not equivalent to the combined nutrient, pollution, agricultural and population-related disturbance gradients tested by Kang. The distinction is somewhat uncertain because both studies use catchment-level indicators of human activity.",
+      "test_applied": "If both associations were positive, they would support a shared general link with human influence, but an urban-land association would not directly confirm a response to Kang's wider set of stressors or the proposed reduction in biotic resistance.",
+      "cited_fields": [
+        "kang2007.H.normalized",
+        "kang2007.O.disturbance_variable",
+        "kang2007.E.summary",
+        "haase2023.O.disturbance_variable",
+        "haase2023.E.direction",
+        "haase2023.E.summary"
+      ],
+      "confidence": 0.81
+    },
+    {
+      "dimension": "disturbance",
+      "studies": [
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "measurement",
+      "description": "Within their partially overlapping concept of catchment anthropogenic pressure, Kang uses geospatial principal component scores, including agricultural land area and human population density, while Haase uses sampled-year averages of upstream cropland and urban percentages. The distinction between transformed composite scores and direct land-cover percentages is methodological where they represent comparable pressures.",
+      "test_applied": "Holding the underlying anthropogenic pressure fixed, a standardized gradient and a land-cover percentage could provide evidence about the same directional exposure relationship. This does not make all of Kang's stressors equivalent to urban cover.",
+      "cited_fields": [
+        "kang2007.O.disturbance_variable",
+        "kang2007.O.methods",
+        "haase2023.O.disturbance_variable",
+        "haase2023.O.methods"
+      ],
+      "confidence": 0.76
+    },
+    {
+      "dimension": "invasion_success",
+      "studies": [
+        "johnson2008",
+        "kang2007"
+      ],
+      "kind": "measurement",
+      "description": "Both studies use species-specific presence or absence as evidence of realized invasion. Johnson reports occurrence, percentages of water bodies invaded and odds ratios; Kang codes site occurrence as 1/0, requiring at least one individual in at least one sample. These are comparable operationalizations of occurrence rather than fundamentally different success concepts.",
+      "test_applied": "If both found higher occurrence under disturbance, both would provide evidence that non-native species are more likely to be present in disturbed habitats, regardless of whether the result was expressed as an odds ratio, frequency or regression coefficient.",
+      "cited_fields": [
+        "johnson2008.O.invasion_success_variable",
+        "johnson2008.O.methods",
+        "johnson2008.E.effect_sizes",
+        "kang2007.O.invasion_success_variable",
+        "kang2007.O.methods"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "dimension": "invasion_success",
+      "studies": [
+        "johnson2008",
+        "kang2007"
+      ],
+      "kind": "meaning",
+      "description": "Johnson interprets occurrence as the combined result of introduction and establishment and additionally compares the number of invaders per water body. Kang focuses on establishment of one amphipod at sites considered potentially suitable because G. fasciatus occurs there. The latter is a conditional establishment claim, not an unrestricted claim about introductions or multiple invasions.",
+      "test_applied": "Higher occurrence driven by increased introductions or more species arriving at impoundments could support Johnson's hypothesis without demonstrating greater establishment of E. ischnus within suitable habitat. Conversely, a conditional establishment result would not establish greater multiple-invader occurrence.",
+      "cited_fields": [
+        "johnson2008.H.normalized",
+        "johnson2008.H.relation_note",
+        "johnson2008.O.invasion_success_variable",
+        "kang2007.H.normalized",
+        "kang2007.H.relation_note",
+        "kang2007.O.invasion_success_variable",
+        "kang2007.O.covariates"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "dimension": "invasion_success",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "meaning",
+      "description": "Johnson and Kang compare occurrence across locations. Haase estimates annual temporal changes in non-native richness and abundance, with trend estimates restricted to 898 of 1,299 sites where non-native species were detected. Even Johnson's supplementary count of invaders measures the number present, not its temporal slope.",
+      "test_applied": "A site can have high invasion prevalence but stable richness, or low prevalence across a region but rapidly increasing richness at occupied sites. Identical positive associations would therefore not establish the same outcome claim.",
+      "cited_fields": [
+        "johnson2008.O.invasion_success_variable",
+        "kang2007.O.invasion_success_variable",
+        "haase2023.O.invasion_success_variable",
+        "haase2023.O.methods",
+        "haase2023.E.uncertainty"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "dimension": "system_scale",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "meaning",
+      "description": "The ecological and taxonomic target populations differ. Johnson examines five aquatic invaders across natural lakes and impoundments; Kang examines one focal nonindigenous amphipod in Great Lakes coastal habitats, with other taxa serving as habitat or co-occurrence indicators; Haase examines a community subset comprising 61 non-native freshwater invertebrate species in streams and rivers. These restrictions matter for the scope of the biological proposition.",
+      "test_applied": "Concordant results would extend the evidence across different habitats and taxa, but an effect confined to one coastal amphipod would not directly establish an effect for a multispecies lake assemblage or riverine invertebrate communities. This is a scope difference, not merely a difference in sample size.",
+      "cited_fields": [
+        "johnson2008.C.ecosystem",
+        "johnson2008.C.taxa",
+        "kang2007.C.ecosystem",
+        "kang2007.C.taxa",
+        "kang2007.O.invasion_success_variable",
+        "haase2023.C.ecosystem",
+        "haase2023.C.taxa"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "dimension": "system_scale",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "measurement",
+      "description": "Geographic extent, spatial sampling units and sample sizes differ. Johnson surveys 1,080 water bodies in Wisconsin and Michigan's Upper Peninsula, with 189 in the multiple-invader comparison. Kang analyzes 97 Great Lakes coastal sites, with additional lake, habitat and microhabitat analyses. Haase compiles 1,816 time series across 22 European countries, with 898 sites contributing non-native trends.",
+      "test_applied": "If exposure and outcome meanings were held constant, differences in regional extent, number of observations and spatial resolution would change precision and generalizability rather than necessarily change the directional disturbance hypothesis.",
+      "cited_fields": [
+        "johnson2008.C.region",
+        "johnson2008.C.scale",
+        "kang2007.C.region",
+        "kang2007.C.scale",
+        "kang2007.O.methods",
+        "haase2023.C.region",
+        "haase2023.C.scale"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "dimension": "system_scale",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "measurement",
+      "description": "Kang sampled between June and September in 2002–2004. Haase's data span 1968–2020, with a mean time-series duration of 19.2 years. Johnson's sampling period is not reported in the record, precluding a verified comparison of its calendar coverage.",
+      "test_applied": "Different calendar periods and durations alone need not alter the ecological claim if the same outcome is measured. Haase's use of duration to define a temporal trend is a separate meaning difference, not simply longer sampling.",
+      "cited_fields": [
+        "johnson2008.C.time",
+        "kang2007.C.time",
+        "haase2023.C.time",
+        "haase2023.O.methods"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "dimension": "design",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "measurement",
+      "description": "All three analyses are observational, but sampling and data assembly differ. Johnson combines standardized distribution records with physicochemical and boating data; Kang uses stratified-random sampling across stress intensities and hydrogeomorphic types with replicated benthic samples; Haase selects available non-random time series subject to consistent sampling, taxonomic resolution, effort and a minimum of eight sampling years.",
+      "test_applied": "Under a common exposure and outcome definition, these different observational sampling strategies could investigate the same claim. They primarily affect representativeness, detection and uncertainty rather than changing the hypothesis by themselves.",
+      "cited_fields": [
+        "johnson2008.C.design",
+        "johnson2008.E.uncertainty",
+        "kang2007.C.design",
+        "haase2023.C.design",
+        "haase2023.E.uncertainty"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "dimension": "design",
+      "studies": [
+        "johnson2008",
+        "kang2007"
+      ],
+      "kind": "measurement",
+      "description": "Johnson uses chi-squared comparisons and species-specific multivariate logistic regression, with AIC-based model selection and cross-validation. Kang uses simple and multiple logistic regressions of occurrence on stressor scores, hierarchical spatial analyses, co-occurrence tests and Holm correction. Both use statistical comparisons of observed occurrences.",
+      "test_applied": "If applied to the same exposure, species and eligible sites, these approaches could evaluate the same disturbance–occurrence association. Model selection, multiplicity correction and validation would affect inferential sensitivity rather than the basic claim.",
+      "cited_fields": [
+        "johnson2008.O.methods",
+        "kang2007.O.methods",
+        "kang2007.E.uncertainty"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "dimension": "design",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "meaning",
+      "description": "The analyses condition on different ecological populations. Johnson compares surveyed water bodies and adjusts for colonization and establishment predictors; Kang restricts the disturbance regressions to sites occupied by G. fasciatus as an indicator of suitable habitat; Haase restricts non-native trend estimates to sites with recorded non-native species. These restrictions change which ecological outcome is being estimated.",
+      "test_applied": "An association across surveyed ecosystems, an association conditional on suitable habitat and an association conditional on prior detection need not agree even with identical statistical methods. A positive result in the last group cannot establish that more sites become invaded.",
+      "cited_fields": [
+        "johnson2008.O.covariates",
+        "johnson2008.O.methods",
+        "kang2007.O.invasion_success_variable",
+        "kang2007.O.covariates",
+        "haase2023.O.invasion_success_variable",
+        "haase2023.C.scale",
+        "haase2023.E.uncertainty"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "dimension": "design",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "meaning",
+      "description": "Johnson and Kang principally estimate spatial differences in occurrence, whereas Haase first estimates within-site year coefficients and then relates those coefficients to environmental drivers. The longitudinal design is used to estimate a different response, not merely to improve measurement of occurrence.",
+      "test_applied": "A positive spatial occupancy contrast and a positive association with temporal slopes can coexist or diverge independently. Agreement would not demonstrate that the probability of establishment and the rate of non-native community change respond identically.",
+      "cited_fields": [
+        "johnson2008.C.design",
+        "johnson2008.O.methods",
+        "kang2007.C.design",
+        "kang2007.O.methods",
+        "haase2023.C.design",
+        "haase2023.O.methods"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "dimension": "design",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "measurement",
+      "description": "Adjustment strategies reflect different available covariates and statistical frameworks. Johnson includes boat landings, connectivity and physicochemical variables; Kang uses stressor regressions and ecological strata, with separate dreissenid association analyses; Haase includes climate and river characteristics, study and country random effects, temporal autocorrelation and trend-estimation uncertainty.",
+      "test_applied": "Holding the target population and response fixed, adjustment for alternative explanatory variables and dependence structures can strengthen or weaken evidence about the same association. The choice of statistical framework alone does not redefine invasion success or disturbance.",
+      "cited_fields": [
+        "johnson2008.O.covariates",
+        "johnson2008.O.methods",
+        "kang2007.O.covariates",
+        "kang2007.O.methods",
+        "haase2023.O.covariates",
+        "haase2023.O.methods"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "dimension": "inference",
+      "studies": [
+        "johnson2008",
+        "kang2007"
+      ],
+      "kind": "meaning",
+      "description": "Johnson asks whether impoundments are 'more frequently invaded,' whereas Kang states that evidence of E. ischnus being 'limited to relatively disturbed locations' supports the disturbance hypothesis. Restriction to disturbed locations is a stronger proposition than a higher probability there, although Kang's regressions also address the weaker association.",
+      "test_applied": "A species occurring at both disturbed and undisturbed sites but more frequently at disturbed sites would satisfy Johnson's comparative criterion and the canonical direction without satisfying Kang's literal restriction criterion. Kang's reported absence of a consistent association also bears on the weaker prediction.",
+      "cited_fields": [
+        "johnson2008.H.stated",
+        "johnson2008.E.direction",
+        "kang2007.H.stated",
+        "kang2007.H.relation_note",
+        "kang2007.O.methods",
+        "kang2007.E.direction"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "dimension": "inference",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "meaning",
+      "description": "The reported verdicts concern different associations. Johnson finds significantly higher occurrence for all five invaders in impoundments, with adjusted significance for four. Kang finds no consistent association between E. ischnus occurrence and anthropogenic stress at G. fasciatus sites; this is lack of support, not evidence of a negative effect. Haase finds higher non-native richness trends with greater upstream urban coverage, not necessarily positive trends and not a reported general positive effect of all disturbance predictors.",
+      "test_applied": "Even if all three verdicts were positive, they would respectively confirm an impoundment–occurrence association, a conditional stress–establishment association and an urban-cover–richness-trend association. Their actual disagreement is therefore not a direct contradiction about one common effect.",
+      "cited_fields": [
+        "johnson2008.E.direction",
+        "johnson2008.E.summary",
+        "kang2007.E.direction",
+        "kang2007.E.summary",
+        "haase2023.E.direction",
+        "haase2023.E.summary",
+        "haase2023.E.uncertainty"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "dimension": "inference",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "meaning",
+      "description": "The proposed explanations differ from the tested associations. Johnson considers propagule pressure, young age, niche availability and disturbance-related reductions in resistance, and separately examines landscape invasion risk. Kang favors habitat suitability and facilitation by dreissenids over anthropogenic disturbance. Haase describes urban areas as invasion hubs, but its relevant tested association links urban coverage to richness trends. None of these observational associations independently identifies a common causal disturbance mechanism.",
+      "test_applied": "Matching positive associations would not establish the same causal pathway: greater introduction opportunities, reduced biotic resistance, habitat suitability, facilitation and changing community richness are distinct explanations or outcomes.",
+      "cited_fields": [
+        "johnson2008.H.relation_note",
+        "johnson2008.E.uncertainty",
+        "johnson2008.causal.causal_claims",
+        "kang2007.H.normalized",
+        "kang2007.E.summary",
+        "kang2007.causal.causal_claims",
+        "haase2023.E.direction",
+        "haase2023.causal.causal_claims"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "dimension": "inference",
+      "studies": [
+        "johnson2008",
+        "kang2007",
+        "haase2023"
+      ],
+      "kind": "measurement",
+      "description": "Evidence is quantified and qualified differently. Johnson reports species-specific unadjusted odds ratios of 2.4–7.8 and adjusted models, while acknowledging residual propagule-pressure differences and accessibility bias. Kang's Holm correction removes several nominally significant relationships, and smaller spatial samples have low detection power. Haase uses Bayesian credible intervals and acknowledges non-random site selection and unequal representation of impact levels. Comparable numerical effect sizes are not reported in the Kang and Haase E.effect_sizes fields.",
+      "test_applied": "If the underlying ecological claim were identical, different effect summaries, uncertainty procedures, statistical power and sampling biases could produce different verdicts without changing its meaning. These records do not permit a common quantitative effect-size comparison.",
+      "cited_fields": [
+        "johnson2008.E.effect_sizes",
+        "johnson2008.E.strength",
+        "johnson2008.E.uncertainty",
+        "kang2007.E.effect_sizes",
+        "kang2007.E.strength",
+        "kang2007.E.uncertainty",
+        "haase2023.O.methods",
+        "haase2023.E.effect_sizes",
+        "haase2023.E.strength",
+        "haase2023.E.uncertainty"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "synthesis": "The differing verdicts primarily reflect differences in meaning and hypothesis scope, although measurement and statistical sensitivity also matter. Johnson and Kang share a meaningful occurrence-based comparison, but Johnson's positive impoundment association and Kang's absence of a consistent anthropogenic-stress association concern different disturbance regimes, taxa and habitat conditions. Haase's supporting result is less directly comparable because it concerns higher temporal trends in non-native richness at sites with recorded non-native species, not a greater probability of invasion. Differences in sampling, adjustment, statistical power and uncertainty assessment could contribute to the contrasting evidence, but they do not eliminate these conceptual distinctions. Taken together, the records provide context-specific evidence rather than a consistent confirmation or rejection of the canonical hypothesis."
+}

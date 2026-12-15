@@ -1,0 +1,894 @@
+{
+  "terms": [
+    {
+      "term_id": "johnson2008:O.disturbance_variable:0",
+      "short_label": "Impoundment status",
+      "concept": "disturbance",
+      "reason": "Impoundment represents human alteration of water bodies."
+    },
+    {
+      "term_id": "johnson2008:O.invasion_success_variable:0",
+      "short_label": "Invader presence and counts",
+      "concept": "invasion_success",
+      "reason": "Measures non-native species occurrence and number."
+    },
+    {
+      "term_id": "johnson2008:O.covariates:0",
+      "short_label": "Boat landings",
+      "concept": "propagule_pressure",
+      "reason": "Explicitly used as a proxy for invader introduction pressure."
+    },
+    {
+      "term_id": "johnson2008:O.covariates:1",
+      "short_label": "Surface area",
+      "concept": "habitat_suitability",
+      "reason": "A physical habitat characteristic that may affect suitability."
+    },
+    {
+      "term_id": "johnson2008:O.covariates:2",
+      "short_label": "Upstream watershed area",
+      "concept": "other",
+      "reason": "A watershed-size measure, not itself a defined disturbance or suitability measure."
+    },
+    {
+      "term_id": "johnson2008:O.covariates:3",
+      "short_label": "Maximum depth",
+      "concept": "habitat_suitability",
+      "reason": "A physical habitat characteristic relevant to environmental suitability."
+    },
+    {
+      "term_id": "johnson2008:O.covariates:4",
+      "short_label": "Summer water clarity",
+      "concept": "habitat_suitability",
+      "reason": "A water condition that characterizes the habitat."
+    },
+    {
+      "term_id": "johnson2008:O.covariates:5",
+      "short_label": "Specific conductance",
+      "concept": "habitat_suitability",
+      "reason": "A physicochemical characteristic of the habitat."
+    },
+    {
+      "term_id": "johnson2008:O.covariates:6",
+      "short_label": "Hydrologic connectivity",
+      "concept": "propagule_pressure",
+      "reason": "Connectivity provides dispersal and colonization opportunities."
+    },
+    {
+      "term_id": "johnson2008:O.covariates:7",
+      "short_label": "Human accessibility",
+      "concept": "propagule_pressure",
+      "reason": "Boat access provides an opportunity for introductions."
+    },
+    {
+      "term_id": "johnson2008:O.covariates:8",
+      "short_label": "Distance to Great Lakes",
+      "concept": "propagule_pressure",
+      "reason": "Distance to source populations represents introduction opportunity."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:0",
+      "short_label": "Impoundment versus natural lake",
+      "concept": "disturbance",
+      "reason": "Impoundment status represents ecosystem alteration."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:0",
+      "short_label": "Invasion likelihood",
+      "concept": "invasion_success",
+      "reason": "Measures likelihood of non-native species occurrence."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:1",
+      "short_label": "Impoundment versus natural lake",
+      "concept": "disturbance",
+      "reason": "Impoundment status represents ecosystem alteration."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:1",
+      "short_label": "Multiple invaders",
+      "concept": "invasion_success",
+      "reason": "Measures the number of non-native invaders present."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:2",
+      "short_label": "Impoundment status",
+      "concept": "disturbance",
+      "reason": "Represents human alteration of water bodies."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:2",
+      "short_label": "Occurrence of four invaders",
+      "concept": "invasion_success",
+      "reason": "Measures non-native species occurrence."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:3",
+      "short_label": "Boat landings and proximity",
+      "concept": "propagule_pressure",
+      "reason": "These represent introduction effort and access to source populations."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:3",
+      "short_label": "Occurrence of four invaders",
+      "concept": "invasion_success",
+      "reason": "Measures non-native species occurrence."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:4",
+      "short_label": "Upstream water connections",
+      "concept": "propagule_pressure",
+      "reason": "Connections provide colonization and dispersal opportunities."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:4",
+      "short_label": "Colonization opportunities",
+      "concept": "propagule_pressure",
+      "reason": "Describes opportunities for dispersal and establishment via movement."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:5",
+      "short_label": "Impoundment characteristics",
+      "concept": "disturbance",
+      "reason": "Young age, niche availability, and disturbance are described as features of impoundments; the claim emphasizes their disturbance regime."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:5",
+      "short_label": "Non-indigenous species occurrence",
+      "concept": "invasion_success",
+      "reason": "Measures occurrence of non-native species."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:6",
+      "short_label": "Newly assembled native communities",
+      "concept": "native_biodiversity",
+      "reason": "Refers to the composition of the resident native community."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:6",
+      "short_label": "Biotic resistance",
+      "concept": "biotic_resistance",
+      "reason": "Names the resident community's resistance to invasion."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:7",
+      "short_label": "Lower biotic resistance",
+      "concept": "biotic_resistance",
+      "reason": "Describes reduced resistance of the resident community."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:7",
+      "short_label": "Invasion vulnerability",
+      "concept": "invasion_success",
+      "reason": "Describes susceptibility to successful invasion."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:8",
+      "short_label": "Water and nutrient fluctuations",
+      "concept": "disturbance",
+      "reason": "Water-level changes, stocking, and nutrient shifts are ecosystem alterations."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:8",
+      "short_label": "Invasibility",
+      "concept": "invasion_success",
+      "reason": "Describes the likelihood of invasion success."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:9",
+      "short_label": "Prior adaptation to impoundments",
+      "concept": "habitat_suitability",
+      "reason": "Adaptation to impoundment conditions affects suitability for the invader."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:9",
+      "short_label": "Invasion success",
+      "concept": "invasion_success",
+      "reason": "Explicitly describes non-native species success."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:10",
+      "short_label": "Landscape impoundments",
+      "concept": "disturbance",
+      "reason": "Impoundments are human alterations of the landscape."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:10",
+      "short_label": "Distance to invaded neighbor",
+      "concept": "propagule_pressure",
+      "reason": "Proximity to an invaded lake represents dispersal opportunity."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:11",
+      "short_label": "Landscape impoundments",
+      "concept": "disturbance",
+      "reason": "Impoundments are human alterations of the landscape."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:11",
+      "short_label": "Vulnerable natural lakes",
+      "concept": "invasion_success",
+      "reason": "Describes natural lakes at risk of non-native invasion."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:12",
+      "short_label": "Impoundments and inter-lake distance",
+      "concept": "disturbance",
+      "reason": "Impoundments alter landscape configuration and inter-lake distances."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:12",
+      "short_label": "Natural lake invasion risk",
+      "concept": "invasion_success",
+      "reason": "Describes the risk of non-native invasion."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:13",
+      "short_label": "Invaded water-body saturation",
+      "concept": "propagule_pressure",
+      "reason": "A landscape with more invaded water bodies offers greater dispersal opportunity."
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:13",
+      "short_label": "Impoundment facilitation",
+      "concept": "biotic_interaction",
+      "reason": "Describes a facilitative role in invasion."
+    },
+    {
+      "term_id": "kang2007:O.disturbance_variable:0",
+      "short_label": "Anthropogenic stressor gradients",
+      "concept": "disturbance",
+      "reason": "Nutrient loading, agriculture, human population, and pollution measure human-caused ecosystem alteration."
+    },
+    {
+      "term_id": "kang2007:O.invasion_success_variable:0",
+      "short_label": "E. ischnus presence",
+      "concept": "invasion_success",
+      "reason": "Measures occurrence of a non-native amphipod."
+    },
+    {
+      "term_id": "kang2007:O.covariates:0",
+      "short_label": "G. fasciatus presence",
+      "concept": "habitat_suitability",
+      "reason": "Used as an indicator of potentially suitable habitat."
+    },
+    {
+      "term_id": "kang2007:O.covariates:1",
+      "short_label": "Dreissenid mussel presence",
+      "concept": "biotic_interaction",
+      "reason": "Used as a co-occurrence variable in association analyses."
+    },
+    {
+      "term_id": "kang2007:O.covariates:2",
+      "short_label": "Hydrogeomorphic type",
+      "concept": "habitat_suitability",
+      "reason": "Represents physical habitat type used to stratify analyses."
+    },
+    {
+      "term_id": "kang2007:causal_claims.cause:0",
+      "short_label": "Anthropogenic disturbance gradients",
+      "concept": "disturbance",
+      "reason": "Describes human-caused ecosystem stress."
+    },
+    {
+      "term_id": "kang2007:causal_claims.effect:0",
+      "short_label": "E. ischnus distribution",
+      "concept": "invasion_success",
+      "reason": "Describes the distribution of a non-native species."
+    },
+    {
+      "term_id": "kang2007:causal_claims.cause:1",
+      "short_label": "Environmental suitability",
+      "concept": "habitat_suitability",
+      "reason": "Explicitly concerns environmental conditions suitable for the invader."
+    },
+    {
+      "term_id": "kang2007:causal_claims.effect:1",
+      "short_label": "E. ischnus establishment",
+      "concept": "invasion_success",
+      "reason": "Describes establishment of a non-native species."
+    },
+    {
+      "term_id": "kang2007:causal_claims.cause:2",
+      "short_label": "Dreissenid facilitation",
+      "concept": "biotic_interaction",
+      "reason": "Describes facilitation by another species."
+    },
+    {
+      "term_id": "kang2007:causal_claims.effect:2",
+      "short_label": "Establishment and distribution",
+      "concept": "invasion_success",
+      "reason": "Describes non-native species establishment and distribution."
+    },
+    {
+      "term_id": "haase2023:O.disturbance_variable:0",
+      "short_label": "Urban land, cropland, and dams",
+      "concept": "disturbance",
+      "reason": "Land conversion and dam impacts measure human-caused ecosystem alteration."
+    },
+    {
+      "term_id": "haase2023:O.invasion_success_variable:0",
+      "short_label": "Non-native richness and abundance trends",
+      "concept": "invasion_success",
+      "reason": "Measures temporal trends in non-native species richness and abundance."
+    },
+    {
+      "term_id": "haase2023:O.covariates:0",
+      "short_label": "Annual maximum temperature",
+      "concept": "habitat_suitability",
+      "reason": "Temperature is an abiotic condition affecting habitat suitability."
+    },
+    {
+      "term_id": "haase2023:O.covariates:1",
+      "short_label": "Annual precipitation",
+      "concept": "habitat_suitability",
+      "reason": "Precipitation is an abiotic condition affecting habitat suitability."
+    },
+    {
+      "term_id": "haase2023:O.covariates:2",
+      "short_label": "Strahler stream order",
+      "concept": "habitat_suitability",
+      "reason": "Stream order characterizes the physical habitat."
+    },
+    {
+      "term_id": "haase2023:O.covariates:3",
+      "short_label": "Flow accumulation",
+      "concept": "habitat_suitability",
+      "reason": "Flow accumulation characterizes hydrologic habitat conditions."
+    },
+    {
+      "term_id": "haase2023:O.covariates:4",
+      "short_label": "Elevation",
+      "concept": "habitat_suitability",
+      "reason": "Elevation is an abiotic characteristic of the habitat."
+    },
+    {
+      "term_id": "haase2023:O.covariates:5",
+      "short_label": "Slope",
+      "concept": "habitat_suitability",
+      "reason": "Slope is an abiotic characteristic of the habitat."
+    },
+    {
+      "term_id": "haase2023:O.covariates:6",
+      "short_label": "Study and country identity",
+      "concept": "other",
+      "reason": "Random-effects controls for study and country are not one of the ecological concepts."
+    },
+    {
+      "term_id": "haase2023:O.covariates:7",
+      "short_label": "Sampling day of year",
+      "concept": "other",
+      "reason": "A sampling-timing adjustment, not an ecological concept in the list."
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:0",
+      "short_label": "Upstream urban areas",
+      "concept": "disturbance",
+      "reason": "Urban land use is a human-caused ecosystem alteration."
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:0",
+      "short_label": "Non-native richness trends",
+      "concept": "invasion_success",
+      "reason": "Measures temporal trends in non-native species richness."
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:1",
+      "short_label": "Annual maximum temperature",
+      "concept": "habitat_suitability",
+      "reason": "Temperature is an abiotic condition affecting habitat suitability."
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:1",
+      "short_label": "Non-native richness trends",
+      "concept": "invasion_success",
+      "reason": "Measures temporal trends in non-native species richness."
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:2",
+      "short_label": "Elevation",
+      "concept": "habitat_suitability",
+      "reason": "Elevation is an abiotic characteristic of the habitat."
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:2",
+      "short_label": "Non-native richness trends",
+      "concept": "invasion_success",
+      "reason": "Measures temporal trends in non-native species richness."
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:3",
+      "short_label": "Flow accumulation",
+      "concept": "habitat_suitability",
+      "reason": "Characterizes hydrologic habitat conditions."
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:3",
+      "short_label": "Non-native richness trends",
+      "concept": "invasion_success",
+      "reason": "Measures temporal trends in non-native species richness."
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:4",
+      "short_label": "Strahler stream order",
+      "concept": "habitat_suitability",
+      "reason": "Characterizes the physical stream habitat."
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:4",
+      "short_label": "Non-native richness trends",
+      "concept": "invasion_success",
+      "reason": "Measures temporal trends in non-native species richness."
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:5",
+      "short_label": "Slope",
+      "concept": "habitat_suitability",
+      "reason": "Slope is an abiotic characteristic of the habitat."
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:5",
+      "short_label": "Non-native abundance trends",
+      "concept": "invasion_success",
+      "reason": "Measures temporal trends in non-native abundance."
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:6",
+      "short_label": "Flow accumulation",
+      "concept": "habitat_suitability",
+      "reason": "Characterizes hydrologic habitat conditions."
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:6",
+      "short_label": "Non-native abundance trends",
+      "concept": "invasion_success",
+      "reason": "Measures temporal trends in non-native abundance."
+    }
+  ],
+  "source_terms": [
+    {
+      "term_id": "johnson2008:O.disturbance_variable:0",
+      "doc_id": "johnson2008",
+      "field": "O.disturbance_variable",
+      "text": "Impoundment status (natural lake versus impoundment), a categorical predictor for water bodies across Wisconsin and the upper peninsula of Michigan. The physicochemical database comprised 5281 water bodies (4200 lakes and 1081 impoundments)."
+    },
+    {
+      "term_id": "johnson2008:O.invasion_success_variable:0",
+      "doc_id": "johnson2008",
+      "field": "O.invasion_success_variable",
+      "text": "Species-specific presence/absence and percentage of surveyed water bodies invaded by Eurasian watermilfoil, zebra mussels, rusty crayfish, spiny water fleas and rainbow smelt across 1080 surveyed water bodies. Number of invaders per water body was also compared among 189 water bodies surveyed for zebra mussels, Eurasian watermilfoil and rusty crayfish."
+    },
+    {
+      "term_id": "johnson2008:O.covariates:0",
+      "doc_id": "johnson2008",
+      "field": "O.covariates",
+      "text": "Number of boat landings per water body (proxy for invader propagule pressure)"
+    },
+    {
+      "term_id": "johnson2008:O.covariates:1",
+      "doc_id": "johnson2008",
+      "field": "O.covariates",
+      "text": "Surface area (km2)"
+    },
+    {
+      "term_id": "johnson2008:O.covariates:2",
+      "doc_id": "johnson2008",
+      "field": "O.covariates",
+      "text": "Upstream watershed area (km2)"
+    },
+    {
+      "term_id": "johnson2008:O.covariates:3",
+      "doc_id": "johnson2008",
+      "field": "O.covariates",
+      "text": "Maximum depth (m)"
+    },
+    {
+      "term_id": "johnson2008:O.covariates:4",
+      "doc_id": "johnson2008",
+      "field": "O.covariates",
+      "text": "Mean summer water clarity (Secchi depth in m)"
+    },
+    {
+      "term_id": "johnson2008:O.covariates:5",
+      "doc_id": "johnson2008",
+      "field": "O.covariates",
+      "text": "Specific conductance"
+    },
+    {
+      "term_id": "johnson2008:O.covariates:6",
+      "doc_id": "johnson2008",
+      "field": "O.covariates",
+      "text": "Hydrologic connectivity (seepage versus drainage)"
+    },
+    {
+      "term_id": "johnson2008:O.covariates:7",
+      "doc_id": "johnson2008",
+      "field": "O.covariates",
+      "text": "Human accessibility (presence of a boat landing or navigable waterway)"
+    },
+    {
+      "term_id": "johnson2008:O.covariates:8",
+      "doc_id": "johnson2008",
+      "field": "O.covariates",
+      "text": "Straight-line distance to the nearest Great Lake (invader source population)"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:0",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Impoundment status versus natural lake status"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:0",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Invasion likelihood for each of the five invaders"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:1",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Impoundment status versus natural lake status"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:1",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Likelihood of supporting multiple invaders"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:2",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Impoundment status in multivariate models"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:2",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Occurrence of four out of five invaders"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:3",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Number of boat landings and/or proximity to the nearest Great Lake"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:3",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Occurrence of spiny water fleas, Eurasian watermilfoil, rainbow smelt, and zebra mussels"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:4",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Upstream lake or river connections associated with watershed area"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:4",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Colonization opportunities for zebra mussels and rusty crayfish"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:5",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Young age, increased niche availability, and high disturbance regime of impoundments"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:5",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Occurrence of non-indigenous species"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:6",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Newly assembled native communities in impoundments"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:6",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Biotic resistance"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:7",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Lower biotic resistance"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:7",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Vulnerability to species invasions"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:8",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Fluctuations in water levels, temperature, fish stocking, and nutrient content"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:8",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Invasibility"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:9",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Prior adaptation of invasive species to impoundments"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:9",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Invasion success in North American impoundments"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:10",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Presence of impoundments on the landscape"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:10",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Mean distance between an uninvaded lake and its nearest zebra mussel-invaded neighbor"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:11",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Presence of impoundments on the landscape"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:11",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Number of natural lakes highly vulnerable to zebra mussel and Eurasian watermilfoil invasion"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:12",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Impoundments decreasing inter-lake distance and increasing the number of invaded water bodies"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:12",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Risk of invasion into natural lakes"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.cause:13",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.cause",
+      "text": "Landscape saturation with invaded water bodies"
+    },
+    {
+      "term_id": "johnson2008:causal_claims.effect:13",
+      "doc_id": "johnson2008",
+      "field": "causal_claims.effect",
+      "text": "Facilitative role of impoundments in invasion"
+    },
+    {
+      "term_id": "kang2007:O.disturbance_variable:0",
+      "doc_id": "kang2007",
+      "field": "O.disturbance_variable",
+      "text": "Principal component scores derived from geospatially referenced measurements of 207 stressor variables per drainage basin. Five stressor gradients represented overall nutrient input, nitrogen and phosphorus load transported from the adjacent coastal watershed, agricultural land area, human population density, and overall pollution loading. A sixth variable, Relmax, was the highest stressor principal component score at each site. Stratified-random sampling covered the full range of stress intensities."
+    },
+    {
+      "term_id": "kang2007:O.invasion_success_variable:0",
+      "doc_id": "kang2007",
+      "field": "O.invasion_success_variable",
+      "text": "Site-level presence/absence (coded 1/0) of the nonindigenous amphipod Echinogammarus ischnus. Presence required one or more individuals in at least one sample. Disturbance regressions were restricted to sites where Gammarus fasciatus was also collected."
+    },
+    {
+      "term_id": "kang2007:O.covariates:0",
+      "doc_id": "kang2007",
+      "field": "O.covariates",
+      "text": "Gammarus fasciatus presence as an indicator of potentially suitable habitat and a site-selection control for disturbance regressions."
+    },
+    {
+      "term_id": "kang2007:O.covariates:1",
+      "doc_id": "kang2007",
+      "field": "O.covariates",
+      "text": "Dreissenid mussel presence/absence as a co-occurrence variable in separate association analyses."
+    },
+    {
+      "term_id": "kang2007:O.covariates:2",
+      "doc_id": "kang2007",
+      "field": "O.covariates",
+      "text": "Lake and coastal hydrogeomorphic type as analytical strata."
+    },
+    {
+      "term_id": "kang2007:causal_claims.cause:0",
+      "doc_id": "kang2007",
+      "field": "causal_claims.cause",
+      "text": "Anthropogenic disturbance gradients"
+    },
+    {
+      "term_id": "kang2007:causal_claims.effect:0",
+      "doc_id": "kang2007",
+      "field": "causal_claims.effect",
+      "text": "E. ischnus distribution"
+    },
+    {
+      "term_id": "kang2007:causal_claims.cause:1",
+      "doc_id": "kang2007",
+      "field": "causal_claims.cause",
+      "text": "Environmental suitability"
+    },
+    {
+      "term_id": "kang2007:causal_claims.effect:1",
+      "doc_id": "kang2007",
+      "field": "causal_claims.effect",
+      "text": "E. ischnus establishment"
+    },
+    {
+      "term_id": "kang2007:causal_claims.cause:2",
+      "doc_id": "kang2007",
+      "field": "causal_claims.cause",
+      "text": "Biotic facilitation by dreissenid mussels"
+    },
+    {
+      "term_id": "kang2007:causal_claims.effect:2",
+      "doc_id": "kang2007",
+      "field": "causal_claims.effect",
+      "text": "E. ischnus establishment and distribution"
+    },
+    {
+      "term_id": "haase2023:O.disturbance_variable:0",
+      "doc_id": "haase2023",
+      "field": "O.disturbance_variable",
+      "text": "Percentage of the entire upstream catchment covered by urban land and cropland, averaged across sampled years at each site (ESA CCI Land Cover time series, 1992 to 2018), and dam impact score, with higher impacts indicating connection to more dams and/or greater proximity to dams."
+    },
+    {
+      "term_id": "haase2023:O.invasion_success_variable:0",
+      "doc_id": "haase2023",
+      "field": "O.invasion_success_variable",
+      "text": "Site-level temporal trends in non-native freshwater invertebrate species richness and abundance (percentage change per year), restricted to the 898 of 1,299 sites at which non-native species were detected."
+    },
+    {
+      "term_id": "haase2023:O.covariates:0",
+      "doc_id": "haase2023",
+      "field": "O.covariates",
+      "text": "Mean and temporal trend of annual maximum temperature"
+    },
+    {
+      "term_id": "haase2023:O.covariates:1",
+      "doc_id": "haase2023",
+      "field": "O.covariates",
+      "text": "Mean and temporal trend of annual precipitation"
+    },
+    {
+      "term_id": "haase2023:O.covariates:2",
+      "doc_id": "haase2023",
+      "field": "O.covariates",
+      "text": "Strahler stream order"
+    },
+    {
+      "term_id": "haase2023:O.covariates:3",
+      "doc_id": "haase2023",
+      "field": "O.covariates",
+      "text": "Flow accumulation"
+    },
+    {
+      "term_id": "haase2023:O.covariates:4",
+      "doc_id": "haase2023",
+      "field": "O.covariates",
+      "text": "Elevation"
+    },
+    {
+      "term_id": "haase2023:O.covariates:5",
+      "doc_id": "haase2023",
+      "field": "O.covariates",
+      "text": "Slope"
+    },
+    {
+      "term_id": "haase2023:O.covariates:6",
+      "doc_id": "haase2023",
+      "field": "O.covariates",
+      "text": "Study identity and country (random effects)"
+    },
+    {
+      "term_id": "haase2023:O.covariates:7",
+      "doc_id": "haase2023",
+      "field": "O.covariates",
+      "text": "Day of year when variation in sampling dates at a site was >30 days (site-level trend models)"
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:0",
+      "doc_id": "haase2023",
+      "field": "causal_claims.cause",
+      "text": "Greater percentage of upstream urban areas"
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:0",
+      "doc_id": "haase2023",
+      "field": "causal_claims.effect",
+      "text": "Long-term trends in non-native species richness"
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:1",
+      "doc_id": "haase2023",
+      "field": "causal_claims.cause",
+      "text": "Mean annual maximum temperature"
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:1",
+      "doc_id": "haase2023",
+      "field": "causal_claims.effect",
+      "text": "Temporal trends in non-native species richness"
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:2",
+      "doc_id": "haase2023",
+      "field": "causal_claims.cause",
+      "text": "Elevation"
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:2",
+      "doc_id": "haase2023",
+      "field": "causal_claims.effect",
+      "text": "Temporal trends in non-native species richness"
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:3",
+      "doc_id": "haase2023",
+      "field": "causal_claims.cause",
+      "text": "Flow accumulation"
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:3",
+      "doc_id": "haase2023",
+      "field": "causal_claims.effect",
+      "text": "Temporal trends in non-native species richness"
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:4",
+      "doc_id": "haase2023",
+      "field": "causal_claims.cause",
+      "text": "Strahler stream order"
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:4",
+      "doc_id": "haase2023",
+      "field": "causal_claims.effect",
+      "text": "Temporal trends in non-native species richness"
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:5",
+      "doc_id": "haase2023",
+      "field": "causal_claims.cause",
+      "text": "Slope"
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:5",
+      "doc_id": "haase2023",
+      "field": "causal_claims.effect",
+      "text": "Temporal trends in non-native abundance"
+    },
+    {
+      "term_id": "haase2023:causal_claims.cause:6",
+      "doc_id": "haase2023",
+      "field": "causal_claims.cause",
+      "text": "Flow accumulation"
+    },
+    {
+      "term_id": "haase2023:causal_claims.effect:6",
+      "doc_id": "haase2023",
+      "field": "causal_claims.effect",
+      "text": "Temporal trends in non-native abundance"
+    }
+  ]
+}

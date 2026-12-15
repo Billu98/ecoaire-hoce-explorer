@@ -1,0 +1,2479 @@
+{
+  "doc_id": "haase2023",
+  "groups": {
+    "H": {
+      "fields": {
+        "stated": {
+          "value": null,
+          "status": "not_reported",
+          "confidence": 0.96,
+          "note": "The paper states research questions about environmental drivers of freshwater biodiversity change and a hypothesis about biodiversity recovery, but does not explicitly formulate a hypothesis or research question linking disturbance to non-native invasion success.",
+          "provenance": [],
+          "support": null,
+          "judge": {
+            "faithfulness": 1,
+            "relevance": 1,
+            "completeness": 1,
+            "precision": 5,
+            "calibration": 1,
+            "pass": false,
+            "issues": [
+              "No evidence passages were supplied. An empty citation does not establish that the paper lacks its own formulation of the hypothesis or prediction."
+            ]
+          },
+          "flags": [
+            "not_reported",
+            "judge_fail",
+            "gold_disagreement"
+          ],
+          "gold": {
+            "value": "We therefore examined whether changes in abundance and richness were driven by these taxa.",
+            "agreement": "different",
+            "reason": "The reference explicitly states that the authors examined whether changes in abundance and richness were driven by the taxa; the candidate is null and omits this hypothesis."
+          }
+        },
+        "normalized": {
+          "value": null,
+          "status": "not_reported",
+          "confidence": 0.96,
+          "note": "No corresponding disturbance–invasion hypothesis is stated. The positive effect of upstream urban areas on non-native richness trends is a finding, not a stated prediction.",
+          "provenance": [],
+          "support": null,
+          "judge": {
+            "faithfulness": 1,
+            "relevance": 1,
+            "completeness": 1,
+            "precision": 5,
+            "calibration": 1,
+            "pass": false,
+            "issues": [
+              "No evidence passages are provided. An empty citation does not establish that the paper lacks a hypothesis that can be restated in the requested form."
+            ]
+          },
+          "flags": [
+            "not_reported",
+            "judge_fail",
+            "gold_disagreement"
+          ],
+          "gold": {
+            "value": "Long-term trends in non-native invertebrate richness are higher downstream of more human-modified catchments (urban cover, cropland, dams).",
+            "agreement": "different",
+            "reason": "The candidate is null and does not state the hypothesis provided in the reference."
+          }
+        },
+        "relation_note": {
+          "value": null,
+          "status": "not_reported",
+          "confidence": 0.95,
+          "note": "Without a stated disturbance–invasion hypothesis, differences from the canonical hypothesis cannot be established from the paper's predictions or research questions.",
+          "provenance": [],
+          "support": null,
+          "judge": {
+            "faithfulness": 1,
+            "relevance": 1,
+            "completeness": 1,
+            "precision": 5,
+            "calibration": 1,
+            "pass": false,
+            "issues": [
+              "No evidence passages were provided. An empty citation set does not establish that the paper failed to report how its hypothesis differs from the canonical statement."
+            ]
+          },
+          "flags": [
+            "not_reported",
+            "judge_fail",
+            "gold_disagreement"
+          ],
+          "gold": {
+            "value": "The disturbance hypothesis is never named. Invasion is a sub-question inside a biodiversity-recovery study; disturbance becomes continuous catchment pressures and invasion success becomes a temporal trend.",
+            "agreement": "different",
+            "reason": "The reference describes how the hypothesis differs from the canonical statement, while the candidate reports no value."
+          }
+        }
+      }
+    },
+    "O": {
+      "fields": {
+        "disturbance_variable": {
+          "value": "Percentage of the entire upstream catchment covered by urban land and cropland, averaged across sampled years at each site (ESA CCI Land Cover time series, 1992 to 2018), and dam impact score, with higher impacts indicating connection to more dams and/or greater proximity to dams.",
+          "status": "reported",
+          "confidence": 0.98,
+          "note": "Disturbance was represented by continuous environmental predictors rather than disturbed versus undisturbed site categories. The supplied chunks do not specify the dam score formula or data source.",
+          "provenance": [
+            {
+              "quote": "We calculated the proportion of land cover categories in each sub-\ncatchment using the ESA CCI Land Cover time series81 for each year from \n1992 to 2018.",
+              "chunk_id": "haase2023:c0052",
+              "block_id": "haase2023:p9:b008",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Stream characteristics and environmental predictors",
+              "label": null,
+              "bbox": [
+                306.15,
+                134.96249999999998,
+                561.9749999999999,
+                229.27500000000003
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "We computed the entire \nupstream catchment for each point occurrence using the r.water.out-\nlet module and calculated the percentage cover of each land cover \ncategory within this area. The areas of cropland and urban land were \ncalculated as the percentage of the upstream area averaged across the \nsampled years at each site.",
+              "chunk_id": "haase2023:c0052",
+              "block_id": "haase2023:p9:b008",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Stream characteristics and environmental predictors",
+              "label": null,
+              "bbox": [
+                306.15,
+                134.96249999999998,
+                561.9749999999999,
+                229.27500000000003
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "We assessed responses of \nbiodiversity metrics to climate (both the mean and the trend over \nthe time series’ durations) and upstream land cover (as the annual \nmean cover value during the sampling period), dam impact score and \nsubcatchment characteristics (Supplementary Table 5).",
+              "chunk_id": "haase2023:c0061",
+              "block_id": "haase2023:p10:b009",
+              "page_pdf": 10,
+              "page_journal": null,
+              "page_label": "PDF p.10",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.15,
+                339.52500000000003,
+                561.9749999999999,
+                486.7125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "High dam impacts (that is, those in systems connected to more dams \nand/or closer to dams) had negative effects on long-term trends in \ntaxon richness, abundance, functional richness and functional redun-\ndancy (Fig. 4).",
+              "chunk_id": "haase2023:c0019",
+              "block_id": "haase2023:p3:b010",
+              "page_pdf": 3,
+              "page_journal": 584,
+              "page_label": "584",
+              "section": "Environmental drivers of biodiversity change",
+              "label": null,
+              "bbox": [
+                306.1125,
+                468.26250000000005,
+                561.9749999999999,
+                745.3125000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes state that urban land and cropland were measured as percentages of each site's entire upstream catchment and averaged across its sampled years, using the 1992–2018 ESA CCI Land Cover time series. They also identify the dam impact score and explain that higher impacts indicate connection to more dams, greater proximity to dams, or both."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The dam impact score's data source, spatial extent, and scale are not reported in the extraction or established by the cited passages."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": "Percentage of upstream catchment under urban land and cropland; dam impact score; climate trends",
+            "agreement": "partial",
+            "reason": "The candidate includes the urban and cropland percentages and dam impact score, but omits the reference’s climate trends."
+          }
+        },
+        "invasion_success_variable": {
+          "value": "Site-level temporal trends in non-native freshwater invertebrate species richness and abundance (percentage change per year), restricted to the 898 of 1,299 sites at which non-native species were detected.",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "The responses measure changes in richness and abundance conditional on detection, rather than the probability of non-native species occurrence.",
+          "provenance": [
+            {
+              "quote": "We calculated taxonomic and functional diversity metrics representing \nfreshwater invertebrate communities across sites and over time. We \nalso examined different community subsets: native and non-native \nspecies, and insects and EPT taxa",
+              "chunk_id": "haase2023:c0044",
+              "block_id": "haase2023:p8:b007",
+              "page_pdf": 8,
+              "page_journal": null,
+              "page_label": "PDF p.8",
+              "section": "Community metrics",
+              "label": null,
+              "bbox": [
+                38.8875,
+                554.1375,
+                296.25000000000006,
+                616.3875
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "community subset (taxon richness and abundance of native species, \nnon-native species, EPT taxa and insects only) metric were assessed us-\ning a two-step approach.",
+              "chunk_id": "haase2023:c0053",
+              "block_id": "haase2023:p9:b011",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.1125,
+                274.6875,
+                561.9749999999999,
+                390.71250000000003
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Trend estimates \nfor non-native species (a, e) are restricted to the 898 (of 1,299) sites at which \nnon-native species were detected.",
+              "chunk_id": "haase2023:c0088",
+              "block_id": "haase2023:p17:b001",
+              "page_pdf": 17,
+              "page_journal": null,
+              "page_label": "PDF p.17",
+              "section": "b, Rarefied taxon richness",
+              "label": null,
+              "bbox": [
+                38.925,
+                48.900000000000006,
+                561.6,
+                444.63750000000005
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "For sites at which non-native \nspecies were detected (898 out of 1,299 sites), non-native species rich-\nness (+3.97% per year, 0.99 probability) and abundance (+3.9% per year, \n0.95 probability) increased sharply (Extended Data Fig. 1).",
+              "chunk_id": "haase2023:c0010",
+              "block_id": "haase2023:p2:b008",
+              "page_pdf": 2,
+              "page_journal": 583,
+              "page_label": "583",
+              "section": "communities",
+              "label": null,
+              "bbox": [
+                306.15,
+                392.9625000000001,
+                561.9749999999999,
+                530.2875
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The claim that a separate temporal trend was estimated for each site."
+            ],
+            "reason": "The quotes support annual percentage trends in non-native freshwater invertebrate richness and abundance, restricted to the 898 of 1,299 sites where non-native species were detected. They report trends for that subset but do not establish that trends were estimated separately for each site."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": "Site-level temporal trend (% per year) in non-native species richness and abundance",
+            "agreement": "partial",
+            "reason": "The candidate matches the site-level temporal trends in non-native species richness and abundance, expressed as percentage change per year, but adds a restriction to the 898 sites where non-native species were detected. That scope limitation is not stated in the reference."
+          }
+        },
+        "covariates": {
+          "value": [
+            "Mean and temporal trend of annual maximum temperature",
+            "Mean and temporal trend of annual precipitation",
+            "Strahler stream order",
+            "Flow accumulation",
+            "Elevation",
+            "Slope",
+            "Study identity and country (random effects)",
+            "Day of year when variation in sampling dates at a site was >30 days (site-level trend models)"
+          ],
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Climate and stream characteristics were included alongside land cover and dam impacts in the environmental predictor model. Day of year was a conditional control in the preceding site-level trend analysis.",
+          "provenance": [
+            {
+              "quote": "Estimated effects \nof the mean (tmax mean) and trend (tmax sl. [slope]) of annual maximum \ntemperature, mean (ppt mean) and trend (ppt sl. [slope]) of annual precipitation, \ndam impacts (dam), and the percentage of the upstream catchment covered by \nurban areas and cropland on temporal trends in a, non-native species richness,",
+              "chunk_id": "haase2023:c0088",
+              "block_id": "haase2023:p17:b001",
+              "page_pdf": 17,
+              "page_journal": null,
+              "page_label": "PDF p.17",
+              "section": "b, Rarefied taxon richness",
+              "label": null,
+              "bbox": [
+                38.925,
+                48.900000000000006,
+                561.6,
+                444.63750000000005
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Estimated effects of slope, \nelevation, flow accumulation (accum.) and Strahler stream order (str. order) on \ntemporal trends in a, non-native species richness, b, native taxon richness,",
+              "chunk_id": "haase2023:c0092",
+              "block_id": "haase2023:p20:b002",
+              "page_pdf": 20,
+              "page_journal": null,
+              "page_label": "PDF p.20",
+              "section": "b, Rarefied taxon richness",
+              "label": "Extended Data Fig. 8",
+              "bbox": [
+                39.685001373291016,
+                376.81573486328125,
+                295.8913269042969,
+                425.57769775390625
+              ],
+              "match": "exact",
+              "image": "figures/haase2023_p20_b001.png"
+            },
+            {
+              "quote": "The form of the model was: brm(estimate|se(sd) ~ Precip-\nTrend + TempTrend + PrecipMean + TempMean + StreamOrder + Accu-\nmulation + Elevation + Slope + Urban + Crop + DamScore + (1|study_\nid) + (1|country), = response_stan, iter = 5000, chains = 4, prior = prior1,",
+              "chunk_id": "haase2023:c0061",
+              "block_id": "haase2023:p10:b010",
+              "page_pdf": 10,
+              "page_journal": null,
+              "page_label": "PDF p.10",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.18750000000006,
+                489.71250000000003,
+                561.9375,
+                540.9375000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "including all \npredictor variables as fixed effects, and study identity and country \nas random effects.",
+              "chunk_id": "haase2023:c0061",
+              "block_id": "haase2023:p10:b009",
+              "page_pdf": 10,
+              "page_journal": null,
+              "page_label": "PDF p.10",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.15,
+                339.52500000000003,
+                561.9749999999999,
+                486.7125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "included day of year as an additional predictor when \nvariation in sampling dates at a site was >30 days.",
+              "chunk_id": "haase2023:c0055",
+              "block_id": "haase2023:p9:b014",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.15,
+                414.75000000000006,
+                561.9749999999999,
+                476.55
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The qualification that day of year was included specifically in site-level trend models."
+            ],
+            "reason": "The quotes support all listed covariates, the random effects for study identity and country, and the >30-day rule for including day of year. The day-of-year excerpt does not identify the type of model to which that rule applied."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 4,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "Day of year was a conditional adjustment in the site-level trend models, not a direct covariate in the model that included disturbance predictors. The extraction correctly labels this distinction."
+            ]
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": [
+              "mean and trend of max temperature",
+              "mean and trend of precipitation",
+              "elevation",
+              "stream size"
+            ],
+            "agreement": "partial",
+            "reason": "The candidate includes the reference variables: mean and trend of maximum temperature, mean and trend of precipitation, elevation, and stream size (represented by Strahler order and flow accumulation). It also adds slope, study identity and country random effects, and a day-of-year variable, which are not in the reference."
+          }
+        },
+        "methods": {
+          "value": [
+            "Two-step analysis using Bayesian linear models in brms to estimate site-level temporal trends as continuous year coefficients.",
+            "Centred year, ar(1) residual temporal autocorrelation, and adjustment for day of year when sampling dates varied by >30 days.",
+            "Log10 transformation of non-native abundance; normality checked visually using histograms.",
+            "Linear mixed-effects model relating site-level trend estimates to all environmental predictors as fixed effects, incorporating trend estimation errors and random effects for study identity and country.",
+            "Covariates standardized to units of s.d. before analysis.",
+            "Environmental driver effects reported with 80%, 90%, and 95% credible intervals."
+          ],
+          "status": "reported",
+          "confidence": 0.98,
+          "note": "The environmental predictor analysis related differences in site-level temporal trends to disturbance gradients, rather than comparing absolute richness or abundance between disturbance categories.",
+          "provenance": [
+            {
+              "quote": "First, we calculated site-level trends for each \nmetric using Bayesian linear models fitted using the R package brms80. \nIn these models, a biodiversity metric was the response variable and \nyear was the continuous predictor variable of which the coefficient \nrepresented the temporal trend estimate.",
+              "chunk_id": "haase2023:c0053",
+              "block_id": "haase2023:p9:b011",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.1125,
+                274.6875,
+                561.9749999999999,
+                390.71250000000003
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Fixed-year variables were centred to improve model convergence \n(cYear) and year in the temporal autocorrelation term was included as \na count with the first year of sampling considered year 1 (iYear).",
+              "chunk_id": "haase2023:c0055",
+              "block_id": "haase2023:p9:b014",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.15,
+                414.75000000000006,
+                561.9749999999999,
+                476.55
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The \nmodels accounted for any residual temporal autocorrelation using an \nar(1) term82 and included day of year as an additional predictor when \nvariation in sampling dates at a site was >30 days.",
+              "chunk_id": "haase2023:c0055",
+              "block_id": "haase2023:p9:b014",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.15,
+                414.75000000000006,
+                561.9749999999999,
+                476.55
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The models assumed normally distributed errors, which were \nchecked visually using histograms. Taxonomic evenness, functional \nrichness, total abundance and subset abundance (non-native, native, \nEPT and insect abundance) were log10-transformed, and functional \ndivergence was squared to meet the normality assumption.",
+              "chunk_id": "haase2023:c0055",
+              "block_id": "haase2023:p9:b016",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.15,
+                500.51250000000005,
+                561.9749999999999,
+                551.925
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "To ex-\namine relationships between environmental drivers and biodiversity \ntrends, we modelled trend estimates using an LMM, incorporating \ntrend errors as for the calculation of the overall trend, including all \npredictor variables as fixed effects, and study identity and country \nas random effects.",
+              "chunk_id": "haase2023:c0061",
+              "block_id": "haase2023:p10:b009",
+              "page_pdf": 10,
+              "page_journal": null,
+              "page_label": "PDF p.10",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.15,
+                339.52500000000003,
+                561.9749999999999,
+                486.7125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "All response variables are site-level \ntrends (that is, change in biodiversity metric over time) and all covariates were \nstandardized to units of s.d. before analysis.",
+              "chunk_id": "haase2023:c0027",
+              "block_id": "haase2023:p5:b004",
+              "page_pdf": 5,
+              "page_journal": 586,
+              "page_label": "586",
+              "section": "Reviving the recovery",
+              "label": null,
+              "bbox": [
+                303.26250000000005,
+                292.65000000000003,
+                561.7875,
+                409.425
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Trend estimates \nfor non-native species (a, e) are restricted to the 898 (of 1,299) sites at which \nnon-native species were detected. Bars around estimates indicate 80%, 90%, \nand 95% credible intervals.",
+              "chunk_id": "haase2023:c0088",
+              "block_id": "haase2023:p17:b001",
+              "page_pdf": 17,
+              "page_journal": null,
+              "page_label": "PDF p.17",
+              "section": "b, Rarefied taxon richness",
+              "label": null,
+              "bbox": [
+                38.925,
+                48.900000000000006,
+                561.6,
+                444.63750000000005
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "Environmental driver effects were reported with 80%, 90%, and 95% credible intervals."
+            ],
+            "reason": "The quotes support the model specifications, transformation, visual check of error normality, and covariate standardization. The figure caption gives the three credible interval levels but does not establish that they were used specifically for environmental driver effects."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The extraction omits that the non-native richness and abundance analyses were restricted to the 898 of 1,299 sites at which non-native species were detected."
+            ]
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": [
+              "site-level trend estimation with Bayesian models (brms)",
+              "hierarchical Bayesian driver models across sites",
+              "country-level native status from DAISIE and GAFRD"
+            ],
+            "agreement": "partial",
+            "reason": "The candidate includes Bayesian site-level trend estimation in brms and a cross-site driver analysis, but describes the driver analysis as a linear mixed-effects model rather than the reference’s hierarchical Bayesian driver models. It also omits country-level native-status classification from DAISIE and GAFRD."
+          }
+        }
+      }
+    },
+    "C": {
+      "fields": {
+        "ecosystem": {
+          "value": "Freshwater streams and rivers",
+          "status": "reported",
+          "confidence": 1.0,
+          "note": "",
+          "provenance": [
+            {
+              "quote": "diversity and functional diversity of freshwater invertebrate communi-\nties have changed over the past five decades in European streams and \nrivers",
+              "chunk_id": "haase2023:c0005",
+              "block_id": "haase2023:p1:b012",
+              "page_pdf": 1,
+              "page_journal": 582,
+              "page_label": "582",
+              "section": "The recovery of European freshwater biodiversity has come to a halt",
+              "label": null,
+              "bbox": [
+                306.0375,
+                575.9250000000001,
+                562.0500000000001,
+                723.7875
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quote explicitly identifies European streams and rivers as the ecosystems in which freshwater invertebrate communities were studied."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "Lotic freshwater: rivers and streams",
+            "agreement": "equivalent",
+            "reason": "Both describe lotic freshwater ecosystems, specifically rivers and streams."
+          }
+        },
+        "taxa": {
+          "value": [
+            "61 non-native freshwater invertebrate species",
+            "Potamopyrgus antipodarum",
+            "Physella acuta",
+            "Native freshwater invertebrates"
+          ],
+          "status": "reported",
+          "confidence": 1.0,
+          "note": "The two named species were the most abundant non-native species; the supplied evidence does not enumerate all non-native species.",
+          "provenance": [
+            {
+              "quote": "We calculated taxonomic and functional diversity metrics representing \nfreshwater invertebrate communities across sites and over time. We \nalso examined different community subsets: native and non-native \nspecies, and insects and EPT taxa",
+              "chunk_id": "haase2023:c0044",
+              "block_id": "haase2023:p8:b007",
+              "page_pdf": 8,
+              "page_journal": null,
+              "page_label": "PDF p.8",
+              "section": "Community metrics",
+              "label": null,
+              "bbox": [
+                38.8875,
+                554.1375,
+                296.25000000000006,
+                616.3875
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "In total, we identified 61 non-native species. The initial analysis \nof native and non-native species was restricted to the 1,299 sites",
+              "chunk_id": "haase2023:c0049",
+              "block_id": "haase2023:p9:b002",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Community metrics",
+              "label": null,
+              "bbox": [
+                38.925,
+                188.8875,
+                296.2875,
+                314.25
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The \ntwo most abundant non-native species were the New Zealand mud \nsnail, Potamopyrgus antipodarum (≥1 individual present in ≥1 year \nat 81% of sites) and the North American bladder snail, Physella acuta \n(34% of sites).",
+              "chunk_id": "haase2023:c0049",
+              "block_id": "haase2023:p9:b002",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Community metrics",
+              "label": null,
+              "bbox": [
+                38.925,
+                188.8875,
+                296.2875,
+                314.25
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes identify 61 non-native species within the freshwater invertebrate communities studied, name Potamopyrgus antipodarum and Physella acuta as the two most abundant non-native species, and state that native species were analyzed as a community subset."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The flat list does not make clear that Potamopyrgus antipodarum and Physella acuta are the two most abundant species among the 61 non-native species, not additional taxa."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": [
+              "freshwater macroinvertebrates (61 non-native species; mainly Potamopyrgus antipodarum and Physella acuta)"
+            ],
+            "agreement": "equivalent",
+            "reason": "The candidate includes the 61 non-native freshwater invertebrate species and both named focal species, Potamopyrgus antipodarum and Physella acuta. Its added mention of native freshwater invertebrates is consistent with the reference’s broader macroinvertebrate context."
+          }
+        },
+        "region": {
+          "value": "22 European countries",
+          "status": "reported",
+          "confidence": 1.0,
+          "note": "",
+          "provenance": [
+            {
+              "quote": "collected in riverine systems in 22 European countries between 1968 \nand 2020 (Fig. 1).",
+              "chunk_id": "haase2023:c0005",
+              "block_id": "haase2023:p1:b012",
+              "page_pdf": 1,
+              "page_journal": 582,
+              "page_label": "582",
+              "section": "The recovery of European freshwater biodiversity has come to a halt",
+              "label": null,
+              "bbox": [
+                306.0375,
+                575.9250000000001,
+                562.0500000000001,
+                723.7875
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quote explicitly states that the data were collected in riverine systems in 22 European countries."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "22 European countries",
+            "agreement": "equivalent",
+            "reason": "Both specify the study region as 22 European countries."
+          }
+        },
+        "time": {
+          "value": "1968–2020; mean time-series span of 19.2 years, averaging 14.9 sampling years (minimum 8 years, maximum 32 years).",
+          "status": "reported",
+          "confidence": 1.0,
+          "note": "The period describes the full dataset, not necessarily the duration of each individual time series.",
+          "provenance": [
+            {
+              "quote": "collected in riverine systems in 22 European countries between 1968 \nand 2020 (Fig. 1).",
+              "chunk_id": "haase2023:c0005",
+              "block_id": "haase2023:p1:b012",
+              "page_pdf": 1,
+              "page_journal": 582,
+              "page_label": "582",
+              "section": "The recovery of European freshwater biodiversity has come to a halt",
+              "label": null,
+              "bbox": [
+                306.0375,
+                575.9250000000001,
+                562.0500000000001,
+                723.7875
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The time series span a mean of 19.2 years with an \naverage of 14.9 sampling years (minimum 8 years, maximum 32 years).",
+              "chunk_id": "haase2023:c0005",
+              "block_id": "haase2023:p1:b012",
+              "page_pdf": 1,
+              "page_journal": 582,
+              "page_label": "582",
+              "section": "The recovery of European freshwater biodiversity has come to a halt",
+              "label": null,
+              "bbox": [
+                306.0375,
+                575.9250000000001,
+                562.0500000000001,
+                723.7875
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes explicitly state the 1968–2020 collection period, the mean time-series span of 19.2 years, and the average of 14.9 sampling years, with a minimum of 8 and a maximum of 32."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "1968-2020",
+            "agreement": "equivalent",
+            "reason": "The candidate includes the reference sampling period, 1968–2020; the additional summary statistics do not conflict with it."
+          }
+        },
+        "scale": {
+          "value": "1,816 time series across 22 European countries; 714,698 observations of 2,648 taxa in 26,668 samples. Native and non-native analyses covered 1,299 sites; non-native richness and abundance trends were restricted to 898 sites with recorded non-native species.",
+          "status": "reported",
+          "confidence": 1.0,
+          "note": "The non-native trend analysis used a subset of the full dataset, excluding sites without recorded non-native species.",
+          "provenance": [
+            {
+              "quote": "a comprehensive dataset of 1,816 time series \ncollected in riverine systems in 22 European countries between 1968 \nand 2020 (Fig. 1). The dataset comprises 714,698 observations of 2,648 \ntaxa in 26,668 samples.",
+              "chunk_id": "haase2023:c0005",
+              "block_id": "haase2023:p1:b012",
+              "page_pdf": 1,
+              "page_journal": 582,
+              "page_label": "582",
+              "section": "The recovery of European freshwater biodiversity has come to a halt",
+              "label": null,
+              "bbox": [
+                306.0375,
+                575.9250000000001,
+                562.0500000000001,
+                723.7875
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The initial analysis \nof native and non-native species was restricted to the 1,299 sites at \nwhich taxa were identified to species or a mixed taxonomic resolu-\ntion;",
+              "chunk_id": "haase2023:c0049",
+              "block_id": "haase2023:p9:b002",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Community metrics",
+              "label": null,
+              "bbox": [
+                38.925,
+                188.8875,
+                296.2875,
+                314.25
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Estimates of trends in \nnon-native species richness and abundance were restricted to the \n898 (of 1,299) sites at which non-native species were recorded.",
+              "chunk_id": "haase2023:c0049",
+              "block_id": "haase2023:p9:b002",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Community metrics",
+              "label": null,
+              "bbox": [
+                38.925,
+                188.8875,
+                296.2875,
+                314.25
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes explicitly state all dataset counts and the geographic extent. They also identify 1,299 sites for the initial native and non-native species analysis and confirm that non-native richness and abundance trends were estimated only for the 898 sites with recorded non-native species."
+          },
+          "judge": {
+            "faithfulness": 4,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The evidence limits the initial native and non-native analysis to 1,299 sites; the extracted wording could imply that this restriction applied to all such analyses.",
+              "The value gives the geographic extent and main sample counts but does not explicitly identify river and stream sites as the spatial sampling units."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": "Continental; 1,816 time series, 898 sites with non-native species",
+            "agreement": "equivalent",
+            "reason": "The candidate includes the reference’s continental scale, 1,816 time series, and 898 sites with recorded non-native species. Its additional sample, taxon, and site details are compatible."
+          }
+        },
+        "design": {
+          "value": "Observational time-series analysis of non-randomly selected studies across environmental gradients. Site-level Bayesian trend estimation and meta-analysis; ≥8 sampling years, consistent within-site sampling methods, taxonomic resolution and effort, and one sampling event per year within a single season.",
+          "status": "inferred",
+          "confidence": 0.89,
+          "note": "The observational gradient design is inferred from the compilation of existing, non-randomly selected time series and analysis of environmental predictors rather than experimental manipulation. The sampling criteria and statistical methods are explicitly reported.",
+          "provenance": [
+            {
+              "quote": "These data were not selected randomly but were \ncollected from available studies that met our six criteria.",
+              "chunk_id": "haase2023:c0043",
+              "block_id": "haase2023:p8:b005",
+              "page_pdf": 8,
+              "page_journal": null,
+              "page_label": "PDF p.8",
+              "section": "Time series",
+              "label": null,
+              "bbox": [
+                38.925,
+                425.25000000000006,
+                296.2875,
+                530.1
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "(4) had ≥8 sampling years\n(not necessarily consecutive); (5) used the same sampling method \nand taxonomic resolution throughout the sampling period; and\n(6) had consistent sampling effort per site (for example, the number \nof samples or area sampled) in all years.",
+              "chunk_id": "haase2023:c0042",
+              "block_id": "haase2023:p8:b002",
+              "page_pdf": 8,
+              "page_journal": null,
+              "page_label": "PDF p.8",
+              "section": "Time series",
+              "label": null,
+              "bbox": [
+                38.925,
+                81.4125,
+                294.71250000000003,
+                207.7125
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Only one sampling event per year was included for each time series, \nwhere a sampling event was defined as the sample or samples collected \nwithin a single day. For time series with multiple sampling seasons \nwithin or among years, we included only one sampling season",
+              "chunk_id": "haase2023:c0042",
+              "block_id": "haase2023:p8:b003",
+              "page_pdf": 8,
+              "page_journal": null,
+              "page_label": "PDF p.8",
+              "section": "Time series",
+              "label": null,
+              "bbox": [
+                38.925,
+                210.37500000000003,
+                296.25000000000006,
+                336.75000000000006
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "First, we calculated site-level trends for each \nmetric using Bayesian linear models fitted using the R package brms80.",
+              "chunk_id": "haase2023:c0053",
+              "block_id": "haase2023:p9:b011",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                306.1125,
+                274.6875,
+                561.9749999999999,
+                390.71250000000003
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Site-level trends were \ncombined in a meta-analysis model to estimate the mean \ntrend across studies, including the uncertainty (represented by the \ns.d.) of the trend estimates, using brms80.",
+              "chunk_id": "haase2023:c0055",
+              "block_id": "haase2023:p9:b017",
+              "page_pdf": 9,
+              "page_journal": null,
+              "page_label": "PDF p.9",
+              "section": "Statistical analysis",
+              "label": null,
+              "bbox": [
+                304.6125,
+                554.2875,
+                561.9749999999999,
+                659.1750000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "dam impacts (dam), and the percentage of the upstream catchment covered by \nurban areas and cropland on temporal trends in a, non-native species richness, \nb, native taxon richness, c, EPT richness, d, insect richness, e, non-native \nabundance, f, native abundance, g, EPT abundance, and h, insect abundance.",
+              "chunk_id": "haase2023:c0088",
+              "block_id": "haase2023:p17:b001",
+              "page_pdf": 17,
+              "page_journal": null,
+              "page_label": "PDF p.17",
+              "section": "b, Rarefied taxon richness",
+              "label": null,
+              "bbox": [
+                38.925,
+                48.900000000000006,
+                561.6,
+                444.63750000000005
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The characterization of the sampling design as spanning environmental gradients."
+            ],
+            "reason": "The quotes support an observational time-series analysis of non-randomly selected studies, Bayesian estimation of site-level trends followed by meta-analysis, and all the stated sampling criteria. The final quote identifies environmental variables examined in relation to temporal trends but does not establish that sampling was designed to span environmental gradients."
+          },
+          "judge": {
+            "faithfulness": 4,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 4,
+            "calibration": 4,
+            "pass": true,
+            "issues": [
+              "“Across environmental gradients” could imply that sites were deliberately sampled along gradients. The evidence describes a nonrandom compilation of available European stream time series, with environmental variation examined in the analysis.",
+              "The value does not specify that the eight sampling years need not be consecutive or that the compiled records cover whole freshwater invertebrate communities with abundance estimates."
+            ]
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": "Observational, long-term time series; trends estimated per site, then related to drivers",
+            "agreement": "partial",
+            "reason": "Both describe an observational time-series design with site-level trend estimation. The candidate does not state that trends were related to drivers, and adds a meta-analysis and detailed sampling criteria not present in the reference."
+          }
+        }
+      }
+    },
+    "E": {
+      "fields": {
+        "direction": {
+          "value": "supports",
+          "status": "reported",
+          "confidence": 0.95,
+          "note": "The authors explicitly report a positive relationship between upstream urbanization and non-native richness trends. Support is specific to urbanization; the supplied evidence does not establish equivalent effects for other disturbance types.",
+          "provenance": [
+            {
+              "quote": "A greater \npercentage of upstream urban areas had negative effects on taxon \nrichness long-term trends (Fig. 4), but positive effects on non-native \nrichness long-term trends (Extended Data Fig. 5a), suggesting losses of \nrare and sensitive native species.",
+              "chunk_id": "haase2023:c0019",
+              "block_id": "haase2023:p3:b010",
+              "page_pdf": 3,
+              "page_journal": 584,
+              "page_label": "584",
+              "section": "Environmental drivers of biodiversity change",
+              "label": null,
+              "bbox": [
+                306.1125,
+                468.26250000000005,
+                561.9749999999999,
+                745.3125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Urban areas produce the majority of micropollutants, \nare hubs of non-native species invasions (Extended Data Fig. 5a) and \ngenerate high-nutrient inputs",
+              "chunk_id": "haase2023:c0025",
+              "block_id": "haase2023:p4:b019",
+              "page_pdf": 4,
+              "page_journal": 585,
+              "page_label": "585",
+              "section": "Reviving the recovery",
+              "label": null,
+              "bbox": [
+                304.6125,
+                478.9125,
+                561.9749999999999,
+                723.0
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "Greater upstream urban cover was associated with more positive long-term trends in non-native richness, and the authors describe urban areas as invasion hubs. Both findings support the stated direction without establishing causation."
+          },
+          "judge": {
+            "faithfulness": 3,
+            "relevance": 5,
+            "completeness": 3,
+            "precision": 3,
+            "calibration": 3,
+            "pass": false,
+            "issues": [
+              "Greater upstream urban cover was associated with more positive long-term trends in non-native richness, supporting the hypothesis for that disturbance measure and outcome.",
+              "The cited passages do not report non-native responses to dams or cropland, or state an overall verdict on the hypothesis. The unqualified label \"supports\" is broader than the evidence, but the missing comparisons do not establish a \"mixed\" verdict either."
+            ]
+          },
+          "flags": [
+            "judge_fail"
+          ],
+          "gold": {
+            "value": "supports",
+            "agreement": "equivalent",
+            "reason": "Both the reference and candidate state that the paper’s evidence supports the claim."
+          }
+        },
+        "strength": {
+          "value": "moderate",
+          "status": "inferred",
+          "confidence": 0.78,
+          "note": "The large sample and explicitly positive association support moderate evidence, but numerical disturbance coefficients and their credible interval bounds are unavailable in the supplied chunks. Site selection and restriction to sites with detected non-native species further limit inference.",
+          "provenance": [
+            {
+              "quote": "A greater \npercentage of upstream urban areas had negative effects on taxon \nrichness long-term trends (Fig. 4), but positive effects on non-native \nrichness long-term trends (Extended Data Fig. 5a)",
+              "chunk_id": "haase2023:c0019",
+              "block_id": "haase2023:p3:b010",
+              "page_pdf": 3,
+              "page_journal": 584,
+              "page_label": "584",
+              "section": "Environmental drivers of biodiversity change",
+              "label": null,
+              "bbox": [
+                306.1125,
+                468.26250000000005,
+                561.9749999999999,
+                745.3125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Trend estimates \nfor non-native species (a, e) are restricted to the 898 (of 1,299) sites at which \nnon-native species were detected.",
+              "chunk_id": "haase2023:c0088",
+              "block_id": "haase2023:p17:b001",
+              "page_pdf": 17,
+              "page_journal": null,
+              "page_label": "PDF p.17",
+              "section": "b, Rarefied taxon richness",
+              "label": null,
+              "bbox": [
+                38.925,
+                48.900000000000006,
+                561.6,
+                444.63750000000005
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "No numerical effect estimates are printed beside the plotted marks; numbers appear only as axis tick labels.",
+              "chunk_id": "haase2023:c0100",
+              "block_id": null,
+              "page_pdf": null,
+              "page_journal": null,
+              "page_label": null,
+              "section": null,
+              "label": null,
+              "bbox": null,
+              "match": "none"
+            },
+            {
+              "quote": "we cannot rule out biases arising from unequal \nrepresentation of sites exposed to different impact levels from severely \nimpacted to least impacted.",
+              "chunk_id": "haase2023:c0043",
+              "block_id": "haase2023:p8:b005",
+              "page_pdf": 8,
+              "page_journal": null,
+              "page_label": "PDF p.8",
+              "section": "Time series",
+              "label": null,
+              "bbox": [
+                38.925,
+                425.25000000000006,
+                296.2875,
+                530.1
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "unsupported",
+            "unsupported_parts": [
+              "The overall evidence-strength rating of 'moderate'."
+            ],
+            "reason": "The quotes report effect directions, the number of sites used for non-native trend estimates, and a potential sampling bias. They do not provide enough information about effect sizes, statistical significance, or consistency to justify a 'moderate' rating."
+          },
+          "judge": {
+            "faithfulness": 4,
+            "relevance": 5,
+            "completeness": 3,
+            "precision": 5,
+            "calibration": 4,
+            "pass": true,
+            "issues": [
+              "“Moderate” is a reasonable inference, not an explicit rating in the paper. The large sample and recurring associations support it, but effects vary across outcomes and the sites were not randomly selected.",
+              "The cited passages identify the credible interval levels but do not give numerical effect sizes or show which intervals exclude zero, limiting verification of the strength rating."
+            ]
+          },
+          "flags": [
+            "quote_not_found",
+            "support_not_full",
+            "gold_disagreement"
+          ],
+          "gold": {
+            "value": "partial",
+            "agreement": "different",
+            "reason": "“Moderate” and “partial” describe different evidence-strength assessments."
+          }
+        },
+        "summary": {
+          "value": "A greater percentage of upstream urban areas was associated with higher long-term trends in non-native species richness, despite lower overall taxon richness trends. The authors describe urban areas as hubs of non-native species invasions, supporting the disturbance hypothesis for urbanization.",
+          "status": "inferred",
+          "confidence": 0.95,
+          "note": "Combines the reported urban land-use association with the authors’ interpretation and relates it to the comparison hypothesis.",
+          "provenance": [
+            {
+              "quote": "A greater \npercentage of upstream urban areas had negative effects on taxon \nrichness long-term trends (Fig. 4), but positive effects on non-native \nrichness long-term trends (Extended Data Fig. 5a), suggesting losses of \nrare and sensitive native species.",
+              "chunk_id": "haase2023:c0019",
+              "block_id": "haase2023:p3:b010",
+              "page_pdf": 3,
+              "page_journal": 584,
+              "page_label": "584",
+              "section": "Environmental drivers of biodiversity change",
+              "label": null,
+              "bbox": [
+                306.1125,
+                468.26250000000005,
+                561.9749999999999,
+                745.3125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Urban areas produce the majority of micropollutants, \nare hubs of non-native species invasions (Extended Data Fig. 5a) and \ngenerate high-nutrient inputs",
+              "chunk_id": "haase2023:c0025",
+              "block_id": "haase2023:p4:b019",
+              "page_pdf": 4,
+              "page_journal": 585,
+              "page_label": "585",
+              "section": "Reviving the recovery",
+              "label": null,
+              "bbox": [
+                304.6125,
+                478.9125,
+                561.9749999999999,
+                723.0
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The findings support the disturbance hypothesis for urbanization."
+            ],
+            "reason": "The quotes report opposite trends for non-native and overall taxon richness as upstream urban cover increases, and describe urban areas as hubs of non-native species invasions. They do not state the disturbance hypothesis or link the findings to it."
+          },
+          "judge": {
+            "faithfulness": 4,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 4,
+            "calibration": 4,
+            "pass": true,
+            "issues": [
+              "The passages report the opposing richness trends and describe urban areas as invasion hubs, but do not explicitly frame these findings as support for the disturbance hypothesis. That interpretation should be distinguished from the authors’ stated conclusions."
+            ]
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": "Non-native richness rose sharply where present (+3.97%/yr). More upstream urban cover had positive effects on non-native richness trends; disturbance is one driver among several, and the paper reports no test against a rival hypothesis.",
+            "agreement": "partial",
+            "reason": "The candidate captures the positive association between upstream urban cover and non-native richness trends. However, it omits the sharp increase where non-native richness was present (+3.97%/yr) and overstates the interpretation by saying the result supports the disturbance hypothesis; the reference says disturbance is only one of several drivers and that no rival-hypothesis test was reported."
+          }
+        },
+        "effect_sizes": {
+          "value": null,
+          "status": "not_reported",
+          "confidence": 0.97,
+          "note": "The supplied chunks report the direction of the urbanization effect but provide no numerical disturbance–invasion coefficient, test statistic or credible interval bounds. Overall annual changes in non-native richness and abundance are not disturbance-specific effect sizes.",
+          "provenance": [],
+          "support": null,
+          "judge": {
+            "faithfulness": 1,
+            "relevance": 1,
+            "completeness": 1,
+            "precision": 5,
+            "calibration": 1,
+            "pass": false,
+            "issues": [
+              "No evidence passages were supplied. An empty evidence block does not establish that the paper omitted quantitative results relating disturbance to invasion success."
+            ]
+          },
+          "flags": [
+            "not_reported",
+            "judge_fail",
+            "gold_disagreement"
+          ],
+          "gold": {
+            "value": [
+              {
+                "label": "non-native richness trend (% per year)",
+                "value": 3.97,
+                "probability": 0.99
+              },
+              {
+                "label": "non-native abundance trend (% per year)",
+                "value": 3.9,
+                "probability": 0.95
+              }
+            ],
+            "agreement": "different",
+            "reason": "The reference reports two quantitative trends in non-native richness and abundance, while the candidate is null."
+          }
+        },
+        "uncertainty": {
+          "value": "Sites were not selected randomly, and unequal representation of anthropogenic impact levels may introduce bias. Non-native trend estimates were restricted to the 898 (of 1,299) sites where non-native species were detected. Higher trends associated with a driver do not necessarily imply positive trends.",
+          "status": "reported",
+          "confidence": 0.97,
+          "note": "These are the authors’ stated sampling limitations, analytical restrictions and guidance on interpreting driver coefficients.",
+          "provenance": [
+            {
+              "quote": "These data were not selected randomly but were \ncollected from available studies that met our six criteria.",
+              "chunk_id": "haase2023:c0043",
+              "block_id": "haase2023:p8:b005",
+              "page_pdf": 8,
+              "page_journal": null,
+              "page_label": "PDF p.8",
+              "section": "Time series",
+              "label": null,
+              "bbox": [
+                38.925,
+                425.25000000000006,
+                296.2875,
+                530.1
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "As these data \nwere collected from sites exposed to varying and unquantified levels of \nanthropogenic impacts, we cannot rule out biases arising from unequal \nrepresentation of sites exposed to different impact levels from severely \nimpacted to least impacted.",
+              "chunk_id": "haase2023:c0043",
+              "block_id": "haase2023:p8:b005",
+              "page_pdf": 8,
+              "page_journal": null,
+              "page_label": "PDF p.8",
+              "section": "Time series",
+              "label": null,
+              "bbox": [
+                38.925,
+                425.25000000000006,
+                296.2875,
+                530.1
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Trend estimates \nfor non-native species (a, e) are restricted to the 898 (of 1,299) sites at which \nnon-native species were detected.",
+              "chunk_id": "haase2023:c0088",
+              "block_id": "haase2023:p17:b001",
+              "page_pdf": 17,
+              "page_journal": null,
+              "page_label": "PDF p.17",
+              "section": "b, Rarefied taxon richness",
+              "label": null,
+              "bbox": [
+                38.925,
+                48.900000000000006,
+                561.6,
+                444.63750000000005
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "A positive coefficient means that \nsites with higher values of the driver tended to have higher trends, although \nnot necessarily positive trends, compared with sites with lower values of the \ndriver.",
+              "chunk_id": "haase2023:c0027",
+              "block_id": "haase2023:p5:b004",
+              "page_pdf": 5,
+              "page_journal": 586,
+              "page_label": "586",
+              "section": "Reviving the recovery",
+              "label": null,
+              "bbox": [
+                303.26250000000005,
+                292.65000000000003,
+                561.7875,
+                409.425
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes support all three caveats: nonrandom selection and possible bias from unequal representation of impact levels, restriction of non-native trend estimates to the 898 of 1,299 sites with detections, and the distinction between higher trends and positive trends."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The cited text also notes that site-level anthropogenic impacts were unquantified and discusses unknown historical baselines and interacting stressors as broader limits on interpreting biodiversity change."
+            ]
+          },
+          "flags": [
+            "gold_disagreement"
+          ],
+          "gold": {
+            "value": "Correlational driver analysis; native status assigned at country level; family-level sites (517) excluded.",
+            "agreement": "different",
+            "reason": "The candidate gives different caveats—sampling bias, restricted non-native trend estimates, and interpretation of driver-associated trends—and does not include the reference’s points about correlational analysis, country-level native status, or excluded family-level sites."
+          }
+        }
+      }
+    },
+    "causal": {
+      "fields": {
+        "causal_claims": {
+          "value": [
+            {
+              "cause": "Greater percentage of upstream urban areas",
+              "effect": "Long-term trends in non-native species richness",
+              "sign": "+",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Mean annual maximum temperature",
+              "effect": "Temporal trends in non-native species richness",
+              "sign": "+",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Elevation",
+              "effect": "Temporal trends in non-native species richness",
+              "sign": "+",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Flow accumulation",
+              "effect": "Temporal trends in non-native species richness",
+              "sign": "+",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Strahler stream order",
+              "effect": "Temporal trends in non-native species richness",
+              "sign": "+",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Slope",
+              "effect": "Temporal trends in non-native abundance",
+              "sign": "-",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Flow accumulation",
+              "effect": "Temporal trends in non-native abundance",
+              "sign": "+",
+              "claim_type": "tested_association"
+            }
+          ],
+          "status": "reported",
+          "confidence": 0.88,
+          "note": "The positive association between upstream urban cover and non-native richness trends is explicitly reported in the main text. Temperature and stream-characteristic associations are reported in the supplied figure descriptions. Near-zero estimates for elevation and stream order on non-native abundance were not classified as null findings because the evidence does not explicitly establish no relationship. No invasion-specific mechanism or explicit null finding for other disturbance variables is reported.",
+          "provenance": [
+            {
+              "quote": "A greater \npercentage of upstream urban areas had negative effects on taxon \nrichness long-term trends (Fig. 4), but positive effects on non-native \nrichness long-term trends (Extended Data Fig. 5a), suggesting losses of \nrare and sensitive native species.",
+              "chunk_id": "haase2023:c0019",
+              "block_id": "haase2023:p3:b010",
+              "page_pdf": 3,
+              "page_journal": 584,
+              "page_label": "584",
+              "section": "Environmental drivers of biodiversity change",
+              "label": null,
+              "bbox": [
+                306.1125,
+                468.26250000000005,
+                561.9749999999999,
+                745.3125000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Mean maximum temperature is positively associated with non-native richness.",
+              "chunk_id": "haase2023:c0100",
+              "block_id": null,
+              "page_pdf": null,
+              "page_journal": null,
+              "page_label": null,
+              "section": null,
+              "label": null,
+              "bbox": null,
+              "match": "none"
+            },
+            {
+              "quote": "Estimated effects \nof the mean (tmax mean) and trend (tmax sl. [slope]) of annual maximum \ntemperature",
+              "chunk_id": "haase2023:c0100",
+              "block_id": "haase2023:p17:b002",
+              "page_pdf": 17,
+              "page_journal": null,
+              "page_label": "PDF p.17",
+              "section": "b, Rarefied taxon richness",
+              "label": "Extended Data Fig. 5",
+              "bbox": [
+                39.685089111328125,
+                366.375732421875,
+                296.033447265625,
+                445.14666748046875
+              ],
+              "match": "exact",
+              "image": "figures/haase2023_p17_b003.png"
+            },
+            {
+              "quote": "Non-native richness trends are more positive with elevation, flow accumulation and stream order. Non-native abundance trends are negative with slope and positive with flow accumulation; estimates for elevation and stream order are near zero.",
+              "chunk_id": "haase2023:c0092",
+              "block_id": null,
+              "page_pdf": null,
+              "page_journal": null,
+              "page_label": null,
+              "section": null,
+              "label": null,
+              "bbox": null,
+              "match": "none"
+            },
+            {
+              "quote": "Estimated effects of slope, \nelevation, flow accumulation (accum.) and Strahler stream order (str. order) on \ntemporal trends in a, non-native species richness",
+              "chunk_id": "haase2023:c0092",
+              "block_id": "haase2023:p20:b002",
+              "page_pdf": 20,
+              "page_journal": null,
+              "page_label": "PDF p.20",
+              "section": "b, Rarefied taxon richness",
+              "label": "Extended Data Fig. 8",
+              "bbox": [
+                39.685001373291016,
+                376.81573486328125,
+                295.8913269042969,
+                425.57769775390625
+              ],
+              "match": "exact",
+              "image": "figures/haase2023_p20_b001.png"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "Mean annual maximum temperature → temporal trends in non-native species richness (+): the positive association is stated for richness, not explicitly for its temporal trend."
+            ],
+            "reason": "The quotes support the other six associations and their signs. The temperature caption identifies the mean and trend of annual maximum temperature as predictors, but does not establish that the positive association with mean temperature is with a temporal trend in richness rather than with richness itself."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [
+            "quote_not_found",
+            "support_not_full"
+          ],
+          "gold": {
+            "value": [
+              {
+                "cause": "upstream urban cover",
+                "effect": "non-native richness trend",
+                "sign": "+"
+              },
+              {
+                "cause": "upstream urban cover",
+                "effect": "taxon richness trend",
+                "sign": "-"
+              },
+              {
+                "cause": "river size",
+                "effect": "invasion proneness",
+                "sign": "+"
+              }
+            ],
+            "agreement": "partial",
+            "reason": "The candidate captures the positive relationship between upstream urban cover and non-native richness trends, but omits the negative relationship between upstream urban cover and taxon richness trends and the positive relationship between river size and invasion proneness. It also adds several relationships not present in the reference."
+          }
+        }
+      }
+    }
+  },
+  "retrieval": {
+    "H": [
+      {
+        "chunk_id": "haase2023:c0019",
+        "rerank_score": -4.610060214996338,
+        "pages": [
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0049",
+        "rerank_score": -4.621577262878418,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0010",
+        "rerank_score": -5.104761600494385,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0002",
+        "rerank_score": -6.438076972961426,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0003",
+        "rerank_score": -7.030916213989258,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0030",
+        "rerank_score": -7.234832286834717,
+        "pages": [
+          "587"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0025",
+        "rerank_score": -7.774991035461426,
+        "pages": [
+          "585"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0028",
+        "rerank_score": -7.851406097412109,
+        "pages": [
+          "586"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0065",
+        "rerank_score": -8.10489273071289,
+        "pages": [
+          "PDF p.11"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0011",
+        "rerank_score": -8.786415100097656,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0017",
+        "rerank_score": -9.49158000946045,
+        "pages": [
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0059",
+        "rerank_score": -9.607455253601074,
+        "pages": [
+          "PDF p.10"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0008",
+        "rerank_score": -10.19307804107666,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0004",
+        "rerank_score": -10.19433879852295,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0087",
+        "rerank_score": -10.194412231445312,
+        "pages": [
+          "PDF p.16"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0097",
+        "rerank_score": -10.194972038269043,
+        "pages": [
+          "584",
+          "585"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0005",
+        "rerank_score": -10.195402145385742,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0018",
+        "rerank_score": -10.195409774780273,
+        "pages": [
+          "584"
+        ]
+      }
+    ],
+    "O": [
+      {
+        "chunk_id": "haase2023:c0088",
+        "rerank_score": 0.9302025437355042,
+        "pages": [
+          "PDF p.16",
+          "PDF p.17"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0053",
+        "rerank_score": 0.7585305571556091,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0097",
+        "rerank_score": 0.6736358404159546,
+        "pages": [
+          "584",
+          "585"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0092",
+        "rerank_score": 0.30521371960639954,
+        "pages": [
+          "PDF p.20"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0093",
+        "rerank_score": 0.20228485763072968,
+        "pages": [
+          "PDF p.20",
+          "PDF p.21"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0100",
+        "rerank_score": 0.19010189175605774,
+        "pages": [
+          "585",
+          "PDF p.17"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0079",
+        "rerank_score": -0.052040718495845795,
+        "pages": [
+          "583",
+          "PDF p.13"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0010",
+        "rerank_score": -0.08495138585567474,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0044",
+        "rerank_score": -0.5758084058761597,
+        "pages": [
+          "PDF p.8"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0013",
+        "rerank_score": -0.6624326705932617,
+        "pages": [
+          "583",
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0002",
+        "rerank_score": -2.0888099670410156,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0026",
+        "rerank_score": -3.119946002960205,
+        "pages": [
+          "584",
+          "586"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0096",
+        "rerank_score": -3.9502620697021484,
+        "pages": [
+          "PDF p.22",
+          "PDF p.8"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0056",
+        "rerank_score": -5.513269901275635,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0054",
+        "rerank_score": -5.720468997955322,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0101",
+        "rerank_score": -5.753744125366211,
+        "pages": [
+          "PDF p.19"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0089",
+        "rerank_score": -5.754227638244629,
+        "pages": [
+          "586",
+          "PDF p.18"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0019",
+        "rerank_score": -5.848934650421143,
+        "pages": [
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0014",
+        "rerank_score": -5.913146018981934,
+        "pages": [
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0055",
+        "rerank_score": -6.353219032287598,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0017",
+        "rerank_score": -6.35974645614624,
+        "pages": [
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0087",
+        "rerank_score": -6.6480326652526855,
+        "pages": [
+          "PDF p.16"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0027",
+        "rerank_score": -6.6717329025268555,
+        "pages": [
+          "586"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0052",
+        "rerank_score": -6.75412130355835,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0063",
+        "rerank_score": -6.998125076293945,
+        "pages": [
+          "PDF p.11"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0061",
+        "rerank_score": -7.0525031089782715,
+        "pages": [
+          "PDF p.10"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0003",
+        "rerank_score": -7.188570022583008,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0069",
+        "rerank_score": -7.259218692779541,
+        "pages": [
+          "PDF p.11"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0060",
+        "rerank_score": -7.696514129638672,
+        "pages": [
+          "PDF p.10"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0011",
+        "rerank_score": -7.700119972229004,
+        "pages": [
+          "583"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "chunk_id": "haase2023:c0005",
+        "rerank_score": -0.636206865310669,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0042",
+        "rerank_score": -1.1999025344848633,
+        "pages": [
+          "PDF p.8"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0064",
+        "rerank_score": -2.348083019256592,
+        "pages": [
+          "PDF p.11"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0088",
+        "rerank_score": -2.6097071170806885,
+        "pages": [
+          "PDF p.16",
+          "PDF p.17"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0010",
+        "rerank_score": -2.7267074584960938,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0092",
+        "rerank_score": -2.7995808124542236,
+        "pages": [
+          "PDF p.20"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0049",
+        "rerank_score": -2.95410418510437,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0024",
+        "rerank_score": -3.140336036682129,
+        "pages": [
+          "585"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0002",
+        "rerank_score": -3.2523608207702637,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0019",
+        "rerank_score": -3.314077138900757,
+        "pages": [
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0043",
+        "rerank_score": -3.3425686359405518,
+        "pages": [
+          "PDF p.8"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0052",
+        "rerank_score": -3.3706142902374268,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0079",
+        "rerank_score": -3.388510227203369,
+        "pages": [
+          "583",
+          "PDF p.13"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0053",
+        "rerank_score": -3.451655387878418,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0039",
+        "rerank_score": -3.5648112297058105,
+        "pages": [
+          "588"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0044",
+        "rerank_score": -3.595508098602295,
+        "pages": [
+          "PDF p.8"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0030",
+        "rerank_score": -3.618985652923584,
+        "pages": [
+          "587"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0006",
+        "rerank_score": -3.6789817810058594,
+        "pages": [
+          "582",
+          "583",
+          "586"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0093",
+        "rerank_score": -3.680736541748047,
+        "pages": [
+          "PDF p.20",
+          "PDF p.21"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0037",
+        "rerank_score": -3.7149229049682617,
+        "pages": [
+          "587"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0055",
+        "rerank_score": -3.8054025173187256,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0058",
+        "rerank_score": -3.9043431282043457,
+        "pages": [
+          "PDF p.10"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0045",
+        "rerank_score": -4.049076080322266,
+        "pages": [
+          "PDF p.8"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0004",
+        "rerank_score": -4.215733528137207,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0013",
+        "rerank_score": -4.284679889678955,
+        "pages": [
+          "583",
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0040",
+        "rerank_score": -4.28708028793335,
+        "pages": [
+          "588"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0041",
+        "rerank_score": -4.322210311889648,
+        "pages": [
+          "588"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0063",
+        "rerank_score": -4.452505111694336,
+        "pages": [
+          "PDF p.11"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0085",
+        "rerank_score": -4.589050769805908,
+        "pages": [
+          "PDF p.14",
+          "PDF p.15"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0097",
+        "rerank_score": -4.590435981750488,
+        "pages": [
+          "584",
+          "585"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "chunk_id": "haase2023:c0010",
+        "rerank_score": -2.4280600547790527,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0019",
+        "rerank_score": -2.5365796089172363,
+        "pages": [
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0088",
+        "rerank_score": -2.6948399543762207,
+        "pages": [
+          "PDF p.16",
+          "PDF p.17"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0079",
+        "rerank_score": -2.7285923957824707,
+        "pages": [
+          "583",
+          "PDF p.13"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0097",
+        "rerank_score": -4.17864990234375,
+        "pages": [
+          "584",
+          "585"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0100",
+        "rerank_score": -4.280365467071533,
+        "pages": [
+          "585",
+          "PDF p.17"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0002",
+        "rerank_score": -4.284627914428711,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0025",
+        "rerank_score": -4.777779579162598,
+        "pages": [
+          "585"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0013",
+        "rerank_score": -5.013138294219971,
+        "pages": [
+          "583",
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0076",
+        "rerank_score": -5.232266426086426,
+        "pages": [
+          "PDF p.13"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0027",
+        "rerank_score": -5.708539962768555,
+        "pages": [
+          "586"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0092",
+        "rerank_score": -5.868285655975342,
+        "pages": [
+          "PDF p.20"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0003",
+        "rerank_score": -6.033387184143066,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0033",
+        "rerank_score": -7.64058780670166,
+        "pages": [
+          "587"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0053",
+        "rerank_score": -8.041152954101562,
+        "pages": [
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0089",
+        "rerank_score": -8.166379928588867,
+        "pages": [
+          "586",
+          "PDF p.18"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0011",
+        "rerank_score": -9.015594482421875,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0101",
+        "rerank_score": -9.071340560913086,
+        "pages": [
+          "PDF p.19"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0060",
+        "rerank_score": -9.14455795288086,
+        "pages": [
+          "PDF p.10"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0057",
+        "rerank_score": -9.385444641113281,
+        "pages": [
+          "PDF p.10"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0030",
+        "rerank_score": -9.84538459777832,
+        "pages": [
+          "587"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0048",
+        "rerank_score": -10.174111366271973,
+        "pages": [
+          "PDF p.8",
+          "PDF p.9"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0007",
+        "rerank_score": -10.182884216308594,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0008",
+        "rerank_score": -10.193248748779297,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0014",
+        "rerank_score": -10.193914413452148,
+        "pages": [
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0005",
+        "rerank_score": -10.193941116333008,
+        "pages": [
+          "582"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0043",
+        "rerank_score": -10.193960189819336,
+        "pages": [
+          "PDF p.8"
+        ]
+      }
+    ],
+    "causal": [
+      {
+        "chunk_id": "haase2023:c0092",
+        "rerank_score": -6.44275426864624,
+        "pages": [
+          "PDF p.20"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0079",
+        "rerank_score": -10.130516052246094,
+        "pages": [
+          "583",
+          "PDF p.13"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0089",
+        "rerank_score": -10.142295837402344,
+        "pages": [
+          "586",
+          "PDF p.18"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0100",
+        "rerank_score": -10.179638862609863,
+        "pages": [
+          "585",
+          "PDF p.17"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0019",
+        "rerank_score": -10.187521934509277,
+        "pages": [
+          "584"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0011",
+        "rerank_score": -10.191669464111328,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0010",
+        "rerank_score": -10.193300247192383,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0008",
+        "rerank_score": -10.193958282470703,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0006",
+        "rerank_score": -10.194659233093262,
+        "pages": [
+          "582",
+          "583",
+          "586"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0007",
+        "rerank_score": -10.19485092163086,
+        "pages": [
+          "583"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0076",
+        "rerank_score": -10.194963455200195,
+        "pages": [
+          "PDF p.13"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0077",
+        "rerank_score": -10.194963455200195,
+        "pages": [
+          "PDF p.13"
+        ]
+      },
+      {
+        "chunk_id": "haase2023:c0005",
+        "rerank_score": -10.195287704467773,
+        "pages": [
+          "582"
+        ]
+      }
+    ]
+  }
+}

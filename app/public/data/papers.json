@@ -1,0 +1,43 @@
+[
+  {
+    "id": "johnson2008",
+    "citation": "Johnson PTJ, Olden JD, Vander Zanden MJ (2008). Dam invaders: impoundments facilitate biological invasions into freshwaters. Frontiers in Ecology and the Environment 6(7): 357-363.",
+    "doi": "10.1890/070156",
+    "url": "https://doi.org/10.1890/070156",
+    "open_access": false,
+    "license": "© publisher, not redistributed",
+    "expert_annotation": {
+      "source": "Hi-K_Disturbance.xlsx",
+      "verdict": "Supported",
+      "measure_of_disturbance": "comparison of impoundments and natural lakes",
+      "type_of_disturbance": "Others",
+      "direct_anthropogenic": "Yes",
+      "measure_of_invasion_success": "Establishment success"
+    }
+  },
+  {
+    "id": "kang2007",
+    "citation": "Kang M, Ciborowski JJH, Johnson LB (2007). The influence of anthropogenic disturbance and environmental suitability on the distribution of the nonindigenous amphipod Echinogammarus ischnus at Laurentian Great Lakes coastal margins. Journal of Great Lakes Research 33(Special Issue 3): 198-210.",
+    "doi": "10.3394/0380-1330(2007)33[198:TIOADA]2.0.CO;2",
+    "url": "https://doi.org/10.3394/0380-1330(2007)33[198:TIOADA]2.0.CO;2",
+    "open_access": false,
+    "license": "© publisher, not redistributed",
+    "expert_annotation": {
+      "source": "Hi-K_Disturbance.xlsx",
+      "verdict": "Questioned",
+      "measure_of_disturbance": "nutrient input, N and P load, agricultural land area, human population density, overall pollution loading",
+      "type_of_disturbance": "Others",
+      "direct_anthropogenic": "Yes",
+      "measure_of_invasion_success": "Abundance/density of exotic species"
+    }
+  },
+  {
+    "id": "haase2023",
+    "citation": "Haase P, Bowler DE, Baker NJ, et al. (2023). The recovery of European freshwater biodiversity has come to a halt. Nature 620: 582-588.",
+    "doi": "10.1038/s41586-023-06400-1",
+    "url": "https://doi.org/10.1038/s41586-023-06400-1",
+    "open_access": true,
+    "license": "CC BY 4.0",
+    "expert_annotation": null
+  }
+]

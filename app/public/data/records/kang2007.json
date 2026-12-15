@@ -1,0 +1,2587 @@
+{
+  "doc_id": "kang2007",
+  "groups": {
+    "H": {
+      "fields": {
+        "stated": {
+          "value": "Evidence that E. ischnus is limited to relatively disturbed locations, characterized by association with anthropogenic stressors, will support the disturbance hypothesis.",
+          "status": "reported",
+          "confidence": 1.0,
+          "note": "The authors explicitly state the prediction that would support the disturbance hypothesis.",
+          "provenance": [
+            {
+              "quote": "Evidence that E. ischnus is limited to relatively\ndisturbed locations, characterized by association\nwith anthropogenic stressors, will support the dis-\nturbance hypothesis.",
+              "chunk_id": "kang2007:c0007",
+              "block_id": "kang2007:p6:b002",
+              "page_pdf": 6,
+              "page_journal": 200,
+              "page_label": "200",
+              "section": "INTRODUCTION",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                126.41250000000001,
+                293.88750000000005,
+                232.83749999999998
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quote states the extracted value verbatim, apart from line wrapping and hyphenation, and explicitly identifies what evidence would support the disturbance hypothesis."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "Evidence that E. ischnus is limited to relatively disturbed locations, characterized by association with anthropogenic stressors, will support the disturbance hypothesis.",
+            "agreement": "equivalent",
+            "reason": "The candidate exactly matches the reference, stating that E. ischnus being limited to relatively disturbed locations associated with anthropogenic stressors would support the disturbance hypothesis."
+          }
+        },
+        "normalized": {
+          "value": "Disturbance from land-based anthropogenic activities increases the likelihood of E. ischnus establishment at Laurentian Great Lakes coastal margins because disturbance reduces biotic resistance.",
+          "status": "inferred",
+          "confidence": 0.88,
+          "note": "The directional formulation combines the explicit distributional prediction with the study system and the hypothesized biotic resistance mechanism.",
+          "provenance": [
+            {
+              "quote": "We assessed the influ-\nence of land-based anthropogenic activities on the\ndistribution of the established NIS in adjacent\nreceiving waters, to test whether disturbance as a\nconsequence of anthropogenic activity or environ-\nmental conditions better accounted for its local oc-\ncurrence.",
+              "chunk_id": "kang2007:c0007",
+              "block_id": "kang2007:p5:b006",
+              "page_pdf": 5,
+              "page_journal": 199,
+              "page_label": "199",
+              "section": "INTRODUCTION",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                559.3875,
+                558.4124999999999,
+                726.0
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Evidence that E. ischnus is limited to relatively\ndisturbed locations, characterized by association\nwith anthropogenic stressors, will support the dis-\nturbance hypothesis.",
+              "chunk_id": "kang2007:c0007",
+              "block_id": "kang2007:p6:b002",
+              "page_pdf": 6,
+              "page_journal": 200,
+              "page_label": "200",
+              "section": "INTRODUCTION",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                126.41250000000001,
+                293.88750000000005,
+                232.83749999999998
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Biotic resistance to nonindigenous species establishment is thought to be\ngreater in communities that have not been disturbed by human activities.",
+              "chunk_id": "kang2007:c0002",
+              "block_id": "kang2007:p4:b009",
+              "page_pdf": 4,
+              "page_journal": 198,
+              "page_label": "198",
+              "section": "The Influence of Anthropogenic Disturbance and Environmental Suitability on the Distribution of the Nonindigenous Amphipod Echinogammarus ischnus at Laurentian Great Lakes Coastal Margins",
+              "label": null,
+              "bbox": [
+                83.69999999999999,
+                352.61249999999995,
+                528.8625,
+                544.2
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "at 97 sites across the Laurentian Great Lakes\ncoastal margins influenced by varying types and levels of anthropogenic stress.",
+              "chunk_id": "kang2007:c0002",
+              "block_id": "kang2007:p4:b009",
+              "page_pdf": 4,
+              "page_journal": 198,
+              "page_label": "198",
+              "section": "The Influence of Anthropogenic Disturbance and Environmental Suitability on the Distribution of the Nonindigenous Amphipod Echinogammarus ischnus at Laurentian Great Lakes Coastal Margins",
+              "label": null,
+              "bbox": [
+                83.69999999999999,
+                352.61249999999995,
+                528.8625,
+                544.2
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The claim that disturbance increases the likelihood of E. ischnus establishment; the stated test concerns local occurrence of an already established species.",
+              "The claim that reduced biotic resistance explains E. ischnus establishment in this system; the quotes present lower biotic resistance in disturbed communities as a general expectation, not a species-specific mechanism."
+            ],
+            "reason": "The quotes support the disturbance hypothesis as a prediction that E. ischnus occurs at relatively disturbed Laurentian Great Lakes coastal sites, but they do not equate local occurrence with establishment or explicitly link the predicted distribution to reduced biotic resistance."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": "A non-native amphipod occurs preferentially at coastal sites with higher land-based anthropogenic stress, because stress weakens biotic resistance.",
+            "agreement": "equivalent",
+            "reason": "Both state that land-based anthropogenic stress or disturbance increases the non-native amphipod’s establishment or occurrence at coastal sites by weakening biotic resistance. The candidate specifies the species and region, consistent with the reference."
+          }
+        },
+        "relation_note": {
+          "value": "The study narrows disturbance to land-based anthropogenic stressors and assesses establishment success through the local occurrence of E. ischnus. It predicts restriction to relatively disturbed locations rather than merely greater invasion success there, and tests this against environmental suitability, which predicts occurrence wherever habitat supports G. fasciatus, independently of anthropogenic stressors.",
+          "status": "inferred",
+          "confidence": 0.95,
+          "note": "The comparison identifies the study's narrower disturbance concept, species-specific occurrence criterion, stronger restriction prediction, and explicit competing hypothesis.",
+          "provenance": [
+            {
+              "quote": "We assessed the influ-\nence of land-based anthropogenic activities on the\ndistribution of the established NIS in adjacent\nreceiving waters, to test whether disturbance as a\nconsequence of anthropogenic activity or environ-\nmental conditions better accounted for its local oc-\ncurrence.",
+              "chunk_id": "kang2007:c0007",
+              "block_id": "kang2007:p5:b006",
+              "page_pdf": 5,
+              "page_journal": 199,
+              "page_label": "199",
+              "section": "INTRODUCTION",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                559.3875,
+                558.4124999999999,
+                726.0
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Evidence that E. ischnus is limited to relatively\ndisturbed locations, characterized by association\nwith anthropogenic stressors, will support the dis-\nturbance hypothesis.",
+              "chunk_id": "kang2007:c0007",
+              "block_id": "kang2007:p6:b002",
+              "page_pdf": 6,
+              "page_journal": 200,
+              "page_label": "200",
+              "section": "INTRODUCTION",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                126.41250000000001,
+                293.88750000000005,
+                232.83749999999998
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Alternatively, a finding of E.\nischnus at all sites with suitable habitat (those sup-\nporting G. fasciatus), independent of the spatial dis-\ntribution of anthropogenic stressors, will better\nsupport the hypothesis that local environmental\nconditions determine establishment success.",
+              "chunk_id": "kang2007:c0007",
+              "block_id": "kang2007:p6:b002",
+              "page_pdf": 6,
+              "page_journal": 200,
+              "page_label": "200",
+              "section": "INTRODUCTION",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                126.41250000000001,
+                293.88750000000005,
+                232.83749999999998
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes identify land-based anthropogenic activity as the source of disturbance and local occurrence of E. ischnus as the outcome. They contrast restriction to relatively disturbed sites with occurrence at all sites supporting G. fasciatus, regardless of the spatial distribution of anthropogenic stressors."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "Framed explicitly as Elton's biotic-resistance version of the disturbance hypothesis and tested against a rival: the environmental suitability hypothesis.",
+            "agreement": "partial",
+            "reason": "The candidate captures the comparison with the environmental suitability hypothesis, but adds substantive claims about disturbance being limited to land-based anthropogenic stressors and about how invasion success and occurrence are defined. These differences are not stated in the reference."
+          }
+        }
+      }
+    },
+    "O": {
+      "fields": {
+        "disturbance_variable": {
+          "value": "Principal component scores derived from geospatially referenced measurements of 207 stressor variables per drainage basin. Five stressor gradients represented overall nutrient input, nitrogen and phosphorus load transported from the adjacent coastal watershed, agricultural land area, human population density, and overall pollution loading. A sixth variable, Relmax, was the highest stressor principal component score at each site. Stratified-random sampling covered the full range of stress intensities.",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Disturbance was operationalized as continuous stressor scores rather than disturbed/undisturbed categories. Physical units for the underlying measurements are not specified in the supplied evidence.",
+          "provenance": [
+            {
+              "quote": "A stratified-random design was employed such\nthat the total number of segments sampled encom-\npassed the full range of intensity of each of six\nclasses of stress ascertained from geospatially refer-\nenced measurements of 207 stressor variables in\neach drainage basin (Danz et al. 2005).",
+              "chunk_id": "kang2007:c0014",
+              "block_id": "kang2007:p7:b004",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                293.17499999999995,
+                295.42499999999995,
+                689.7375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Our study used the five specific stressor\nvariables that summarized most of the variability of\neach principal component: overall nutrient input,\nnitrogen and phosphorus load transported from the\nadjacent coastal watershed, agricultural land area,\nhuman population density, and overall pollution\nloading.",
+              "chunk_id": "kang2007:c0014",
+              "block_id": "kang2007:p7:b004",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                293.17499999999995,
+                295.42499999999995,
+                689.7375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "An additional variable that summarized the\nsite-specific dominant stress value (i.e., “Relmax”-\nthe single highest principal component score of all\nstressor variables influencing a particular site) was\nalso used in analyses.",
+              "chunk_id": "kang2007:c0014",
+              "block_id": "kang2007:p7:b004",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                293.17499999999995,
+                295.42499999999995,
+                689.7375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "E. ischnus presence/absence (coded 1/0, respec-\ntively) site values were regressed against the princi-\npal component scores for each of the six stressor\nvariables using simple logistic regression.",
+              "chunk_id": "kang2007:c0020",
+              "block_id": "kang2007:p8:b007",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                315.6,
+                285.9375,
+                558.4124999999999,
+                504.15000000000003
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes identify 207 geospatially referenced stressor measurements per drainage basin, list the five named stressor variables, and confirm that principal component scores were used in the analysis. They explicitly define Relmax as the highest stressor principal component score at a site and state that stratified-random sampling covered the full intensity range of each of the six stress classes."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The extraction identifies the basin-scale measurements but omits Danz et al. (2005), the cited source for the stressor data and PCA measures."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": "Principal-component scores of 5 land-based stressors (overall nutrient input, N and P load, agricultural land area, human population density, overall pollution loading) plus site-specific dominant stress (Relmax)",
+            "agreement": "equivalent",
+            "reason": "The candidate includes the five land-based stressors represented by principal-component scores and the site-specific dominant stress (Relmax). Its additional detail about the source measurements, watershed loads, and sampling does not conflict with the reference."
+          }
+        },
+        "invasion_success_variable": {
+          "value": "Site-level presence/absence (coded 1/0) of the nonindigenous amphipod Echinogammarus ischnus. Presence required one or more individuals in at least one sample. Disturbance regressions were restricted to sites where Gammarus fasciatus was also collected.",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Local occurrence was the invasion-success response, not abundance, richness or temporal change.",
+          "provenance": [
+            {
+              "quote": "the nonindigenous amphipod, Echinogammarus ischnus Stebbing, 1899, in co-occurrence with a\nwidespread amphipod, Gammarus fasciatus Say, 1818, at 97 sites across the Laurentian Great Lakes\ncoastal margins influenced by varying types and levels of anthropogenic stress.",
+              "chunk_id": "kang2007:c0002",
+              "block_id": "kang2007:p4:b009",
+              "page_pdf": 4,
+              "page_journal": 198,
+              "page_label": "198",
+              "section": "The Influence of Anthropogenic Disturbance and Environmental Suitability on the Distribution of the Nonindigenous Amphipod Echinogammarus ischnus at Laurentian Great Lakes Coastal Margins",
+              "label": null,
+              "bbox": [
+                83.69999999999999,
+                352.61249999999995,
+                528.8625,
+                544.2
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "A taxon was deemed present at a site if one or\nmore individuals occurred in at least one sample.",
+              "chunk_id": "kang2007:c0019",
+              "block_id": "kang2007:p8:b004",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                485.70000000000005,
+                295.42499999999995,
+                724.95
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "To test the disturbance hypothesis, simple and\nmultiple logistic regression analyses were per-\nformed on occurrence records for E. ischnus data at\nsites from which G. fasciatus were also collected.",
+              "chunk_id": "kang2007:c0020",
+              "block_id": "kang2007:p8:b007",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                315.6,
+                285.9375,
+                558.4124999999999,
+                504.15000000000003
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "E. ischnus presence/absence (coded 1/0, respec-\ntively) site values were regressed against the princi-\npal component scores for each of the six stressor\nvariables using simple logistic regression.",
+              "chunk_id": "kang2007:c0020",
+              "block_id": "kang2007:p8:b007",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                315.6,
+                285.9375,
+                558.4124999999999,
+                504.15000000000003
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes identify E. ischnus as a nonindigenous amphipod, explicitly describe its site-level presence/absence coding as 1/0, define presence as one or more individuals in at least one sample, and state that the disturbance regressions used only sites where G. fasciatus was also collected."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "Presence/absence of E. ischnus at sites with suitable habitat (sites occupied by native G. fasciatus)",
+            "agreement": "equivalent",
+            "reason": "Both describe site-level presence/absence of Echinogammarus ischnus, assessed at sites where the native Gammarus fasciatus was present. The candidate adds the coding and detection criterion without changing the response."
+          }
+        },
+        "covariates": {
+          "value": [
+            "Gammarus fasciatus presence as an indicator of potentially suitable habitat and a site-selection control for disturbance regressions.",
+            "Dreissenid mussel presence/absence as a co-occurrence variable in separate association analyses.",
+            "Lake and coastal hydrogeomorphic type as analytical strata."
+          ],
+          "status": "reported",
+          "confidence": 0.98,
+          "note": "These were habitat controls, separately tested biotic associations and analytical strata, not additional predictors in the multiple logistic regression.",
+          "provenance": [
+            {
+              "quote": "habitat potentially\nsuitable for E. ischnus was defined as those sites\noccupied by G. fasciatus to test the disturbance and\nenvironmental suitability hypotheses.",
+              "chunk_id": "kang2007:c0011",
+              "block_id": "kang2007:p6:b011",
+              "page_pdf": 6,
+              "page_journal": 200,
+              "page_label": "200",
+              "section": "Study Organisms",
+              "label": null,
+              "bbox": [
+                315.6,
+                581.0999999999999,
+                558.375,
+                726.0374999999999
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "To test the disturbance hypothesis, simple and\nmultiple logistic regression analyses were per-\nformed on occurrence records for E. ischnus data at\nsites from which G. fasciatus were also collected.",
+              "chunk_id": "kang2007:c0020",
+              "block_id": "kang2007:p8:b007",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                315.6,
+                285.9375,
+                558.4124999999999,
+                504.15000000000003
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "frequency analyses (Yates corrected Chi-\nsquare analysis of presence/absence data, with one\ndegree of freedom) were also conducted to quantify\nthe strength of association between dreissenids and\neach gammarid taxon.",
+              "chunk_id": "kang2007:c0020",
+              "block_id": "kang2007:p8:b006",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                114.5625,
+                558.4124999999999,
+                283.79999999999995
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Data were examined at the basin scale,\nlake-by-lake, by coastal hydrogeomorphic type, and\nfinally, at the microhabitat (individual sample loca-\ntion) scale.",
+              "chunk_id": "kang2007:c0021",
+              "block_id": "kang2007:p8:b008",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                317.17499999999995,
+                506.51250000000005,
+                558.3375000000001,
+                564.2625
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes define potentially suitable habitat by G. fasciatus presence and restrict the disturbance regressions to sites where it was collected. They also describe separate presence/absence association tests for dreissenids and analyses by lake and coastal hydrogeomorphic type."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 3,
+            "completeness": 5,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "Gammarus fasciatus presence restricted which sites entered the disturbance regressions; it was not a fitted predictor.",
+              "Dreissenid presence was tested separately, and lake and coastal hydrogeomorphic type defined analysis groupings. Neither is shown to be a covariate in the disturbance regressions."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": [
+              "co-occurrence with G. fasciatus (habitat suitability proxy)",
+              "co-occurrence with Dreissena spp. (facilitation)",
+              "hydrogeomorphic type"
+            ],
+            "agreement": "equivalent",
+            "reason": "The candidate captures all three reference covariates: G. fasciatus co-occurrence as a habitat-suitability proxy, Dreissenid co-occurrence, and hydrogeomorphic type. The added detail about their analytical roles is consistent."
+          }
+        },
+        "methods": {
+          "value": [
+            "Principal components analysis to reduce geospatial stressor variables.",
+            "Simple logistic regression of E. ischnus presence/absence against each of the six stressor scores at G. fasciatus sites.",
+            "Multiple logistic regression of the five individual stressor measures simultaneously, excluding Relmax.",
+            "Yates-corrected Chi-square tests of taxon presence/absence associations with one degree of freedom; heterogeneity tests of co-occurrence among lakes and hydrogeomorphic types.",
+            "Hierarchical analysis at basin, individual lake, coastal hydrogeomorphic type and microhabitat (individual sample location) scales.",
+            "Holm modified Bonferroni correction to control study-wide Type I error at 0.05."
+          ],
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Logistic regressions directly tested the disturbance hypothesis. Taxon association tests complemented these analyses by examining environmental suitability and co-occurrence. The hierarchical scales describe the overall analytical approach.",
+          "provenance": [
+            {
+              "quote": "Principal\ncomponents analysis was used to reduce the total\nnumber of stressor variables to a smaller suite rep-\nresenting six distinct classes of anthropogenic ac-\ntivities:",
+              "chunk_id": "kang2007:c0014",
+              "block_id": "kang2007:p7:b004",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                293.17499999999995,
+                295.42499999999995,
+                689.7375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "To test the disturbance hypothesis, simple and\nmultiple logistic regression analyses were per-\nformed on occurrence records for E. ischnus data at\nsites from which G. fasciatus were also collected.",
+              "chunk_id": "kang2007:c0020",
+              "block_id": "kang2007:p8:b007",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                315.6,
+                285.9375,
+                558.4124999999999,
+                504.15000000000003
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "E. ischnus presence/absence (coded 1/0, respec-\ntively) site values were regressed against the princi-\npal component scores for each of the six stressor\nvariables using simple logistic regression.",
+              "chunk_id": "kang2007:c0020",
+              "block_id": "kang2007:p8:b007",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                315.6,
+                285.9375,
+                558.4124999999999,
+                504.15000000000003
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Multiple\nlogistic regression analysis evaluated the simultane-\nous effect of the five single stressor measures. The\nRelmax stressor variable was not included in the\nmultiple regression analysis since it already com-\nbines effects of the various stressors.",
+              "chunk_id": "kang2007:c0020",
+              "block_id": "kang2007:p8:b007",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                315.6,
+                285.9375,
+                558.4124999999999,
+                504.15000000000003
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The associations\nwere examined using frequency analyses (Yates\ncorrected Chi-square analysis of presence/absence\ndata, with one degree of freedom). Differences in\ndegree of co-occurrence among lakes and hydroge-\nomorphic types were assessed using heterogeneity\ntests.",
+              "chunk_id": "kang2007:c0019",
+              "block_id": "kang2007:p8:b004",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                485.70000000000005,
+                295.42499999999995,
+                724.95
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "We used a hierarchical approach to test the hy-\npotheses. Data were examined at the basin scale,\nlake-by-lake, by coastal hydrogeomorphic type, and\nfinally, at the microhabitat (individual sample loca-\ntion) scale.",
+              "chunk_id": "kang2007:c0021",
+              "block_id": "kang2007:p8:b008",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                317.17499999999995,
+                506.51250000000005,
+                558.3375000000001,
+                564.2625
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "A modified Bonferroni correction (Holm 1979)\nwas used to adjust the study-wide Type I error to\n0.05.",
+              "chunk_id": "kang2007:c0021",
+              "block_id": "kang2007:p8:b009",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Statistical Analyses",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                567.5625,
+                558.375,
+                625.9124999999999
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The characterization of the stressor variables reduced by principal components analysis as geospatial."
+            ],
+            "reason": "The quotes explicitly support the principal components analysis, both logistic regression specifications, the chi-square and heterogeneity tests, the hierarchical scales, and the Holm correction at 0.05. They do not state that the stressor variables were geospatial."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 4,
+            "completeness": 5,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The chi-square and heterogeneity tests assessed taxon associations and co-occurrence, complementing rather than directly testing the disturbance–invasion relationship. The logistic regressions were the direct tests."
+            ]
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": [
+              "simple and multiple logistic regression on stressor PC scores",
+              "Yates-corrected chi-square co-occurrence tests",
+              "hierarchical scales: basin, lake, hydrogeomorphic type, microhabitat",
+              "Holm-Bonferroni correction"
+            ],
+            "agreement": "equivalent",
+            "reason": "The candidate includes all reference methods: simple and multiple logistic regression on stressor scores, Yates-corrected chi-square co-occurrence tests, analysis at the specified hierarchical scales, and Holm-Bonferroni correction. The added methodological detail is consistent with the reference."
+          }
+        }
+      }
+    },
+    "C": {
+      "fields": {
+        "ecosystem": {
+          "value": "Great Lakes coastal margins: high-energy shorelines, low-energy shorelines/embayments, coastal wetlands, and river-influenced wetlands.",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Protected wetlands were sampled but excluded from the focal analysis.",
+          "provenance": [
+            {
+              "quote": "Non-wetland areas were\nidentified as being either high-energy shoreline, or\nlow-energy shoreline/embayments.",
+              "chunk_id": "kang2007:c0015",
+              "block_id": "kang2007:p7:b006",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                90.44999999999999,
+                558.4124999999999,
+                233.32500000000002
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Three func-\ntional groups of wetlands were identified: coastal\nwetlands (i.e., wetlands occurring along open\nshorelines, unrestricted bays, or shallow, sloping\nbeaches); river-influenced wetlands (i.e., river\ndeltas, restricted riverine, and lake connected inland\ntypes); and protected wetlands",
+              "chunk_id": "kang2007:c0015",
+              "block_id": "kang2007:p7:b006",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                90.44999999999999,
+                558.4124999999999,
+                233.32500000000002
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Samples from Lake Superior and protected wet-\nlands were not included because it is unclear\nwhether E. ischnus is able to persist in Lake Supe-\nrior",
+              "chunk_id": "kang2007:c0015",
+              "block_id": "kang2007:p7:b007",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                315.6,
+                235.5,
+                558.4124999999999,
+                427.20000000000005
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The Great Lakes regional scope of the included sampling sites."
+            ],
+            "reason": "The quotes identify all four listed ecosystem types and explicitly exclude protected wetlands. They name Lake Superior only as an exclusion and do not specify where the included sites were located."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": "Great Lakes coastal margins: high-energy shorelines, embayments, coastal and river-influenced wetlands",
+            "agreement": "equivalent",
+            "reason": "The candidate includes the same Great Lakes coastal ecosystem types as the reference; its more explicit mention of low-energy shorelines is consistent with embayments."
+          }
+        },
+        "taxa": {
+          "value": [
+            "Echinogammarus ischnus",
+            "Gammarus fasciatus",
+            "Dreissena spp."
+          ],
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Echinogammarus ischnus was the focal nonindigenous amphipod; Gammarus fasciatus and Dreissena spp. were central to the co-occurrence analyses.",
+          "provenance": [
+            {
+              "quote": "distribution of the nonindigenous amphipod, Echinogammarus ischnus Stebbing, 1899, in co-occurrence with a\nwidespread amphipod, Gammarus fasciatus Say, 1818, at 97 sites across the Laurentian Great Lakes\ncoastal margins influenced by varying types and levels of anthropogenic stress.",
+              "chunk_id": "kang2007:c0002",
+              "block_id": "kang2007:p4:b009",
+              "page_pdf": 4,
+              "page_journal": 198,
+              "page_label": "198",
+              "section": "The Influence of Anthropogenic Disturbance and Environmental Suitability on the Distribution of the Nonindigenous Amphipod Echinogammarus ischnus at Laurentian Great Lakes Coastal Margins",
+              "label": null,
+              "bbox": [
+                83.69999999999999,
+                352.61249999999995,
+                528.8625,
+                544.2
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "TABLE 1. Representation of sites with presence\nof E. ischnus (E), G. fasciatus (G), and Dreissena\nspp. (D).",
+              "chunk_id": "kang2007:c0024",
+              "block_id": "kang2007:p9:b001",
+              "page_pdf": 9,
+              "page_journal": 203,
+              "page_label": "203",
+              "section": "Distribution and Associations among Taxa",
+              "label": "Table 1",
+              "bbox": [
+                52.574999999999996,
+                90.26249999999999,
+                295.38750000000005,
+                172.3125
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The study description names Echinogammarus ischnus as the nonindigenous amphipod studied and Gammarus fasciatus as its co-occurring taxon. Table 1 includes both amphipods and Dreissena spp. in the analysis of site presence and associations among taxa."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": [
+              "Echinogammarus ischnus (non-native)",
+              "Gammarus fasciatus (native)",
+              "Dreissena polymorpha and D. bugensis (non-native)"
+            ],
+            "agreement": "partial",
+            "reason": "The candidate includes both amphipod species, but “Dreissena spp.” does not specify the two central non-native taxa, D. polymorpha and D. bugensis."
+          }
+        },
+        "region": {
+          "value": "U.S. coastline of the Laurentian Great Lakes: Lakes Michigan, Huron, Erie, and Ontario.",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Lake Superior was excluded from the focal basinwide analysis.",
+          "provenance": [
+            {
+              "quote": "Amphipods were sampled at a total of 149 sites\ndistributed across the U.S. coastline of the Great\nLakes between June and September, 2002 through\n2004 (34 in Lake Superior, 42 in Lake Michigan, 28\nin Lake Huron, 23 in Lake Erie, and 23 in Lake On-\ntario).",
+              "chunk_id": "kang2007:c0015",
+              "block_id": "kang2007:p7:b007",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                315.6,
+                235.5,
+                558.4124999999999,
+                427.20000000000005
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Samples from Lake Superior and protected wet-\nlands were not included because it is unclear\nwhether E. ischnus is able to persist in Lake Supe-\nrior",
+              "chunk_id": "kang2007:c0015",
+              "block_id": "kang2007:p7:b007",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                315.6,
+                235.5,
+                558.4124999999999,
+                427.20000000000005
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "at 97 sites across the Laurentian Great Lakes\ncoastal margins influenced by varying types and levels of anthropogenic stress.",
+              "chunk_id": "kang2007:c0002",
+              "block_id": "kang2007:p4:b009",
+              "page_pdf": 4,
+              "page_journal": 198,
+              "page_label": "198",
+              "section": "The Influence of Anthropogenic Disturbance and Environmental Suitability on the Distribution of the Nonindigenous Amphipod Echinogammarus ischnus at Laurentian Great Lakes Coastal Margins",
+              "label": null,
+              "bbox": [
+                83.69999999999999,
+                352.61249999999995,
+                528.8625,
+                544.2
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "Sampling took place along the U.S. coastline of the Laurentian Great Lakes. The quotes explicitly exclude Lake Superior samples from the analysis, leaving Lakes Michigan, Huron, Erie, and Ontario."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "U.S. coastline of the Laurentian Great Lakes (Michigan, Huron, Erie, Ontario)",
+            "agreement": "equivalent",
+            "reason": "Both identify the U.S. coastline of the Laurentian Great Lakes, specifically Michigan, Huron, Erie, and Ontario."
+          }
+        },
+        "time": {
+          "value": "June through September, 2002 through 2004.",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "Sampling period for the GLEI survey; the ECCS sampling period is not specified in the supplied evidence.",
+          "provenance": [
+            {
+              "quote": "Amphipods were sampled at a total of 149 sites\ndistributed across the U.S. coastline of the Great\nLakes between June and September, 2002 through\n2004",
+              "chunk_id": "kang2007:c0015",
+              "block_id": "kang2007:p7:b007",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                315.6,
+                235.5,
+                558.4124999999999,
+                427.20000000000005
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quote states that sampling took place between June and September, 2002 through 2004."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "2002-2004",
+            "agreement": "equivalent",
+            "reason": "Both specify the sampling period as 2002–2004; the candidate adds the June–September seasonal detail."
+          }
+        },
+        "scale": {
+          "value": "97 basinwide sites analysed from 149 sampled; Lake Michigan (n = 39), Huron (n = 26), Erie (n = 14), and Ontario (n = 18). Additional co-occurrence analyses at the microhabitat scale (n = 925) and ECCS Lake Erie scale (n = 96).",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "The 97 basinwide sites constitute the focal study sample. Microhabitat and ECCS sample sizes are reported separately rather than added to the basinwide total.",
+          "provenance": [
+            {
+              "quote": "Amphipods were sampled at a total of 149 sites\ndistributed across the U.S. coastline of the Great\nLakes between June and September, 2002 through\n2004",
+              "chunk_id": "kang2007:c0015",
+              "block_id": "kang2007:p7:b007",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                315.6,
+                235.5,
+                558.4124999999999,
+                427.20000000000005
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "This study uses data from 97 of these loca-\ntions, and they are referred to as “basin” data.",
+              "chunk_id": "kang2007:c0015",
+              "block_id": "kang2007:p7:b007",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                315.6,
+                235.5,
+                558.4124999999999,
+                427.20000000000005
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The sample\nsizes of the basinwide (n = 97 without Lake Supe-\nrior and protected wetlands), Lakes Michigan (n =\n39), Huron (n = 26), ECCS Lake Erie (n = 96),\nhigh-energy (n = 30), and coastal wetland (n = 28)\nscales provided suitable α-levels (0.75) for detec-\ntion of rare species",
+              "chunk_id": "kang2007:c0033",
+              "block_id": "kang2007:p9:b003",
+              "page_pdf": 9,
+              "page_journal": 203,
+              "page_label": "203",
+              "section": "Distribution and Associations among Taxa",
+              "label": null,
+              "bbox": [
+                52.650000000000006,
+                330.29999999999995,
+                298.5,
+                563.6624999999999
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The\nsmall sample sizes of Lakes Erie (n = 14), Ontario\n(n = 18), embayments (n = 15), and river-influenced\nwetlands (n = 24) resulted in analyses with low\npower to detect rare species.",
+              "chunk_id": "kang2007:c0033",
+              "block_id": "kang2007:p9:b003",
+              "page_pdf": 9,
+              "page_journal": 203,
+              "page_label": "203",
+              "section": "Distribution and Associations among Taxa",
+              "label": null,
+              "bbox": [
+                52.650000000000006,
+                330.29999999999995,
+                298.5,
+                563.6624999999999
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Row Microhabitat: Scale=Microhabitat; E and D=34; D only=99; E only=5; None=787; Total (n)=925; p=< 0.0005",
+              "chunk_id": "kang2007:c0053",
+              "block_id": "kang2007:p11:b011",
+              "page_pdf": 11,
+              "page_journal": 205,
+              "page_label": "205",
+              "section": "Amphipod-Dreissena spp. Co-occurrence",
+              "label": "Table 3",
+              "bbox": [
+                97.64999999999999,
+                554.0625,
+                513.2249999999999,
+                699.2625
+              ],
+              "match": "table_cells"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The claim that the ECCS Lake Erie dataset (n = 96) was used for a co-occurrence analysis."
+            ],
+            "reason": "The quotes support the basinwide and lake-specific counts and explicitly report a microhabitat co-occurrence analysis (n = 925). They give the ECCS Lake Erie sample size (n = 96) in a discussion of rare-species detection, but do not establish that those samples were used for a co-occurrence analysis."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The value captures the main sample sizes and analysis scales, but does not specify that sampling was along the U.S. Great Lakes coastline from June to September in 2002–2004 or include the sample sizes for the hydrogeomorphic strata."
+            ]
+          },
+          "flags": [
+            "support_not_full",
+            "parser_disagreement"
+          ],
+          "gold": {
+            "value": "97 GLEI sites (basin), 925 samples (microhabitat), plus 96 ECCS Lake Erie sites",
+            "agreement": "equivalent",
+            "reason": "The candidate reports the same 97 basinwide GLEI sites, 925 microhabitat samples, and 96 ECCS Lake Erie sites; it adds the basin site breakdown and notes that 149 sites were sampled, which does not conflict with the reference."
+          }
+        },
+        "design": {
+          "value": "Observational gradient survey with stratified-random site selection spanning six classes of anthropogenic stress and stratification by hydrogeomorphic type. Duplicate benthic samples were collected at two to four depth locations along two to six transects per site; one randomly selected sample of each duplicate was sorted.",
+          "status": "inferred",
+          "confidence": 0.89,
+          "note": "Observational gradient survey is inferred from the comparison of field samples across existing stress gradients. The stratified-random design and within-site sampling scheme are explicitly reported.",
+          "provenance": [
+            {
+              "quote": "A stratified-random design was employed such\nthat the total number of segments sampled encom-\npassed the full range of intensity of each of six\nclasses of stress ascertained from geospatially refer-\nenced measurements of 207 stressor variables in\neach drainage basin",
+              "chunk_id": "kang2007:c0014",
+              "block_id": "kang2007:p7:b004",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                293.17499999999995,
+                295.42499999999995,
+                689.7375
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Sampling locations were also classified and strat-\nified on the basis of their hydrogeomorphologic\nconnections with a Great Lake",
+              "chunk_id": "kang2007:c0015",
+              "block_id": "kang2007:p7:b005",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Sampling Design and Site Selection",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                691.7249999999999,
+                293.88750000000005,
+                726.0374999999999
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "we collected duplicate sam-\nples at two to four depth locations along each of\ntwo to six transects per site.",
+              "chunk_id": "kang2007:c0017",
+              "block_id": "kang2007:p7:b010",
+              "page_pdf": 7,
+              "page_journal": 201,
+              "page_label": "201",
+              "section": "Amphipod Collection",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                630.9375,
+                558.4124999999999,
+                725.9625000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "In the laboratory, one randomly selected sample\nof each duplicate from each zone of each transect\nwas sorted.",
+              "chunk_id": "kang2007:c0018",
+              "block_id": "kang2007:p8:b002",
+              "page_pdf": 8,
+              "page_journal": 202,
+              "page_label": "202",
+              "section": "Amphipod Collection",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                259.725,
+                295.42499999999995,
+                451.61249999999995
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "These hypotheses were evaluated by examining a\nsubset of zoobenthic samples collected at 149 loca-\ntions across the U.S. Great Lakes coastline, span-\nning gradients of stress, and a range of\nhydrogeomorphic characteristics.",
+              "chunk_id": "kang2007:c0008",
+              "block_id": "kang2007:p6:b003",
+              "page_pdf": 6,
+              "page_journal": 200,
+              "page_label": "200",
+              "section": "INTRODUCTION",
+              "label": null,
+              "bbox": [
+                52.650000000000006,
+                235.61249999999998,
+                295.42499999999995,
+                342.48749999999995
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The six stress classes were specifically anthropogenic."
+            ],
+            "reason": "The quotes support an observational gradient survey, stratified-random selection spanning six stress classes, hydrogeomorphic stratification, and the stated sampling and sorting scheme. They do not identify the stress classes as anthropogenic."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The value captures the site-selection and within-site sampling scheme but omits that the basin analysis used 97 of the 149 sampled sites, excluding Lake Superior sites and protected wetlands."
+            ]
+          },
+          "flags": [
+            "support_not_full"
+          ],
+          "gold": {
+            "value": "Observational, stratified-random sampling along stressor gradients",
+            "agreement": "equivalent",
+            "reason": "The candidate describes an observational survey using stratified-random site selection across anthropogenic stress gradients, matching the reference. The added sampling details do not conflict with it."
+          }
+        }
+      }
+    },
+    "E": {
+      "fields": {
+        "direction": {
+          "value": "contradicts",
+          "status": "reported",
+          "confidence": 0.99,
+          "note": "The authors explicitly reject support for the disturbance hypothesis. The observed pattern was independence from disturbance, not a negative relationship.",
+          "provenance": [
+            {
+              "quote": "Our results do not\nsupport the hypothesis that invasion is more likely\nto occur in locations influenced by the types of\nstressors examined in this study.",
+              "chunk_id": "kang2007:c0077",
+              "block_id": "kang2007:p14:b003",
+              "page_pdf": 14,
+              "page_journal": 208,
+              "page_label": "208",
+              "section": "CONCLUSIONS",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                342.11249999999995,
+                298.5,
+                535.125
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Overall, the presence or absence of E. ischnus at\nG. fasciatus sites was independent of the degree of\nanthropogenic stress.",
+              "chunk_id": "kang2007:c0070",
+              "block_id": "kang2007:p12:b010",
+              "page_pdf": 12,
+              "page_journal": 206,
+              "page_label": "206",
+              "section": "DISCUSSION",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                618.2625,
+                558.4124999999999,
+                726.1125
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The authors explicitly conclude that their results do not support higher invasion likelihood under the stressors examined, and they report that invader presence was independent of anthropogenic stress. This runs counter to the predicted positive relationship without implying a negative relationship."
+          },
+          "judge": {
+            "faithfulness": 3,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 2,
+            "calibration": 2,
+            "pass": false,
+            "issues": [
+              "The authors report no consistent association and conclude that their results do not support the hypothesis. The cited passages do not establish an opposite-direction effect, so 'contradicts' overstates the verdict."
+            ]
+          },
+          "flags": [
+            "judge_fail"
+          ],
+          "gold": {
+            "value": "contradicts",
+            "agreement": "equivalent",
+            "reason": "Both the reference and candidate state that the paper's evidence contradicts the claim."
+          }
+        },
+        "strength": {
+          "value": "moderate",
+          "status": "inferred",
+          "confidence": 0.78,
+          "note": "The broad geographic coverage and stress gradient support the overall finding, but limited detection power at smaller scales, sensitivity to multiple-testing correction and unavailable disturbance effect estimates prevent a strong rating.",
+          "provenance": [
+            {
+              "quote": "The geographic extent and range of stress cov-\nered by the 97 GLEI sites that we sampled is suit-\nable to test the disturbance and the environmental\nsuitability hypotheses (Fig. 2).",
+              "chunk_id": "kang2007:c0037",
+              "block_id": "kang2007:p9:b014",
+              "page_pdf": 9,
+              "page_journal": 203,
+              "page_label": "203",
+              "section": "Stressor Gradients",
+              "label": null,
+              "bbox": [
+                317.1,
+                679.3875,
+                558.4124999999999,
+                726.1875
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The Holm (1979) correction\nused to adjust the detection level for significance to\ncorrect for inflated Type I Error from the many\nsimple logistic regression analyses, rendered sev-\neral of what would have been nominally significant\n(p < 0.05) relationships nonsignificant.",
+              "chunk_id": "kang2007:c0070",
+              "block_id": "kang2007:p12:b010",
+              "page_pdf": 12,
+              "page_journal": 206,
+              "page_label": "206",
+              "section": "DISCUSSION",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                618.2625,
+                558.4124999999999,
+                726.1125
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Our power\nfor detection of species weakened for analyses per-\nformed at smaller spatial scales for which there\nwere smaller sample sizes (Lakes Erie and Ontario\nand specific hydrogeomorphic types).",
+              "chunk_id": "kang2007:c0033",
+              "block_id": "kang2007:p9:b003",
+              "page_pdf": 9,
+              "page_journal": 203,
+              "page_label": "203",
+              "section": "Distribution and Associations among Taxa",
+              "label": null,
+              "bbox": [
+                52.650000000000006,
+                330.29999999999995,
+                298.5,
+                563.6624999999999
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "We did not find any consistent association be-\ntween E. ischnus distribution in the Great Lakes\nand degree of stress contributed from the land to\ndrainage basin-scale habitats.",
+              "chunk_id": "kang2007:c0077",
+              "block_id": "kang2007:p14:b003",
+              "page_pdf": 14,
+              "page_journal": 208,
+              "page_label": "208",
+              "section": "CONCLUSIONS",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                342.11249999999995,
+                298.5,
+                535.125
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "unsupported",
+            "unsupported_parts": [
+              "The overall evidence-strength rating of \"moderate\"."
+            ],
+            "reason": "The quotes report 97 sampled sites, reduced power at smaller spatial scales, several associations losing statistical significance after correction, and no consistent association for the stated outcome. They report no effect sizes and do not establish an overall rating of moderate evidence strength."
+          },
+          "judge": {
+            "faithfulness": 3,
+            "relevance": 4,
+            "completeness": 3,
+            "precision": 3,
+            "calibration": 3,
+            "pass": false,
+            "issues": [
+              "The citations provide sample sizes, power limitations, and significance context, but no effect sizes for the stress–invasion relationship.",
+              "The basinwide sample of 97 sites does not by itself justify a 'moderate' rating: several relationships lost significance after correction, and the authors found no consistent association.",
+              "The highly significant association between the two amphipod species is a separate result and does not strengthen the evidence for a stress–invasion relationship."
+            ]
+          },
+          "flags": [
+            "support_not_full",
+            "judge_fail"
+          ],
+          "gold": {
+            "value": null,
+            "agreement": null,
+            "reason": null
+          }
+        },
+        "summary": {
+          "value": "E. ischnus occurrence at G. fasciatus sites was independent of anthropogenic stress, providing no consistent support for the disturbance hypothesis. The authors favored environmental suitability and facilitation by dreissenid mussels as explanations for its distribution at Great Lakes coastal margins.",
+          "status": "inferred",
+          "confidence": 0.98,
+          "note": "Synthesizes the reported disturbance result and the authors’ preferred explanation.",
+          "provenance": [
+            {
+              "quote": "Overall, the presence or absence of E. ischnus at\nG. fasciatus sites was independent of the degree of\nanthropogenic stress.",
+              "chunk_id": "kang2007:c0070",
+              "block_id": "kang2007:p12:b010",
+              "page_pdf": 12,
+              "page_journal": 206,
+              "page_label": "206",
+              "section": "DISCUSSION",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                618.2625,
+                558.4124999999999,
+                726.1125
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Our results do not\nsupport the hypothesis that invasion is more likely\nto occur in locations influenced by the types of\nstressors examined in this study.",
+              "chunk_id": "kang2007:c0077",
+              "block_id": "kang2007:p14:b003",
+              "page_pdf": 14,
+              "page_journal": 208,
+              "page_label": "208",
+              "section": "CONCLUSIONS",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                342.11249999999995,
+                298.5,
+                535.125
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Our results support the view that the biotic facilitation by dreissenid mussels and distribution of suit-\nable habitats better explain E. ischnus’ distribution at Laurentian Great Lakes coastal margins than\nanthropogenic disturbance.",
+              "chunk_id": "kang2007:c0002",
+              "block_id": "kang2007:p4:b009",
+              "page_pdf": 4,
+              "page_journal": 198,
+              "page_label": "198",
+              "section": "The Influence of Anthropogenic Disturbance and Environmental Suitability on the Distribution of the Nonindigenous Amphipod Echinogammarus ischnus at Laurentian Great Lakes Coastal Margins",
+              "label": null,
+              "bbox": [
+                83.69999999999999,
+                352.61249999999995,
+                528.8625,
+                544.2
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes state that E. ischnus presence at G. fasciatus sites was independent of anthropogenic stress and that the results did not support the disturbance hypothesis for the stressors examined. They also explicitly identify suitable habitat and facilitation by dreissenid mussels as better explanations for its distribution at Great Lakes coastal margins."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 5,
+            "calibration": 5,
+            "pass": true,
+            "issues": []
+          },
+          "flags": [],
+          "gold": {
+            "value": "E. ischnus occurrence was independent of all stressor gradients at basin, lake and hydrogeomorphic scales; it was strongly tied to Dreissena mussels instead (facilitation + habitat suitability).",
+            "agreement": "partial",
+            "reason": "The candidate captures independence from anthropogenic stress and the role of environmental suitability and dreissenid facilitation, but omits the reference’s specific finding that independence held across basin, lake, and hydrogeomorphic stressor gradients."
+          }
+        },
+        "effect_sizes": {
+          "value": null,
+          "status": "not_reported",
+          "confidence": 0.96,
+          "note": "The supplied chunks do not provide disturbance-specific regression coefficients, odds ratios or individual test statistics. The nominal significance threshold discussed for multiple testing is not an effect estimate, and the reported chi-square statistics concern taxon co-occurrence rather than anthropogenic disturbance.",
+          "provenance": [],
+          "support": null,
+          "judge": {
+            "faithfulness": 1,
+            "relevance": 1,
+            "completeness": 1,
+            "precision": 5,
+            "calibration": 1,
+            "pass": false,
+            "issues": [
+              "No evidence passages were supplied. An empty evidence block does not establish that the paper omitted quantitative results relating disturbance to invasion success."
+            ]
+          },
+          "flags": [
+            "not_reported",
+            "judge_fail",
+            "gold_disagreement"
+          ],
+          "gold": {
+            "value": [
+              {
+                "label": "E. ischnus vs Dreissena co-occurrence, basin chi2",
+                "value": 37.35
+              },
+              {
+                "label": "Lake Erie human population density chi2 (n = 7, nominal p < 0.05 only)",
+                "value": 12.1
+              }
+            ],
+            "agreement": "different",
+            "reason": "The candidate is null, while the reference reports two chi-square values: 37.35 for E. ischnus–Dreissena co-occurrence and 12.1 for Lake Erie human population density."
+          }
+        },
+        "uncertainty": {
+          "value": "Small samples reduced power to detect rare species at smaller spatial scales. Holm correction rendered several nominally significant (p < 0.05) logistic regression relationships nonsignificant. Limited dispersal and relatively recent introduction may also explain patchy occurrence among lakes and hydrogeomorphic types.",
+          "status": "reported",
+          "confidence": 0.97,
+          "note": "The detection-power caveat concerns rare-species detection at smaller spatial scales, not an explicit estimate of power for the disturbance regressions.",
+          "provenance": [
+            {
+              "quote": "The\nsmall sample sizes of Lakes Erie (n = 14), Ontario\n(n = 18), embayments (n = 15), and river-influenced\nwetlands (n = 24) resulted in analyses with low\npower to detect rare species.",
+              "chunk_id": "kang2007:c0033",
+              "block_id": "kang2007:p9:b003",
+              "page_pdf": 9,
+              "page_journal": 203,
+              "page_label": "203",
+              "section": "Distribution and Associations among Taxa",
+              "label": null,
+              "bbox": [
+                52.650000000000006,
+                330.29999999999995,
+                298.5,
+                563.6624999999999
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The Holm (1979) correction\nused to adjust the detection level for significance to\ncorrect for inflated Type I Error from the many\nsimple logistic regression analyses, rendered sev-\neral of what would have been nominally significant\n(p < 0.05) relationships nonsignificant.",
+              "chunk_id": "kang2007:c0070",
+              "block_id": "kang2007:p12:b010",
+              "page_pdf": 12,
+              "page_journal": 206,
+              "page_label": "206",
+              "section": "DISCUSSION",
+              "label": null,
+              "bbox": [
+                317.13750000000005,
+                618.2625,
+                558.4124999999999,
+                726.1125
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "the patchiness in occur-\nrences among lakes and hydrogeomorphic types\nmay reflect its limited dispersal capabilities and rel-\natively recent introduction, resulting in insufficient\ntime to disperse throughout the lakes.",
+              "chunk_id": "kang2007:c0070",
+              "block_id": "kang2007:p12:b009",
+              "page_pdf": 12,
+              "page_journal": 206,
+              "page_label": "206",
+              "section": "DISCUSSION",
+              "label": null,
+              "bbox": [
+                317.1,
+                350.025,
+                558.4124999999999,
+                616.125
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "supported",
+            "unsupported_parts": [],
+            "reason": "The quotes link small samples in individual lakes and wetland types to low power to detect rare species, state that the Holm correction made several nominally significant logistic regression relationships nonsignificant, and identify limited dispersal and relatively recent introduction as possible explanations for patchy occurrence."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 4,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "Omits the authors’ separate caveat that the small number of E. ischnus sites precluded a conclusive finding about differences in hydrogeomorphic habitat preferences.",
+              "Does not specify that the patchy occurrence refers to E. ischnus."
+            ]
+          },
+          "flags": [],
+          "gold": {
+            "value": "Low power at smaller scales (e.g. Lake Erie n = 14); only one marginal stressor effect, not corroborated by the larger ECCS data.",
+            "agreement": "partial",
+            "reason": "The candidate captures reduced power at smaller spatial scales but omits the reference’s key caveat that only one marginal stressor effect was found and it was not corroborated by the larger ECCS data. It adds other caveats not stated in the reference."
+          }
+        }
+      }
+    },
+    "causal": {
+      "fields": {
+        "causal_claims": {
+          "value": [
+            {
+              "cause": "Anthropogenic disturbance gradients",
+              "effect": "E. ischnus distribution",
+              "sign": "0",
+              "claim_type": "tested_association"
+            },
+            {
+              "cause": "Environmental suitability",
+              "effect": "E. ischnus establishment",
+              "sign": "+",
+              "claim_type": "causal_interpretation"
+            },
+            {
+              "cause": "Biotic facilitation by dreissenid mussels",
+              "effect": "E. ischnus establishment and distribution",
+              "sign": "+",
+              "claim_type": "mechanism_proposed"
+            }
+          ],
+          "status": "reported",
+          "confidence": 0.95,
+          "note": "The authors report no consistent association with anthropogenic disturbance and favor environmental suitability as an explanation for invasion. Dreissenid facilitation is proposed from observed co-occurrence rather than demonstrated as a causal mechanism.",
+          "provenance": [
+            {
+              "quote": "We did not find any consistent association be-\ntween E. ischnus distribution in the Great Lakes\nand degree of stress contributed from the land to\ndrainage basin-scale habitats.",
+              "chunk_id": "kang2007:c0077",
+              "block_id": "kang2007:p14:b003",
+              "page_pdf": 14,
+              "page_journal": 208,
+              "page_label": "208",
+              "section": "CONCLUSIONS",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                342.11249999999995,
+                298.5,
+                535.125
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "E. Ischnus was distrib-\nuted independently of disturbance gradients related to six anthropogenic disturbance variables that sum-\nmarized overall nutrient input, nitrogen, and phosphorus load carried from the adjacent coastal water-\nshed, agricultural land area, human population density, overall pollution loading, and the site-specific\ndominant stressor",
+              "chunk_id": "kang2007:c0002",
+              "block_id": "kang2007:p4:b009",
+              "page_pdf": 4,
+              "page_journal": 198,
+              "page_label": "198",
+              "section": "The Influence of Anthropogenic Disturbance and Environmental Suitability on the Distribution of the Nonindigenous Amphipod Echinogammarus ischnus at Laurentian Great Lakes Coastal Margins",
+              "label": null,
+              "bbox": [
+                83.69999999999999,
+                352.61249999999995,
+                528.8625,
+                544.2
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "Anthropogenic stressors at Great Lakes\ncoastal margins do not appear to facilitate non-\nindigenous benthic invertebrate establishment, as\nexemplified by E. ischnus.",
+              "chunk_id": "kang2007:c0075",
+              "block_id": "kang2007:p13:b005",
+              "page_pdf": 13,
+              "page_journal": 207,
+              "page_label": "207",
+              "section": "DISCUSSION",
+              "label": null,
+              "bbox": [
+                315.63750000000005,
+                378.9,
+                558.4124999999999,
+                569.55
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "E. ischnus’ pres-\nence at sites that are subject to varying intensities\nand types of stressors across the Great Lakes basin\nsuggests that this NIS occurs wherever environmen-\ntal conditions are suitable and that are concurrently\noccupied by Dreissena spp.",
+              "chunk_id": "kang2007:c0077",
+              "block_id": "kang2007:p14:b003",
+              "page_pdf": 14,
+              "page_journal": 208,
+              "page_label": "208",
+              "section": "CONCLUSIONS",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                342.11249999999995,
+                298.5,
+                535.125
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "The distribution of dreissenids, which co-oc-\ncurred with E. ischnus at numerous scales, appeared\nto determine the distribution of the nonindigenous\namphipod more consistently than stressors or the\ndistribution of G. fasciatus.",
+              "chunk_id": "kang2007:c0072",
+              "block_id": "kang2007:p13:b002",
+              "page_pdf": 13,
+              "page_journal": 207,
+              "page_label": "207",
+              "section": "DISCUSSION",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                234.71249999999998,
+                298.5,
+                605.5875000000001
+              ],
+              "match": "exact"
+            },
+            {
+              "quote": "This finding across\nsuch a broad geographic range suggests that dreis-\nsenids may regulate the distribution of E. ischnus\nfrom broad to microhabitat scales, illustrating the\nimportance of facilitative interactions for NIS suc-\ncess.",
+              "chunk_id": "kang2007:c0072",
+              "block_id": "kang2007:p13:b002",
+              "page_pdf": 13,
+              "page_journal": 207,
+              "page_label": "207",
+              "section": "DISCUSSION",
+              "label": null,
+              "bbox": [
+                52.612500000000004,
+                234.71249999999998,
+                298.5,
+                605.5875000000001
+              ],
+              "match": "exact"
+            }
+          ],
+          "support": {
+            "verdict": "partial",
+            "unsupported_parts": [
+              "The positive causal effect of environmental suitability on E. ischnus establishment: the quotes suggest occurrence under suitable conditions, not a causal effect on establishment.",
+              "The establishment component of the proposed dreissenid facilitation mechanism: the quotes propose that dreissenids may regulate E. ischnus distribution, but do not specifically propose an effect on establishment."
+            ],
+            "reason": "The quotes report no consistent association between anthropogenic disturbance gradients and E. ischnus distribution and support a proposed positive role for dreissenids in its distribution. They do not establish the claimed links to establishment."
+          },
+          "judge": {
+            "faithfulness": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "precision": 4,
+            "calibration": 5,
+            "pass": true,
+            "issues": [
+              "The zero sign summarizes the absence of a consistent association for the measured land-derived stressors; it should not be read as ruling out all disturbance effects.",
+              "For the proposed facilitation link, 'dreissenid presence' would be a more precise cause label, with facilitation identified as the proposed mechanism."
+            ]
+          },
+          "flags": [
+            "number_not_in_quote",
+            "support_not_full",
+            "causal_overclaim"
+          ],
+          "gold": {
+            "value": [
+              {
+                "cause": "land-based anthropogenic stress",
+                "effect": "E. ischnus occurrence",
+                "sign": "0"
+              },
+              {
+                "cause": "Dreissena spp. presence",
+                "effect": "E. ischnus occurrence",
+                "sign": "+"
+              },
+              {
+                "cause": "habitat suitability (G. fasciatus sites)",
+                "effect": "E. ischnus occurrence",
+                "sign": "+"
+              }
+            ],
+            "agreement": "partial",
+            "reason": "The candidate captures the three directions and signs, but generalizes the reference’s specific habitat-suitability link at G. fasciatus sites to environmental suitability, and describes links as causal or proposed mechanisms beyond what the reference specifies."
+          }
+        }
+      }
+    }
+  },
+  "retrieval": {
+    "H": [
+      {
+        "chunk_id": "kang2007:c0002",
+        "rerank_score": -1.0416114330291748,
+        "pages": [
+          "198"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0006",
+        "rerank_score": -2.127201557159424,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0075",
+        "rerank_score": -2.5098423957824707,
+        "pages": [
+          "207"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0005",
+        "rerank_score": -2.571619749069214,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0004",
+        "rerank_score": -3.225609302520752,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0003",
+        "rerank_score": -3.975564956665039,
+        "pages": [
+          "198"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0077",
+        "rerank_score": -4.6905412673950195,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0007",
+        "rerank_score": -5.503125190734863,
+        "pages": [
+          "199",
+          "200"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0072",
+        "rerank_score": -5.742877960205078,
+        "pages": [
+          "207"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0080",
+        "rerank_score": -6.180144786834717,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0019",
+        "rerank_score": -6.309111595153809,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0010",
+        "rerank_score": -6.407164573669434,
+        "pages": [
+          "200"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0022",
+        "rerank_score": -6.798769474029541,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0037",
+        "rerank_score": -8.330499649047852,
+        "pages": [
+          "203"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0012",
+        "rerank_score": -9.274190902709961,
+        "pages": [
+          "201"
+        ]
+      }
+    ],
+    "O": [
+      {
+        "chunk_id": "kang2007:c0002",
+        "rerank_score": 0.2724658250808716,
+        "pages": [
+          "198"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0019",
+        "rerank_score": -1.7656357288360596,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0080",
+        "rerank_score": -2.026128053665161,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0076",
+        "rerank_score": -2.397580862045288,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0040",
+        "rerank_score": -2.4449477195739746,
+        "pages": [
+          "203",
+          "204",
+          "205"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0004",
+        "rerank_score": -2.7642362117767334,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0012",
+        "rerank_score": -2.972942590713501,
+        "pages": [
+          "201"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0037",
+        "rerank_score": -2.9914116859436035,
+        "pages": [
+          "203"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0020",
+        "rerank_score": -3.3958311080932617,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0039",
+        "rerank_score": -3.6221354007720947,
+        "pages": [
+          "204"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0021",
+        "rerank_score": -4.105912685394287,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0071",
+        "rerank_score": -4.1501312255859375,
+        "pages": [
+          "207"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0014",
+        "rerank_score": -4.237532138824463,
+        "pages": [
+          "201"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0041",
+        "rerank_score": -4.2607421875,
+        "pages": [
+          "205"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0075",
+        "rerank_score": -4.534231185913086,
+        "pages": [
+          "207"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0005",
+        "rerank_score": -4.595706939697266,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0006",
+        "rerank_score": -4.6046552658081055,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0007",
+        "rerank_score": -5.006903648376465,
+        "pages": [
+          "199",
+          "200"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0077",
+        "rerank_score": -5.047801971435547,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0068",
+        "rerank_score": -5.101500511169434,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0070",
+        "rerank_score": -5.705451011657715,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0011",
+        "rerank_score": -5.710848808288574,
+        "pages": [
+          "200"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0055",
+        "rerank_score": -5.97045373916626,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0061",
+        "rerank_score": -5.97045373916626,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0009",
+        "rerank_score": -6.074172019958496,
+        "pages": [
+          "200"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0072",
+        "rerank_score": -6.213354587554932,
+        "pages": [
+          "207"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0023",
+        "rerank_score": -6.232678413391113,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0010",
+        "rerank_score": -6.30056619644165,
+        "pages": [
+          "200"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0060",
+        "rerank_score": -6.889309406280518,
+        "pages": [
+          "206"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "chunk_id": "kang2007:c0080",
+        "rerank_score": -1.81754732131958,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0015",
+        "rerank_score": -2.1990089416503906,
+        "pages": [
+          "201"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0055",
+        "rerank_score": -2.248647928237915,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0056",
+        "rerank_score": -2.248647928237915,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0043",
+        "rerank_score": -2.3156380653381348,
+        "pages": [
+          "205"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0053",
+        "rerank_score": -2.3156380653381348,
+        "pages": [
+          "205"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0061",
+        "rerank_score": -2.578878402709961,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0047",
+        "rerank_score": -2.7101969718933105,
+        "pages": [
+          "205"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0049",
+        "rerank_score": -2.7115836143493652,
+        "pages": [
+          "205"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0050",
+        "rerank_score": -2.8881325721740723,
+        "pages": [
+          "205"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0067",
+        "rerank_score": -2.89251708984375,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0033",
+        "rerank_score": -3.2095584869384766,
+        "pages": [
+          "203"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0045",
+        "rerank_score": -3.228001832962036,
+        "pages": [
+          "205"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0012",
+        "rerank_score": -3.4566404819488525,
+        "pages": [
+          "201"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0039",
+        "rerank_score": -3.5280630588531494,
+        "pages": [
+          "204"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0008",
+        "rerank_score": -4.250698089599609,
+        "pages": [
+          "200"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0003",
+        "rerank_score": -4.421268463134766,
+        "pages": [
+          "198"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0078",
+        "rerank_score": -4.497426509857178,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0013",
+        "rerank_score": -4.8837504386901855,
+        "pages": [
+          "201"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0017",
+        "rerank_score": -5.6016435623168945,
+        "pages": [
+          "201",
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0023",
+        "rerank_score": -5.77837610244751,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0024",
+        "rerank_score": -5.806153297424316,
+        "pages": [
+          "203"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0070",
+        "rerank_score": -5.808496475219727,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0009",
+        "rerank_score": -5.872696876525879,
+        "pages": [
+          "200"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0077",
+        "rerank_score": -5.890408039093018,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0069",
+        "rerank_score": -6.037738800048828,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0002",
+        "rerank_score": -6.086366653442383,
+        "pages": [
+          "198"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0018",
+        "rerank_score": -6.131284236907959,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0019",
+        "rerank_score": -6.189486503601074,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0014",
+        "rerank_score": -6.512478828430176,
+        "pages": [
+          "201"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "chunk_id": "kang2007:c0002",
+        "rerank_score": -1.3173400163650513,
+        "pages": [
+          "198"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0005",
+        "rerank_score": -1.3969303369522095,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0006",
+        "rerank_score": -1.5018129348754883,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0022",
+        "rerank_score": -1.5958753824234009,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0004",
+        "rerank_score": -2.121469020843506,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0075",
+        "rerank_score": -2.717745780944824,
+        "pages": [
+          "207"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0003",
+        "rerank_score": -3.5792782306671143,
+        "pages": [
+          "198"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0072",
+        "rerank_score": -4.440047264099121,
+        "pages": [
+          "207"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0076",
+        "rerank_score": -5.11134672164917,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0019",
+        "rerank_score": -5.136693477630615,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0007",
+        "rerank_score": -6.067607879638672,
+        "pages": [
+          "199",
+          "200"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0055",
+        "rerank_score": -6.660181522369385,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0061",
+        "rerank_score": -6.660181522369385,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0001",
+        "rerank_score": -6.799524307250977,
+        "pages": [
+          "198"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0033",
+        "rerank_score": -6.838935852050781,
+        "pages": [
+          "203"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0060",
+        "rerank_score": -6.875003814697266,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0043",
+        "rerank_score": -6.887724876403809,
+        "pages": [
+          "205"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0049",
+        "rerank_score": -6.887724876403809,
+        "pages": [
+          "205"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0010",
+        "rerank_score": -6.922107696533203,
+        "pages": [
+          "200"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0018",
+        "rerank_score": -10.10936164855957,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0037",
+        "rerank_score": -10.133631706237793,
+        "pages": [
+          "203"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0070",
+        "rerank_score": -10.148529052734375,
+        "pages": [
+          "206"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0077",
+        "rerank_score": -10.187881469726562,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0035",
+        "rerank_score": -10.193294525146484,
+        "pages": [
+          "203"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0017",
+        "rerank_score": -10.193323135375977,
+        "pages": [
+          "201",
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0020",
+        "rerank_score": -10.194245338439941,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0042",
+        "rerank_score": -10.194441795349121,
+        "pages": [
+          "205"
+        ]
+      }
+    ],
+    "causal": [
+      {
+        "chunk_id": "kang2007:c0022",
+        "rerank_score": -5.606997489929199,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0006",
+        "rerank_score": -5.614826202392578,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0005",
+        "rerank_score": -5.9356489181518555,
+        "pages": [
+          "199"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0077",
+        "rerank_score": -6.024502754211426,
+        "pages": [
+          "208"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0012",
+        "rerank_score": -6.297983169555664,
+        "pages": [
+          "201"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0002",
+        "rerank_score": -6.4507341384887695,
+        "pages": [
+          "198"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0072",
+        "rerank_score": -6.532118797302246,
+        "pages": [
+          "207"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0037",
+        "rerank_score": -7.339327812194824,
+        "pages": [
+          "203"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0019",
+        "rerank_score": -7.453707695007324,
+        "pages": [
+          "202"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0003",
+        "rerank_score": -7.713378429412842,
+        "pages": [
+          "198"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0075",
+        "rerank_score": -9.113091468811035,
+        "pages": [
+          "207"
+        ]
+      },
+      {
+        "chunk_id": "kang2007:c0076",
+        "rerank_score": -9.141180992126465,
+        "pages": [
+          "208"
+        ]
+      }
+    ]
+  }
+}
