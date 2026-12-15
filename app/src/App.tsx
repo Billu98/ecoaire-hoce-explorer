@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react'
 import { useEffect, useState } from 'react'
 import type { AppData, GroupId } from './types'
 import { loadData, shortName } from './data'
@@ -6,10 +7,10 @@ import { Matrix, type Selection, type Source } from './components/Matrix'
 import { Drawer } from './components/Drawer'
 import { Meaning } from './components/Meaning'
 import { Evidence } from './components/Evidence'
-import { Graphs } from './components/Graphs'
 import { Method } from './components/Method'
 
 type Tab = 'compare' | 'meaning' | 'evidence' | 'graphs' | 'method'
+const Graphs = lazy(() => import('./components/Graphs').then((m) => ({ default: m.Graphs })))
 const TABS: [Tab, string][] = [
   ['compare', 'H-O-C-E comparison'],
   ['meaning', 'Measurement vs meaning'],
@@ -95,7 +96,7 @@ export default function App() {
         )}
         {tab === 'meaning' && <Meaning data={data} source={source} onSelect={setSel} />}
         {tab === 'evidence' && <Evidence data={data} onSelect={setSel} />}
-        {tab === 'graphs' && <Graphs data={data} />}
+        {tab === 'graphs' && <Suspense fallback={<p className="muted">Loading graphs…</p>}><Graphs data={data} /></Suspense>}
         {tab === 'method' && <Method data={data} />}
       </main>
 

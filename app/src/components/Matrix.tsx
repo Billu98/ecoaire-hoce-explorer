@@ -63,6 +63,7 @@ export function Matrix({ data, source, selected, onSelect, groups }: {
                         <button className="cell-btn" onClick={() => onSelect({ doc: p.id, group: g.id, field: f })}
                           aria-label={`Show sources for ${fieldLabel(f)} in ${shortName(p.id)}`}>
                           {dir ? <span className={`dir ${dir}`}>{String(val)}</span> : <Value value={val} compact />}
+                          {source === 'pipeline' && rec?.status === 'not_reported' && rec.note && <p className="nr-note">{rec.note}</p>}
                           <span className="cell-meta">
                             {rec && rec.provenance.length > 0 && <span className="chip">❝ {rec.provenance.length}</span>}
                             {rec?.status === 'inferred' && <span className="chip chip-inf">inferred</span>}

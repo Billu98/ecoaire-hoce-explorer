@@ -22,33 +22,47 @@ function nodeColor(n: GNode): string {
   return (n.doc_id && DOC_COLOR[n.doc_id]) || '#64748b'
 }
 
-function CyGraph({ graph, layout, selected, onPick }: { graph: Graph; layout: 'dagre' | 'fcose'; selected: string | null; onPick: (n: GNode) => void }) {
+function groupByConcept(graph: Graph): { nodes: (GNode & { parent?: string })[]; edges: Graph['edges'] } {
+  const parent = new Map<string, string>()
+  for (const e of graph.edges) if (e.type === 'maps_to' && !parent.has(e.source)) parent.set(e.source, e.target)
+  const used = new Set(parent.values())
+  const nodes = graph.nodes
+    .filter((n) => n.type !== 'concept' || used.has(n.id))
+    .map((n) => (parent.has(n.id) ? { ...n, parent: parent.get(n.id) } : n))
+  return { nodes, edges: graph.edges.filter((e) => e.type !== 'maps_to') }
+}
+
+function CyGraph({ graph, layout, selected, onPick, compound = false, rankDir = 'LR' }: { graph: Graph; layout: 'dagre' | 'fcose'; selected: string | null; onPick: (n: GNode) => void; compound?: boolean; rankDir?: 'LR' | 'TB' }) {
   const ref = useRef<HTMLDivElement>(null)
   const cyRef = useRef<cytoscape.Core | null>(null)
   useEffect(() => {
     if (!ref.current) return
-    const ids = new Set(graph.nodes.map((n) => n.id))
+    const g = compound ? groupByConcept(graph) : graph
+    const ids = new Set(g.nodes.map((n) => n.id))
     const cy = cytoscape({
       container: ref.current,
       elements: [
-        ...graph.nodes.map((n) => ({ data: { ...n, color: nodeColor(n), shape: TYPE_SHAPE[n.type] ?? 'ellipse', raw: n } })),
-        ...graph.edges.filter((e) => ids.has(e.source) && ids.has(e.target)).map((e, i) => ({
+        ...g.nodes.map((n) => ({ data: { ...n, label: n.label && n.label.length > 70 ? `${n.label.slice(0, 67)}…` : n.label, color: nodeColor(n), shape: TYPE_SHAPE[n.type] ?? 'ellipse', raw: n } })),
+        ...g.edges.filter((e) => ids.has(e.source) && ids.has(e.target)).map((e, i) => ({
           data: { id: `e${i}`, ...e, elabel: e.sign ? `${e.label ?? e.type} (${e.sign})` : e.label ?? e.type, ecolor: (e.sign && SIGN_COLOR[e.sign]) || '#94a3b8' },
         })),
       ],
       style: [
         { selector: 'node', style: { 'background-color': 'data(color)', shape: 'data(shape)' as any, label: 'data(label)', color: '#0f172a', 'font-size': 10, 'text-wrap': 'wrap', 'text-max-width': '120px', 'text-valign': 'bottom', 'text-margin-y': 4, width: 22, height: 22 } },
         { selector: 'edge', style: { width: 1.6, 'line-color': 'data(ecolor)', 'target-arrow-color': 'data(ecolor)', 'target-arrow-shape': 'triangle', 'curve-style': 'bezier', label: 'data(elabel)', 'font-size': 8, color: '#475569', 'text-rotation': 'autorotate', 'text-background-color': '#fff', 'text-background-opacity': 0.8 } },
+        { selector: 'node[type = "quote"]', style: { label: '', width: 12, height: 12 } },
+        ...(g.edges.length > 60 ? [{ selector: 'edge', style: { label: '' } }] : []),
+        { selector: ':parent', style: { shape: 'round-rectangle', 'background-color': '#ede9fe', 'background-opacity': 0.55, 'border-color': '#7c3aed', 'border-width': 1.5, 'text-valign': 'top', 'text-halign': 'center', 'text-margin-y': -4, 'font-size': 13, 'font-weight': 700, color: '#5b21b6', padding: '18px' } as any },
         { selector: '.faded', style: { opacity: 0.15 } },
         { selector: '.hl', style: { 'border-width': 3, 'border-color': '#f59e0b' } },
       ],
-      layout: layout === 'dagre' ? ({ name: 'dagre', rankDir: 'LR', nodeSep: 40, rankSep: 160 } as any) : ({ name: 'fcose', animate: false, quality: 'proof', nodeRepulsion: 12000, idealEdgeLength: 110, nodeSeparation: 120, packComponents: true } as any),
+      layout: layout === 'dagre' ? ({ name: 'dagre', rankDir, nodeSep: rankDir === 'TB' ? 12 : 40, rankSep: rankDir === 'TB' ? 110 : 160 } as any) : ({ name: 'fcose', animate: false, quality: 'proof', nodeRepulsion: 9000, idealEdgeLength: compound ? 160 : 110, nestingFactor: 0.6, nodeSeparation: 90, packComponents: true, tilingPaddingVertical: 30, tilingPaddingHorizontal: 30 } as any),
       wheelSensitivity: 0.2,
     })
     cy.on('tap', 'node', (evt) => onPick(evt.target.data('raw')))
     cyRef.current = cy
     return () => cy.destroy()
-  }, [graph, layout])
+  }, [graph, layout, compound, rankDir])
   useEffect(() => {
     const cy = cyRef.current
     if (!cy) return
@@ -60,7 +74,24 @@ function CyGraph({ graph, layout, selected, onPick }: { graph: Graph; layout: 'd
     cy.elements().not(hood).addClass('faded')
     node.addClass('hl')
   }, [selected, graph])
-  return <div className="cy" ref={ref} role="img" aria-label="Interactive graph" />
+  const wrap = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const onFs = () => { const cy = cyRef.current; if (cy) { cy.resize(); cy.fit(undefined, 30) } }
+    document.addEventListener('fullscreenchange', onFs)
+    return () => document.removeEventListener('fullscreenchange', onFs)
+  }, [])
+  const zoom = (f: number) => { const cy = cyRef.current; if (cy) cy.zoom({ level: cy.zoom() * f, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } }) }
+  return (
+    <div className="cy-wrap" ref={wrap}>
+      <div className="cy-tools">
+        <button onClick={() => zoom(1.3)} title="Zoom in">+</button>
+        <button onClick={() => zoom(1 / 1.3)} title="Zoom out">−</button>
+        <button onClick={() => cyRef.current?.fit(undefined, 30)} title="Fit to view">Fit</button>
+        <button onClick={() => (document.fullscreenElement ? document.exitFullscreen() : wrap.current?.requestFullscreen())} title="Full screen">Full screen</button>
+      </div>
+      <div className="cy" ref={ref} role="img" aria-label="Interactive graph. Scroll to zoom, drag to pan, click a node for details." />
+    </div>
+  )
 }
 
 export function GraphPanel({ title, subtitle, children }: { title: string; subtitle: string; children: (open: boolean) => React.ReactNode }) {
@@ -93,22 +124,41 @@ function detailText(n: GNode): string {
   return typeof n.detail === 'string' ? n.detail : JSON.stringify(n.detail, null, 1)
 }
 
-const PANELS: { key: 'hierarchy' | 'causal' | 'knowledge' | 'provenance'; title: string; subtitle: string; layout: 'dagre' | 'fcose' }[] = [
+const PANELS: { key: 'hierarchy' | 'causal' | 'knowledge' | 'provenance'; title: string; subtitle: string; layout: 'dagre' | 'fcose'; compound?: boolean; rankDir?: 'LR' | 'TB' }[] = [
   { key: 'hierarchy', title: 'Hypothesis hierarchy', subtitle: 'How each study narrows, broadens or shifts the canonical claim', layout: 'dagre' },
-  { key: 'causal', title: 'Causal graph', subtitle: 'Cause → effect links each study tests or proposes, joined through shared concepts', layout: 'dagre' },
+  { key: 'causal', title: 'Causal graph', subtitle: 'Cause → effect links each study tests or proposes; purple boxes group each study\'s variables under a shared concept', layout: 'fcose', compound: true },
   { key: 'knowledge', title: 'Knowledge graph', subtitle: 'Papers, measured variables, concepts, taxa, regions and methods', layout: 'fcose' },
-  { key: 'provenance', title: 'Provenance graph', subtitle: 'Field → quote → PDF block → paper', layout: 'dagre' },
+  { key: 'provenance', title: 'Provenance graph', subtitle: 'Field → quote → PDF block → paper, for one H-O-C-E group at a time', layout: 'dagre', rankDir: 'TB' },
 ]
 
 export function Graphs({ data }: { data: AppData }) {
   const [picked, setPicked] = useState<GNode | null>(null)
   const [docFilter, setDocFilter] = useState<string>('all')
+  const [provGroup, setProvGroup] = useState<string>('E')
   if (!data.graphs) return <p className="muted">No graph data exported.</p>
   const filter = (g: Graph): Graph => {
     if (docFilter === 'all') return g
     const nodes = g.nodes.filter((n) => !n.doc_id || n.doc_id === docFilter)
     const ids = new Set(nodes.map((n) => n.id))
     return { nodes, edges: g.edges.filter((e) => ids.has(e.source) && ids.has(e.target)) }
+  }
+  const provenanceFor = (g: Graph): Graph => {
+    const rank: Record<string, number> = { field: 0, quote: 1, block: 2, paper: 3 }
+    const seeds = g.nodes.filter((n) => n.type === 'field' && n.id.split(':')[2]?.startsWith(`${provGroup}.`)).map((n) => n.id)
+    const keep = new Set(seeds)
+    const type = new Map(g.nodes.map((n) => [n.id, n.type]))
+    let frontier = new Set(seeds)
+    while (frontier.size) {
+      const next = new Set<string>()
+      for (const e of g.edges) {
+        for (const [a, b] of [[e.source, e.target], [e.target, e.source]]) {
+          if (frontier.has(a) && !keep.has(b) && (rank[type.get(b) ?? ''] ?? -1) > (rank[type.get(a) ?? ''] ?? 9)) { keep.add(b); next.add(b) }
+        }
+      }
+      frontier = next
+    }
+    const nodes = g.nodes.filter((n) => keep.has(n.id))
+    return { nodes, edges: g.edges.filter((e) => keep.has(e.source) && keep.has(e.target)) }
   }
   return (
     <div className="stack">
@@ -131,9 +181,19 @@ export function Graphs({ data }: { data: AppData }) {
       {PANELS.map((p) => {
         const g = data.graphs![p.key] as Graph | undefined
         if (!g?.nodes) return null
+        const shown = p.key === 'provenance' ? provenanceFor(filter(g)) : filter(g)
         return (
-          <GraphPanel key={p.key} title={p.title} subtitle={`${p.subtitle} · ${g.nodes.length} nodes`}>
-            {() => <CyGraph graph={filter(g)} layout={p.layout} selected={picked?.id ?? null} onPick={setPicked} />}
+          <GraphPanel key={p.key} title={p.title} subtitle={`${p.subtitle} · ${shown.nodes.length} nodes`}>
+            {() => (
+              <>
+                {p.key === 'provenance' && (
+                  <div className="seg small graph-seg">{['H', 'O', 'C', 'E', 'causal'].map((k) => (
+                    <button key={k} className={provGroup === k ? 'on' : ''} onClick={() => setProvGroup(k)}>{k === 'causal' ? 'Causal' : k}</button>
+                  ))}</div>
+                )}
+                <CyGraph graph={shown} layout={p.layout} compound={p.compound} rankDir={p.rankDir} selected={picked?.id ?? null} onPick={setPicked} />
+              </>
+            )}
           </GraphPanel>
         )
       })}
