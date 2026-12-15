@@ -28,6 +28,8 @@ models:
     effort: low
   embedding: text-embedding-3-large
 reranker: BAAI/bge-reranker-base
+retrieval:
+  extractor_k: 12
 paths:
   pdfs: data/pdfs
   parsed: data/parsed

@@ -47,7 +47,13 @@ def _sparse_vector(embedding) -> models.SparseVector:
 
 
 def index_chunks(doc_ids: list[str] | None = None) -> int:
-    chunks = _load_chunks(doc_ids)
+    requested_doc_ids = (
+        doc_ids
+        if doc_ids is not None
+        else [paper["id"] for paper in load_papers()["papers"]]
+    )
+    requested_doc_ids = list(dict.fromkeys(requested_doc_ids))
+    chunks = _load_chunks(requested_doc_ids)
     if not chunks:
         raise ValueError("No chunks found under data/work/chunks")
 
@@ -55,20 +61,19 @@ def index_chunks(doc_ids: list[str] | None = None) -> int:
     work.mkdir(parents=True, exist_ok=True)
     client = QdrantClient(path=str(work / "qdrant"))
     try:
-        if client.collection_exists(COLLECTION):
-            client.delete_collection(COLLECTION)
-        client.create_collection(
-            collection_name=COLLECTION,
-            vectors_config={
-                "dense": models.VectorParams(
-                    size=VECTOR_SIZE,
-                    distance=models.Distance.COSINE,
-                )
-            },
-            sparse_vectors_config={
-                "bm25": models.SparseVectorParams(modifier=models.Modifier.IDF)
-            },
-        )
+        if not client.collection_exists(COLLECTION):
+            client.create_collection(
+                collection_name=COLLECTION,
+                vectors_config={
+                    "dense": models.VectorParams(
+                        size=VECTOR_SIZE,
+                        distance=models.Distance.COSINE,
+                    )
+                },
+                sparse_vectors_config={
+                    "bm25": models.SparseVectorParams(modifier=models.Modifier.IDF)
+                },
+            )
 
         texts = [chunk.text for chunk in chunks]
         dense_vectors = embed_texts(texts)
@@ -87,6 +92,21 @@ def index_chunks(doc_ids: list[str] | None = None) -> int:
                 )
             )
         batch_size = 64
+        for doc_id in requested_doc_ids:
+            client.delete(
+                collection_name=COLLECTION,
+                points_selector=models.FilterSelector(
+                    filter=models.Filter(
+                        must=[
+                            models.FieldCondition(
+                                key="doc_id",
+                                match=models.MatchValue(value=doc_id),
+                            )
+                        ]
+                    )
+                ),
+                wait=True,
+            )
         for start in range(0, len(points), batch_size):
             client.upsert(
                 collection_name=COLLECTION,

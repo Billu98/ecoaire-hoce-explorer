@@ -5,7 +5,7 @@ from typing import Any
 
 import yaml
 
-from ..config import ROOT, load_papers, path_for
+from ..config import ROOT, load_config, load_papers, path_for
 from ..llm import generate_structured
 from ..retrieve import hybrid_search
 from ..schemas import Chunk, Document
@@ -124,6 +124,68 @@ def _chunk_for_prompt(
     }
 
 
+def _bounded_field_hits(
+    hits: list[dict[str, Any]],
+    chunk_map: dict[str, dict[str, Any]],
+    *,
+    limit: int = 16,
+) -> list[dict[str, Any]]:
+    by_id: dict[str, dict[str, Any]] = {}
+    for hit in hits:
+        current = by_id.get(hit["chunk_id"])
+        if current is None or hit["rerank_score"] > current["rerank_score"]:
+            by_id[hit["chunk_id"]] = hit
+
+    tables_by_blocks = {
+        tuple(chunk.get("block_ids", [])): chunk
+        for chunk in chunk_map.values()
+        if chunk.get("kind") == "table"
+    }
+    row_parents: dict[str, str] = {}
+    for hit in list(by_id.values()):
+        if hit.get("kind") != "table_row":
+            continue
+        parent = tables_by_blocks.get(tuple(hit.get("block_ids", [])))
+        if not parent:
+            continue
+        parent_hit = {
+            "chunk_id": parent["chunk_id"],
+            "kind": "table",
+            "block_ids": parent.get("block_ids", []),
+            "pages_journal": parent.get("pages_journal", []),
+            "pages_pdf": parent.get("pages_pdf", []),
+            "section_path": parent.get("section_path", []),
+            "body": parent["body"],
+            "rrf_score": hit.get("rrf_score", 0.0),
+            "rerank_score": hit["rerank_score"],
+        }
+        existing = by_id.get(parent_hit["chunk_id"])
+        if existing is None or parent_hit["rerank_score"] > existing["rerank_score"]:
+            by_id[parent_hit["chunk_id"]] = parent_hit
+        row_parents[hit["chunk_id"]] = parent_hit["chunk_id"]
+
+    ranked = sorted(
+        (hit for hit in by_id.values() if hit["chunk_id"] not in row_parents.values()),
+        key=lambda hit: (-float(hit.get("rerank_score", 0.0)), hit["chunk_id"]),
+    )
+    selected: dict[str, dict[str, Any]] = {}
+    for hit in ranked:
+        parent_id = row_parents.get(hit["chunk_id"])
+        bundle = [hit]
+        if parent_id and parent_id not in selected:
+            bundle.append(by_id[parent_id])
+        new_ids = [item["chunk_id"] for item in bundle if item["chunk_id"] not in selected]
+        if len(selected) + len(new_ids) > limit:
+            continue
+        for item in bundle:
+            selected[item["chunk_id"]] = item
+
+    return sorted(
+        selected.values(),
+        key=lambda hit: (-float(hit.get("rerank_score", 0.0)), hit["chunk_id"]),
+    )
+
+
 def _retrieval_union(
     doc_id: str,
     group_spec: dict[str, Any],
@@ -150,17 +212,19 @@ def _retrieval_union(
 
     by_id: dict[str, dict[str, Any]] = {}
     queries_by_field: dict[str, list[str]] = {}
+    extractor_k = int(load_config().get("retrieval", {}).get("extractor_k", 12))
     for field_name, field_spec in group_spec["fields"].items():
         field_queries = [str(query) for query in queries.get(field_name, []) if query]
         queries_by_field[field_name] = field_queries
         if not field_queries:
             continue
-        for hit in hybrid_search(
+        field_hits = hybrid_search(
             field_queries,
             doc_id=doc_id,
-            k=6,
+            k=extractor_k,
             rerank_query=field_spec["description"],
-        ):
+        )
+        for hit in _bounded_field_hits(field_hits, chunk_map):
             existing = by_id.get(hit["chunk_id"])
             if existing is None or hit["rerank_score"] > existing["rerank_score"]:
                 by_id[hit["chunk_id"]] = hit
