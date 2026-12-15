@@ -104,3 +104,4 @@ a { color: var(--accent); }
 .cy-tools button { border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 3px 9px; cursor: pointer; font: inherit; font-size: 12px; }
 .cy-tools button:hover { background: #f1f5f9; }
 .picked { position: sticky; top: 8px; z-index: 5; box-shadow: 0 4px 16px rgba(15, 23, 42, .12); }
+.match-derived { background: #f5f3ff; color: #5b21b6; border-color: #ddd6fe; }

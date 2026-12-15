@@ -26,7 +26,7 @@ function Quote({ p, data, doc }: { p: Provenance; data: AppData; doc: string }) 
         {section && <span className="chip">{section}</span>}
         {p.label && <span className="chip chip-label">{p.label}</span>}
         {p.match && <span className={`chip match-${p.match}`} title="Checked against the PDF text layer">
-          {p.match === 'exact' ? '✓ verbatim in PDF' : p.match === 'table_cells' ? '✓ table cells in PDF' : p.match === 'fuzzy' ? '≈ near-verbatim' : '✗ not found'}
+          {p.match === 'exact' ? '✓ verbatim in PDF' : p.match === 'table_cells' ? '✓ table cells in PDF' : p.match === 'derived' ? '◇ from figure description (vision model)' : p.match === 'fuzzy' ? '≈ near-verbatim' : '✗ not found'}
         </span>}
         <a href={sourceLink(paper, p.page_pdf)} target="_blank" rel="noreferrer">
           {paper.open_access && p.page_pdf ? `open PDF page ${p.page_pdf} ↗` : 'DOI ↗'}

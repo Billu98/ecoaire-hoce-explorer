@@ -9,7 +9,7 @@ export interface Provenance {
   section?: string | string[] | null
   label?: string | null
   bbox?: number[] | null
-  match?: 'exact' | 'table_cells' | 'fuzzy' | 'none' | null
+  match?: 'exact' | 'table_cells' | 'derived' | 'fuzzy' | 'none' | null
   image?: string | null
 }
 
