@@ -52,6 +52,16 @@ def _recall(found: int, total: int) -> float | None:
     return round(found / total, 4) if total else None
 
 
+def _quote_verification_summary(verification: Counter) -> dict[str, int]:
+    return {
+        "exact": verification.get("exact", 0),
+        "fuzzy": verification.get("fuzzy", 0),
+        "table_cells": verification.get("table_cells", 0),
+        "none": verification.get("none", 0),
+        "total": sum(verification.values()),
+    }
+
+
 def _direction(value: Any) -> str | None:
     if value is None:
         return None
@@ -260,12 +270,7 @@ def evaluate_records(doc_ids: list[str] | None = None) -> dict[str, Any]:
                 "recall_at_k": overall_at_k,
             },
         },
-        "quote_verification": {
-            "exact": verification.get("exact", 0),
-            "fuzzy": verification.get("fuzzy", 0),
-            "none": verification.get("none", 0),
-            "total": sum(verification.values()),
-        },
+        "quote_verification": _quote_verification_summary(verification),
         "gold_agreement": {
             "per_group": {group: dict(counts) for group, counts in agreement.items()},
             "overall": dict(sum(agreement.values(), Counter())),

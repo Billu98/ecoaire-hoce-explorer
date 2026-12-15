@@ -27,7 +27,7 @@ def _verified_record(record: dict[str, Any]) -> dict[str, Any]:
                         "page_label": item.get("page_label"),
                     }
                     for item in value.get("provenance", [])
-                    if item.get("match") in {"exact", "fuzzy"}
+                    if item.get("match") in {"exact", "fuzzy", "table_cells"}
                 ],
             }
         groups[group] = fields

@@ -10,6 +10,7 @@ _EXPERT_DIRECTIONS = {
     "questioned": "contradicts",
     "undecided": "mixed",
 }
+_MATCHED_QUOTE_TYPES = {"exact", "fuzzy", "table_cells"}
 _RULES_PATH = ROOT / "pipeline" / "specs" / "review_rules.yaml"
 
 
@@ -24,14 +25,17 @@ def _block_map(context: dict[str, Any]) -> dict[str, dict[str, Any]]:
 
 
 def quote_not_found(field: dict[str, Any], context: dict[str, Any]) -> bool:
-    return any(item.get("match") == "none" for item in field.get("provenance", []))
+    return any(
+        item.get("match") not in _MATCHED_QUOTE_TYPES
+        for item in field.get("provenance", [])
+    )
 
 
 def page_mismatch(field: dict[str, Any], context: dict[str, Any]) -> bool:
     chunks = context.get("chunks_by_id", {})
     for item in field.get("provenance", []):
         chunk = chunks.get(item.get("chunk_id"))
-        if not chunk or item.get("match") == "none":
+        if not chunk or item.get("match") not in _MATCHED_QUOTE_TYPES:
             continue
         if hasattr(chunk, "model_dump"):
             chunk = chunk.model_dump(mode="json")

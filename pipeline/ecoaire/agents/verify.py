@@ -2,11 +2,13 @@ import json
 import re
 from typing import Any
 
+from bs4 import BeautifulSoup
 from rapidfuzz.fuzz import partial_ratio
 
 from ..normalize import norm
 
 _DERIVED = re.compile(r"<derived_description>(.*?)</derived_description>", re.DOTALL)
+_HTML_TABLE = re.compile(r"<\s*(?:table|tr|td|th)\b", re.IGNORECASE)
 _NUMBER = re.compile(r"\d+(?:\.\d+)?")
 
 
@@ -19,6 +21,55 @@ def _as_dict(value: Any) -> dict[str, Any]:
 def _contains(quote: str, text: str) -> bool:
     normalized_quote = norm(quote).strip()
     return bool(normalized_quote and normalized_quote in norm(text))
+
+
+def _table_cell_norm(text: str) -> str:
+    normalized = norm(text)
+    normalized = re.sub(r"\s*(?:\+\s*/\s*-|±)\s*", " plusminus ", normalized)
+    return re.sub(r"\s+", " ", normalized).strip()
+
+
+def _table_quote_cells(quote: str, chunk_kind: str | None) -> list[str]:
+    if _HTML_TABLE.search(quote):
+        soup = BeautifulSoup(quote, "html.parser")
+        cells = [cell.get_text(" ", strip=True) for cell in soup.find_all(["td", "th"])]
+        if cells:
+            return cells
+
+    if chunk_kind == "table_row":
+        row_match = re.search(r"\|\s*Row\b(.*)$", quote, re.IGNORECASE | re.DOTALL)
+        row = f"Row{row_match.group(1)}" if row_match else quote
+        data_match = re.match(r"Row\s+.*?:\s*(.*)$", row, re.IGNORECASE | re.DOTALL)
+        data = data_match.group(1) if data_match else row
+        cells = []
+        for part in data.split(";"):
+            cell = part.split("=", 1)[-1].strip()
+            if cell:
+                cells.append(cell)
+        return cells
+
+    if chunk_kind == "table":
+        text = BeautifulSoup(quote, "html.parser").get_text(" ", strip=True)
+        return [text or quote]
+    return []
+
+
+def _cells_in_order(cells: list[str], text: str) -> bool:
+    normalized_cells = [
+        normalized
+        for cell in cells
+        if (normalized := _table_cell_norm(cell))
+    ]
+    if not normalized_cells:
+        return False
+    normalized_text = _table_cell_norm(text)
+    cursor = 0
+    for cell in normalized_cells:
+        position = normalized_text.find(cell, cursor)
+        if position < 0:
+            return False
+        cursor = position + len(cell)
+    return True
 
 
 def _page_label(block: dict[str, Any] | None, page_pdf: int | None) -> str | None:
@@ -82,6 +133,19 @@ def verify_quote(
     found_page = None
     match_type = "none"
     if normalized_quote and not is_derived_quote:
+        cells = _table_quote_cells(quote, chunk.get("kind"))
+        table_blocks = [
+            block
+            for block in chunk_blocks
+            if block.get("type") == "table" or block.get("table") is not None
+        ]
+        for block in table_blocks:
+            if cells and _cells_in_order(cells, block.get("text_layer", "")):
+                found_block = block
+                found_page = block.get("page_pdf")
+                match_type = "table_cells"
+                break
+    if match_type == "none" and normalized_quote and not is_derived_quote:
         for block in chunk_blocks:
             if _contains(quote, block.get("text_layer", "")):
                 found_block = block

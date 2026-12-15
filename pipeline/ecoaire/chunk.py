@@ -15,6 +15,7 @@ CONTEXT_INSTRUCTIONS = (
 )
 SKIPPED_TYPES = {"page_header", "page_footer", "reference"}
 TEXT_TYPES = {"paragraph", "list"}
+TEXT_CHUNK_TYPES = TEXT_TYPES | {"heading"}
 FIGURE_LABEL = re.compile(
     r"\b(?:extended\s+data\s+)?(?:fig(?:ure)?\.?)\s+\d+[a-z]?\b",
     re.IGNORECASE,
@@ -25,6 +26,15 @@ def serialize_table_row(
     grid: dict[str, list], row: list[str], caption: str
 ) -> str:
     return table_row_text(grid, row, caption)
+
+
+def _block_body_text(block: dict) -> str:
+    text_layer = block.get("text_layer") or ""
+    if text_layer.strip():
+        text = re.sub(r"\*\*|[#\$]", "", text_layer)
+        text = re.sub(r"[^\S\n]+", " ", text)
+        return text.strip()
+    return (block.get("text") or "").strip()
 
 
 def _token_estimate(text: str) -> int:
@@ -61,7 +71,7 @@ def _split_large_block(text: str, limit: int = 400) -> list[str]:
 
 def _caption_text(block: dict, block_by_id: dict[str, dict]) -> str:
     caption = block_by_id.get(block.get("caption_block"))
-    return caption["text"] if caption else ""
+    return _block_body_text(caption) if caption else ""
 
 
 def _figure_key(label: str) -> tuple[str, str] | None:
@@ -100,7 +110,7 @@ def _draft_chunks(document: Document) -> list[dict]:
         nonlocal text_buffer, text_buffer_tokens
         if not text_buffer:
             return
-        body = "\n\n".join(block["text"] for block in text_buffer)
+        body = "\n\n".join(_block_body_text(block) for block in text_buffer)
         pages_journal, pages_pdf = _page_values(text_buffer)
         drafts.append(
             {
@@ -120,8 +130,8 @@ def _draft_chunks(document: Document) -> list[dict]:
         if kind in SKIPPED_TYPES:
             flush_text()
             continue
-        if kind in TEXT_TYPES:
-            text = block["text"].strip()
+        if kind in TEXT_CHUNK_TYPES:
+            text = _block_body_text(block)
             section_path = block["section_path"]
             estimate = _token_estimate(text)
             if text_buffer and text_buffer[0]["section_path"] != section_path:
@@ -183,7 +193,7 @@ def _draft_chunks(document: Document) -> list[dict]:
                         }
                     )
         elif kind == "figure":
-            caption = _caption_text(block, block_by_id) or block["text"]
+            caption = _caption_text(block, block_by_id) or _block_body_text(block)
             match = FIGURE_LABEL.search(caption)
             matched_label = match.group(0) if match else None
             label = block.get("label") or matched_label or ""
@@ -196,7 +206,7 @@ def _draft_chunks(document: Document) -> list[dict]:
                 for candidate in body_blocks:
                     if candidate["type"] not in TEXT_TYPES:
                         continue
-                    for sentence in _sentences(candidate["text"]):
+                    for sentence in _sentences(_block_body_text(candidate)):
                         sentence_label = FIGURE_LABEL.search(sentence)
                         if sentence_label and label_key == _figure_key(sentence_label.group(0)):
                             related_sentences.append(sentence)
@@ -239,7 +249,14 @@ def _draft_chunks(document: Document) -> list[dict]:
                 else None
             )
             equation = block.get("html") or block["text"]
-            body = "\n\n".join(part for part in ((preceding or {}).get("text"), equation) if part)
+            body = "\n\n".join(
+                part
+                for part in (
+                    _block_body_text(preceding) if preceding else "",
+                    equation,
+                )
+                if part
+            )
             used_blocks = [preceding, block] if preceding else [block]
             pages_journal, pages_pdf = _page_values(used_blocks)
             drafts.append(
