@@ -35,7 +35,7 @@ Submitted for the TIB EcoAIRE screening task (Ref. 44/2026).
 | **H-O-C-E comparison** | A matrix of all fields for the three papers. Switch between the *pipeline output* and the hand-made *manual reference*. Click any cell to open its sources: verbatim quotes, page, section, figure/table label, the PDF check result (verbatim, table cells, fuzzy, from a figure description, or not found), the support check, the LLM-judge scores and any review flags. |
 | **Measurement vs meaning** | How each paper's hypothesis relates to the canonical one (same / narrower / broader / shifted), and each difference classified as *measurement* or *meaning*, with the fields that justify it. |
 | **Evidence** | One card per paper: the direction and strength of its evidence next to the manual reference and the Hi Knowledge expert verdict. |
-| **Graphs** | Five linked graphs, each collapsed behind an arrow button labelled *“Expand to see this graph”*: hypothesis hierarchy, causal graph, knowledge graph, evidence map and provenance graph. Filter by paper, click a node to highlight its neighbourhood, zoom, fit or go full screen. |
+| **Graphs** | Four linked graphs, each collapsed behind an arrow button labelled *“Expand to see this graph”*: hypothesis hierarchy, causal graph, knowledge graph and provenance graph (filterable by H, O, C, E or causal claims). Filter by paper, click a node to highlight its neighbourhood, zoom, fit or go full screen. |
 | **Method & evaluation** | How the data were produced, and how the pipeline scores against the manual reference. |
 
 ![Source drawer with Haase Extended Data Fig. 5](docs/screenshots/2-source-drawer.png)
