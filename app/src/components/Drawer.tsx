@@ -20,13 +20,13 @@ function Quote({ p, data, doc }: { p: Provenance; data: AppData; doc: string }) 
   const section = Array.isArray(p.section) ? p.section.join(' › ') : p.section
   return (
     <figure className="quote">
-      {p.quote ? <blockquote>“{p.quote}”</blockquote> : <blockquote className="muted">(figure/table reference)</blockquote>}
+      {p.quote ? <blockquote>“{p.quote.includes('<td') ? p.quote.replace(/<\/t[dh]>\s*<t[dh][^>]*>/g, ' | ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() : p.quote}”</blockquote> : <blockquote className="muted">(figure/table reference)</blockquote>}
       <figcaption>
         {p.page_label && <span className="chip">p. {p.page_label}</span>}
         {section && <span className="chip">{section}</span>}
         {p.label && <span className="chip chip-label">{p.label}</span>}
         {p.match && <span className={`chip match-${p.match}`} title="Checked against the PDF text layer">
-          {p.match === 'exact' ? '✓ verbatim in PDF' : p.match === 'fuzzy' ? '≈ near-verbatim' : '✗ not found'}
+          {p.match === 'exact' ? '✓ verbatim in PDF' : p.match === 'table_cells' ? '✓ table cells in PDF' : p.match === 'fuzzy' ? '≈ near-verbatim' : '✗ not found'}
         </span>}
         <a href={sourceLink(paper, p.page_pdf)} target="_blank" rel="noreferrer">
           {paper.open_access && p.page_pdf ? `open PDF page ${p.page_pdf} ↗` : 'DOI ↗'}

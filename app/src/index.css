@@ -43,7 +43,7 @@ a { color: var(--accent); }
 .chip-flag { background: #fffbeb; color: var(--flag); border-color: #fde68a; }
 .chip-inf { background: #f5f3ff; color: #6d28d9; border-color: #ddd6fe; }
 .chip-label { background: #ecfeff; color: #0e7490; border-color: #a5f3fc; }
-.agree-equivalent, .match-exact, .sup-supported { background: #f0fdf4; color: #15803d; border-color: #bbf7d0; }
+.agree-equivalent, .match-exact, .match-table_cells, .sup-supported { background: #f0fdf4; color: #15803d; border-color: #bbf7d0; }
 .agree-partial, .match-fuzzy, .sup-partial { background: #fffbeb; color: #b45309; border-color: #fde68a; }
 .agree-different, .match-none, .sup-unsupported { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
 .dir { display: inline-block; font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; padding: 2px 8px; border-radius: 6px; border: 0; }
