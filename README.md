@@ -109,6 +109,34 @@ data/papers.yaml    papers, DOIs and page mapping
 config.yaml         models, retrieval depth and limits
 ```
 
+## Design decisions, cost and future work
+
+### Decisions that shaped the results
+
+- **Evidence-first design over coverage:** the extractor must copy a verbatim quote or answer `not_reported`. This trades recall for trustworthiness: several fields are deliberately empty rather than guessed, which lowers the agreement-with-reference numbers but means nothing in the app is fabricated. We consider this the right trade-off for scientific reasoning.
+- **Parser benchmark before building:** four parsers (Docling, MinerU, Marker, GROBID) were benchmarked on the actual papers against hand-verified quotes and table rows before choosing (`pipeline/benchmarks/`). Marker + MinerU + GROBID were combined because no single parser was best at text, tables and metadata at once.
+- **A different model family for judging:** the judge (GPT-6.2 Sol) is a different model from the extractor (GPT-6.3 Astra), so the judge does not share the extractor's blind spots.
+- **Honest rendering of uncertainty:** inferred values, figure-derived values and all review flags are visible in the app rather than hidden. Haase's hypothesis is shown as "not reported" because the pipeline correctly found that the paper never states one.
+
+### Cost constraints
+
+The pipeline ran on a personal OpenAI budget of about **$5.43**. The full run needed 580 API calls. To fit the budget, reasoning effort was set to low/medium and the strongest available model (GPT-5.5 Pro at high effort) was dropped for judging. Even so, the main quality-critical roles kept the strongest models: extraction and cross-paper comparison used GPT-6.3 Astra. Because all responses are cached, re-running or extending the pipeline costs only the genuinely new calls.
+
+### Future work, per pipeline level
+
+| Level | Current state | Planned improvement |
+|---|---|---|
+| **Ingestion** | Marker/MinerU on CPU; figures described by a vision model | GPU-backed parsing for better table structure; digitize plots into numeric values (e.g. with a chart-parsing model) so Haase's effect sizes become real numbers; OCR fallback for scanned PDFs; extract supplementary materials automatically |
+| **Chunking** | Structure-aware chunks with context headers | Adaptive chunk sizes per document type; cross-reference resolution (link every "Fig. 2" mention to the figure object) |
+| **Retrieval** | BM25 + dense fusion + cross-encoder reranker, recall 88% | iterative retrieval with feedback from the verifier (re-search when a quote fails); larger embedding cache shared across papers; HyDE-style hypothetical-passage queries |
+| **Extraction** | One pass per field, medium effort | higher reasoning effort; self-consistency across multiple samples; a second extractor model for agreement voting |
+| **Verification** | deterministic text checks + LLM support check | vision-based verification of figure-derived values against the page image; numeric tolerance rules for table digitization |
+| **Judging** | one judge, pass rate 82% | ensemble of judges from different model families; calibrate against expert-annotated fields as more papers are annotated |
+| **Human review** | flags defined and routed, not yet expert-reviewed | close the loop: a review UI where an ecologist accepts/corrects flagged fields, feeding corrections back as gold data |
+| **Scale** | 3 papers, 1 hypothesis | batch ingestion of the ~49k invasion-biology corpus; incremental indexing; cost-aware scheduling (cheap models first, strong models only where flagged) |
+
+With a research budget rather than a personal one, the immediate wins would be high-effort extraction and judging, chart digitization, and expert review of the flagged fields.
+
 ## Reproduce
 
 **App only** (uses the committed data):
