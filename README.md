@@ -137,6 +137,7 @@ pytest -q
 
 ## AI disclosure
 
-- **Development:** the design, code, documentation and analysis were produced with substantial help from an AI software agent (Devin, by Cognition AI) working under my direction. I chose the papers and the overall approach, reviewed the H-O-C-E records and the app, and made the final decisions.
+- **Architecture and design:** I designed the complete architecture myself: the multi-agent pipeline with an orchestrator, the choice of PDF parsers (Marker, MinerU, GROBID), structure-aware chunking, hybrid retrieval over Qdrant (BM25 + dense vectors, reranking), deterministic provenance verification, LLM-as-judge with human review of flagged items, and the graphs shown in the app. I selected the libraries, frameworks and models, and made all design decisions.
+- **Development:** the implementation, code, documentation and analysis were produced with substantial help from an AI software agent (Devin, by Cognition AI) working under my direction. I chose the papers, reviewed the H-O-C-E records and the app, and made the final decisions.
 - **Manual reference:** the hand-made records in `data/gold/` were drafted with AI assistance. Every quote was then checked word for word against the PDFs by a script and reviewed by me.
 - **Pipeline:** OpenAI models are used as described above, for context headers, query planning, extraction, figure description, support checks, judging, comparison and concept mapping. Their outputs are never shown without a quote and a deterministic check, and anything uncertain is flagged in the app.
